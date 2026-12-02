@@ -224,20 +224,33 @@ TEMPLATE = r"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AMCAS Project Textbook: Approximate 8T SRAM for Quantized Transformers</title>
+<script>(function(){var t=null;try{t=localStorage.getItem("amcas-theme")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t})()</script>
 <style>
-:root{--ink:#1f2328;--mute:#59636e;--line:#d8dee4;--bg:#ffffff;--side:#f6f8fa;--acc:#12352F;--acc2:#2F8F83;--hl:#E2582D;--code:#f6f8fa;}
+:root{--ink:#1f2328;--mute:#59636e;--line:#d8dee4;--bg:#ffffff;--side:#f6f8fa;--acc:#12352F;--acc2:#2F8F83;--hl:#E2582D;--code:#f6f8fa;
+ --link:#0b62c4;--hover:#e7ecf0;--active:#dcebe7;--th:#eaf2ef;--zebra:#fafbfc;--codehead:#eef1f4;--lnbg:#f0f2f4;--lnfg:#9aa4ae;
+ --eqbg:#f7faf9;--quote:#f2f8f6;--srcpath:#8c959f;--topbg:#12352F;--topfg:#fff;--input:#fff;
+ --s:#0a7a3e;--c:#7d8590;--k:#cf222e;--n:#0550ae;--f:#8250df;color-scheme:light}
+html[data-theme=dark]{--ink:#e6edf3;--mute:#9da7b3;--line:#30363d;--bg:#0d1117;--side:#161b22;--acc:#7fd1c1;--acc2:#4fb8a8;--hl:#ff8a5c;--code:#161b22;
+ --link:#58a6ff;--hover:#1f262e;--active:#183a33;--th:#1b2a27;--zebra:#11161d;--codehead:#1c2128;--lnbg:#12171d;--lnfg:#6e7681;
+ --eqbg:#121a19;--quote:#10201c;--srcpath:#7d8590;--topbg:#2f8f83;--topfg:#fff;--input:#0d1117;
+ --s:#7ee2a8;--c:#8b949e;--k:#ff7b72;--n:#79c0ff;--f:#d2a8ff;color-scheme:dark}
+html[data-theme=dark] figure img{border-color:#30363d;filter:brightness(.94)}
+html[data-theme=dark] .diagram svg{filter:invert(.92) hue-rotate(180deg)}
+nav .bar{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0 6px 4px}
+#theme{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:3px 10px;cursor:pointer;white-space:nowrap}
+#theme:hover{background:var(--hover)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:12px}
 body{margin:0;font:16px/1.6 "Segoe UI",Calibri,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
 nav{position:fixed;top:0;left:0;bottom:0;width:300px;overflow-y:auto;background:var(--side);border-right:1px solid var(--line);padding:16px 12px 40px}
-nav .brand{font-weight:700;color:var(--acc);font-size:15px;margin:0 6px 4px}
+nav .brand{font-weight:700;color:var(--acc);font-size:15px}
 nav .sub{font-size:12px;color:var(--mute);margin:0 6px 12px}
-nav input{width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:6px;margin-bottom:10px;font:inherit;font-size:13px}
+nav input{width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:6px;margin-bottom:10px;font:inherit;font-size:13px;background:var(--input);color:var(--ink)}
 nav a{display:block;text-decoration:none;color:var(--ink);border-radius:5px;padding:3px 8px}
-nav a:hover{background:#e7ecf0}
+nav a:hover{background:var(--hover)}
 nav a.t1{font-weight:600;font-size:14px;margin-top:8px}
 nav a.t2{font-size:13px;padding-left:22px;color:var(--mute)}
-nav a.active{background:#dcebe7;color:var(--acc)}
+nav a.active{background:var(--active);color:var(--acc)}
 main{margin-left:300px;padding:28px 48px 120px;max-width:1060px;min-width:0;overflow-x:hidden}
 main pre{overflow-x:auto;max-width:100%}
 h1.chapter{font-size:30px;color:var(--acc);border-bottom:3px solid var(--acc2);padding-bottom:6px;margin:64px 0 14px}
@@ -247,17 +260,17 @@ h3{font-size:18px;color:var(--acc2);margin:26px 0 6px}
 h4{font-size:15.5px;margin:20px 0 4px}
 .num{color:var(--hl);font-variant-numeric:tabular-nums;margin-right:4px}
 p,li{max-width:80ch}
-a{color:#0b62c4}
+a{color:var(--link)}
 table{border-collapse:collapse;margin:12px 0 18px;font-size:14px;display:block;overflow-x:auto;max-width:100%}
 th,td{border:1px solid var(--line);padding:4px 9px;text-align:left;vertical-align:top}
-th{background:#eaf2ef}
-tr:nth-child(even) td{background:#fafbfc}
+th{background:var(--th)}
+tr:nth-child(even) td{background:var(--zebra)}
 code{font:13.5px/1.45 Consolas,"Cascadia Mono",monospace;background:var(--code);padding:1px 4px;border-radius:4px}
 pre code{background:none;padding:0}
 pre{margin:0}
 main>pre,div.highlight pre{background:var(--code);border:1px solid var(--line);border-radius:6px;padding:10px 14px;overflow-x:auto}
 .codebox{border:1px solid var(--line);border-radius:7px;margin:14px 0 20px;background:var(--code);overflow:hidden}
-.codehead{font-size:13px;padding:6px 12px;background:#eef1f4;border-bottom:1px solid var(--line);color:var(--mute)}
+.codehead{font-size:13px;padding:6px 12px;background:var(--codehead);border-bottom:1px solid var(--line);color:var(--mute)}
 .codehead .file{font-family:Consolas,monospace;color:var(--acc);font-weight:600}
 details.codebox>summary{cursor:pointer;list-style:none}
 details.codebox>summary::-webkit-details-marker{display:none}
@@ -265,25 +278,25 @@ details.codebox>summary .codehead::before{content:"▸ ";color:var(--hl)}
 details.codebox[open]>summary .codehead::before{content:"▾ "}
 .code{display:flex;width:100%;overflow-x:auto;max-height:640px;overflow-y:auto}
 .code pre{font:12.8px/1.5 Consolas,"Cascadia Mono",monospace;padding:8px 12px}
-.code pre.ln{color:#9aa4ae;text-align:right;user-select:none;border-right:1px solid var(--line);background:#f0f2f4;padding-right:8px}
-.s{color:#0a7a3e}.c{color:#7d8590;font-style:italic}.k{color:#cf222e;font-weight:600}.n{color:#0550ae}.f{color:#8250df}
+.code pre.ln{color:var(--lnfg);text-align:right;user-select:none;border-right:1px solid var(--line);background:var(--lnbg);padding-right:8px}
+.s{color:var(--s)}.c{color:var(--c);font-style:italic}.k{color:var(--k);font-weight:600}.n{color:var(--n)}.f{color:var(--f)}
 figure{margin:20px 0;text-align:center}
 figure img{max-width:100%;border:1px solid var(--line);border-radius:6px;background:#fff}
 figcaption{font-size:14px;color:var(--mute);text-align:left;margin-top:6px;max-width:none}
-.srcpath{font-family:Consolas,monospace;font-size:12px;color:#8c959f}
-.eq{font:17px/1.6 "Cambria Math",Cambria,"Times New Roman",serif;text-align:center;margin:14px 0;padding:8px;background:#f7faf9;border-radius:6px}
-blockquote{margin:16px 0;padding:10px 16px;border-left:4px solid var(--acc2);background:#f2f8f6;border-radius:0 6px 6px 0}
+.srcpath{font-family:Consolas,monospace;font-size:12px;color:var(--srcpath)}
+.eq{font:17px/1.6 "Cambria Math",Cambria,"Times New Roman",serif;text-align:center;margin:14px 0;padding:8px;background:var(--eqbg);border-radius:6px}
+blockquote{margin:16px 0;padding:10px 16px;border-left:4px solid var(--acc2);background:var(--quote);border-radius:0 6px 6px 0}
 blockquote p{margin:4px 0}
 .diagram{margin:18px 0;text-align:center}
 .diagram svg{max-width:100%;height:auto}
 details.incl{border:1px solid var(--line);border-radius:7px;padding:6px 12px;margin:12px 0}
 details.incl>summary{cursor:pointer;color:var(--acc);font-weight:600}
-.top{position:fixed;right:18px;bottom:18px;background:var(--acc);color:#fff;border-radius:20px;padding:6px 12px;text-decoration:none;font-size:13px}
+.top{position:fixed;right:18px;bottom:18px;background:var(--topbg);color:var(--topfg);border-radius:20px;padding:6px 12px;text-decoration:none;font-size:13px}
 @media (max-width:900px){nav{position:static;width:auto;height:auto;max-height:50vh}main{margin-left:0;padding:16px}}
-@media print{nav,.top{display:none}main{margin:0;max-width:none}details{display:block}.code{max-height:none}h1.chapter{page-break-before:always}}
+@media print{html[data-theme=dark]{--ink:#1f2328;--mute:#59636e;--line:#d8dee4;--bg:#fff;--acc:#12352F;--acc2:#2F8F83;--code:#f6f8fa;--th:#eaf2ef;--zebra:#fafbfc;--codehead:#eef1f4;--lnbg:#f0f2f4;--eqbg:#f7faf9;--quote:#f2f8f6;--s:#0a7a3e;--c:#7d8590;--k:#cf222e;--n:#0550ae;--f:#8250df;--link:#0b62c4}html[data-theme=dark] .diagram svg,html[data-theme=dark] figure img{filter:none}nav,.top{display:none}main{margin:0;max-width:none}details{display:block}.code{max-height:none}h1.chapter{page-break-before:always}}
 </style></head>
 <body>
-<nav id="toc"><div class="brand">AMCAS Project Textbook</div>
+<nav id="toc"><div class="bar"><div class="brand">AMCAS Project Textbook</div><button id="theme" onclick="toggleTheme()" title="Switch light / dark theme"></button></div>
 <div class="sub">Approximate 8T SRAM for quantized transformer inference</div>
 <input id="q" placeholder="Filter contents…" oninput="filt(this.value)">
 %%TOC%%
@@ -293,6 +306,9 @@ details.incl>summary{cursor:pointer;color:var(--acc);font-weight:600}
 </main>
 <a class="top" href="#">↑ Top</a>
 <script>
+function setThemeLabel(){document.getElementById('theme').textContent=document.documentElement.dataset.theme==='dark'?'☀ Light':'☾ Dark'}
+function toggleTheme(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('amcas-theme',t)}catch(e){}setThemeLabel()}
+setThemeLabel();
 function filt(v){v=v.toLowerCase();document.querySelectorAll('#toc a').forEach(a=>{a.style.display=a.textContent.toLowerCase().includes(v)?'':'none'})}
 const links=[...document.querySelectorAll('#toc a')];const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
 const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('active'));const a=map.get(e.target.id);if(a){a.classList.add('active');a.scrollIntoView({block:'nearest'})}}})},{rootMargin:'0px 0px -80% 0px'});
