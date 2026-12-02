@@ -1,5 +1,7 @@
-# Third-party PDK and OpenRAM macros (several GB; download from the sky130 / OpenRAM sources)
-pdk/
+# Third-party PDK and OpenRAM macros: recreate with  bash setup/fetch_pdk.sh
+# (pdk/postlayout holds our own small PEX of the OpenRAM dp_cell and is kept)
+pdk/*
+!pdk/postlayout/
 
 # Local tool environments
 _tools/venv/

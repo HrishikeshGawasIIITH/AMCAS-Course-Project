@@ -1,0 +1,68 @@
+* NGSPICE file created from sky130_fd_bd_sram__openram_dp_cell.ext - technology: sky130A
+
+.subckt sky130_fd_bd_sram__openram_dp_cell bl0 br0 bl1 br1 vdd wl0 wl1 gnd
+X0 gnd gnd bl1 gnd sky130_fd_pr__special_nfet_latch ad=0.9864 pd=12.93 as=0.0252 ps=0.45 w=0.21 l=0.08
+X1 a_38_133# wl0 a_38_133# vdd sky130_fd_pr__special_pfet_latch ad=0.0175 pd=0.39 as=0.035 ps=0.78 w=0.14 l=0.08
+X2 a_16_183# wl1 br1 gnd sky130_fd_pr__special_nfet_latch ad=0.02625 pd=0.46 as=0.0252 ps=0.45 w=0.21 l=0.15
+X3 gnd gnd a_400_n79# gnd sky130_fd_pr__special_nfet_latch ad=0.9864 pd=12.93 as=0.0252 ps=0.66 w=0.21 l=0.08
+X4 a_16_183# a_38_133# gnd gnd sky130_fd_pr__special_nfet_latch ad=0.02625 pd=0.46 as=0.098 ps=1.36 w=0.21 l=0.15
+X5 a_16_183# wl1 a_16_183# vdd sky130_fd_pr__special_pfet_latch ad=0.0175 pd=0.39 as=0.035 ps=0.78 w=0.14 l=0.08
+X6 a_38_133# wl1 bl1 gnd sky130_fd_pr__special_nfet_latch ad=0.02625 pd=0.46 as=0.0252 ps=0.45 w=0.21 l=0.15
+X7 gnd gnd a_38_n79# gnd sky130_fd_pr__special_nfet_latch ad=0.9864 pd=12.93 as=0.0252 ps=0.66 w=0.21 l=0.08
+X8 gnd gnd br1 gnd sky130_fd_pr__special_nfet_latch ad=0.9864 pd=12.93 as=0.0252 ps=0.45 w=0.21 l=0.08
+X9 a_38_133# a_16_183# gnd gnd sky130_fd_pr__special_nfet_latch ad=0.02625 pd=0.46 as=0.0404 ps=0.64 w=0.21 l=0.15
+X10 br0 wl0 a_16_183# gnd sky130_fd_pr__special_nfet_latch ad=0.0252 pd=0.66 as=0.02625 ps=0.46 w=0.21 l=0.15
+X11 gnd a_38_133# a_16_183# gnd sky130_fd_pr__special_nfet_latch ad=0.098 pd=1.36 as=0.02625 ps=0.46 w=0.21 l=0.15
+X12 a_38_133# a_16_183# vdd vdd sky130_fd_pr__special_pfet_latch ad=0.0175 pd=0.39 as=0.0182 ps=0.4 w=0.14 l=0.15
+X13 vdd a_38_133# a_16_183# vdd sky130_fd_pr__special_pfet_latch ad=0.0182 pd=0.4 as=0.0175 ps=0.39 w=0.14 l=0.15
+X14 bl0 wl0 a_38_133# gnd sky130_fd_pr__special_nfet_latch ad=0.0252 pd=0.66 as=0.02625 ps=0.46 w=0.21 l=0.15
+X15 gnd a_16_183# a_38_133# gnd sky130_fd_pr__special_nfet_latch ad=0.0404 pd=0.64 as=0.02625 ps=0.46 w=0.21 l=0.15
+C0 a_38_133# a_16_183# 0.24705f
+C1 a_38_133# vdd 0.16563f
+C2 a_38_133# bl0 0.07895f
+C3 a_38_133# br0 0.11764f
+C4 a_38_133# wl0 0.05777f
+C5 a_38_133# wl1 0.07313f
+C6 a_38_133# bl1 0.04727f
+C7 a_38_133# br1 0.02001f
+C8 a_16_183# vdd 0.14993f
+C9 a_16_183# bl0 0.01911f
+C10 a_16_183# br0 0.0476f
+C11 a_16_183# wl0 0.07786f
+C12 a_16_183# wl1 0.07704f
+C13 a_16_183# bl1 0.11649f
+C14 a_16_183# br1 0.0791f
+C15 a_38_n79# bl0 0
+C16 a_400_n79# br1 0
+C17 vdd bl0 0
+C18 vdd br0 0.29685f
+C19 vdd wl0 0.05976f
+C20 vdd wl1 0.06754f
+C21 vdd bl1 0.30393f
+C22 vdd br1 0
+C23 bl0 br0 0.2927f
+C24 bl0 wl0 0.03212f
+C25 bl0 wl1 0.0243f
+C26 bl0 bl1 0.01634f
+C27 br0 wl0 0.0564f
+C28 br0 wl1 0.02454f
+C29 br0 bl1 0.02901f
+C30 br0 br1 0.01592f
+C31 wl0 wl1 0.032f
+C32 wl0 bl1 0.02482f
+C33 wl0 br1 0.06725f
+C34 wl1 bl1 0.05043f
+C35 wl1 br1 0.08403f
+C36 bl1 br1 0.2927f
+C37 br1 gnd 0.29318f
+C38 bl1 gnd 0.28478f
+C39 wl1 gnd 1.17771f
+C40 wl0 gnd 0.85886f
+C41 br0 gnd 0.17997f
+C42 bl0 gnd 0.41595f
+C43 vdd gnd 0.46159f
+C44 a_400_n79# gnd 0.00126f ; **FLOATING
+C45 a_38_n79# gnd 0.00132f ; **FLOATING
+C46 a_16_183# gnd 0.15867f ; **FLOATING
+C47 a_38_133# gnd 0.22355f ; **FLOATING
+.ends

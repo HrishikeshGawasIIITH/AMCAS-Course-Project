@@ -1,0 +1,11 @@
+# Analysis, plotting, SPICE post-processing, textbook and figure scripts.
+# Tested on Windows, Python 3.14.6. Any Python >= 3.10 should work.
+# Used by: v1/plots.py, v2/plots_v2.py, v2/model/build_model.py, v1/spice/*.py,
+#          sram8t/sim/*.py (also on the SPICE server), final/textbook/build_textbook.py,
+#          mid_eval/build/fig_*.py
+numpy>=1.20          # tested 2.5.4 (server 27 ran numpy<1.20 on Python 3.6; that also works)
+scipy>=1.10          # tested 1.18.1
+matplotlib>=3.7      # tested 3.11.2
+markdown>=3.5        # tested 3.11.3 (textbook builder)
+schemdraw>=0.16      # tested 0.23 (mid-eval schematic figure only)
+python-pptx>=0.6     # tested 1.0.2 (slide checks only)

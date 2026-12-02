@@ -49,11 +49,13 @@ GPT-2 collapses because read faults on this array only turn a stored 0 into a 1.
 
 These items are excluded by `.gitignore` because of their size or licence. Each one can be regenerated or downloaded.
 
-- `pdk/`: the sky130 PDK (`sky130A`), the foundry SRAM cells and the OpenRAM macros. Install `sky130A` (for example with `volare` or `ciel`) and point the scripts at it.
+- `pdk/`: the sky130 PDK (`sky130A`), the foundry SRAM cells and the OpenRAM macros. `bash setup/fetch_pdk.sh` downloads the exact versions used.
 - SPICE `runs/` folders and `.raw` waveforms (several GB). The sweep and characterisation scripts regenerate them.
 - The downloaded papers. `references/README.md` and the reading guides list them.
 
 ## Reproducing
+
+**Setting up on a new machine:** follow [`SETUP.md`](SETUP.md). Run `python setup/check_env.py` to see what can run, and `bash setup/fetch_pdk.sh` to download the exact PDK. AI agents should read [`AGENTS.md`](AGENTS.md).
 
 Chapter 14 of the textbook gives the full order of commands. In short:
 
