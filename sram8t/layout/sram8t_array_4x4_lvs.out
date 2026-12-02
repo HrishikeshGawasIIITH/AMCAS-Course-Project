@@ -1,0 +1,79 @@
+Flattening unmatched subcell sram8t_pair in circuit sram8t_array_4x4 (0)(8 instances)
+
+Subcircuit summary:
+Circuit 1: sram8t_cell                     |Circuit 2: sram8t_cell                     
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (6)                |sky130_fd_pr__nfet_01v8 (6)                
+sky130_fd_pr__pfet_01v8 (2)                |sky130_fd_pr__pfet_01v8 (2)                
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sram8t_cell                     |Circuit 2: sram8t_cell                     
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+WWL                                        |WWL                                        
+WBL                                        |WBL                                        
+WBLB                                       |WBLB                                       
+RBL                                        |RBL                                        
+RWL                                        |RWL                                        
+GND                                        |GND                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sram8t_cell and sram8t_cell are equivalent.
+
+Cell sram8t_array_4x4 disconnected node: WBL_0
+Cell sram8t_array_4x4 disconnected node: WBLB_0
+Cell sram8t_array_4x4 disconnected node: RBL_0
+Cell sram8t_array_4x4 disconnected node: WBL_1
+Cell sram8t_array_4x4 disconnected node: WBLB_1
+Cell sram8t_array_4x4 disconnected node: RBL_1
+Cell sram8t_array_4x4 disconnected node: WBL_2
+Cell sram8t_array_4x4 disconnected node: WBLB_2
+Cell sram8t_array_4x4 disconnected node: RBL_2
+Cell sram8t_array_4x4 disconnected node: WBL_3
+Cell sram8t_array_4x4 disconnected node: WBLB_3
+Cell sram8t_array_4x4 disconnected node: RBL_3
+
+Subcircuit summary:
+Circuit 1: sram8t_array_4x4                |Circuit 2: sram8t_array_4x4                
+-------------------------------------------|-------------------------------------------
+sram8t_cell (16)                           |sram8t_cell (16)                           
+Number of devices: 16                      |Number of devices: 16                      
+Number of nets: 22                         |Number of nets: 22                         
+---------------------------------------------------------------------------------------
+Netlists match with 7 symmetries.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: sram8t_array_4x4                |Circuit 2: sram8t_array_4x4                
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+GND                                        |GND                                        
+WWL_3                                      |WWL_3                                      
+WWL_2                                      |WWL_2                                      
+WWL_1                                      |WWL_1                                      
+WWL_0                                      |WWL_0                                      
+RWL_2                                      |RWL_2                                      
+RWL_3                                      |RWL_3                                      
+RWL_0                                      |RWL_0                                      
+RWL_1                                      |RWL_1                                      
+WBL_0                                      |WBL_0                                      
+WBLB_0                                     |WBLB_0                                     
+RBL_0                                      |RBL_0                                      
+WBL_1                                      |WBL_1                                      
+WBLB_1                                     |WBLB_1                                     
+RBL_1                                      |RBL_1                                      
+WBL_2                                      |WBL_2                                      
+WBLB_2                                     |WBLB_2                                     
+RBL_2                                      |RBL_2                                      
+WBL_3                                      |WBL_3                                      
+WBLB_3                                     |WBLB_3                                     
+RBL_3                                      |RBL_3                                      
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sram8t_array_4x4 and sram8t_array_4x4 are equivalent.
+Circuits match uniquely.

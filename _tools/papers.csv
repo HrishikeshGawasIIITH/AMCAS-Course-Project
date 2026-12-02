@@ -1,0 +1,50 @@
+﻿doi,title,year,folder
+10.1109/jproc.2017.2761740,Efficient Processing of Deep Neural Networks - A Tutorial and Survey,2017,1_surveys_overview
+10.1109/jproc.2020.2976475,Model Compression and Hardware Acceleration for Neural Networks - A Comprehensive Survey,2020,1_surveys_overview
+10.1109/mcas.2021.3092533,Compute-in-Memory Chips for Deep Learning - Recent Trends and Prospects,2021,1_surveys_overview
+10.1109/tcsi.2021.3064189,Challenges and Trends of SRAM-Based Computing-In-Memory for AI Edge Devices,2021,1_surveys_overview
+10.1109/ets.2013.6569370,Approximate computing - An emerging paradigm for energy-efficient design,2013,1_surveys_overview
+10.1109/mdat.2015.2505723,Approximate Computing - A Survey,2016,1_surveys_overview
+10.1109/jproc.2020.3003007,Resistive Crossbars as Approximate Hardware Building Blocks for Machine Learning,2020,1_surveys_overview
+10.1109/jproc.2022.3226481,Efficient Acceleration of Deep Learning Inference on Resource-Constrained Edge Devices - A Review,2022,1_surveys_overview
+10.1109/jproc.2020.3006451,Approximate Arithmetic Circuits - A Survey Characterization and Recent Applications,2020,1_surveys_overview
+10.1109/5.371965,Trends in low-power RAM circuit technologies,1995,1_surveys_overview
+10.1109/jssc.2006.883344,Read Stability and Write-Ability Analysis of SRAM Cells for Nanometer Technologies,2006,2_sram_bitcells_stability
+10.1109/jssc.2005.852159,Process variation in embedded memories - failure analysis and variation aware architecture,2005,2_sram_bitcells_stability
+10.1109/jssc.2007.917509,An 8T-SRAM for Variability Tolerance and Low-Voltage Operation in High-Performance Caches,2008,2_sram_bitcells_stability
+10.1109/jssc.2007.908005,A 256 kb 65 nm 8T Subthreshold SRAM Employing Sense-Amplifier Redundancy,2008,2_sram_bitcells_stability
+10.1109/jssc.2006.891726,A 256-kb 65-nm Sub-threshold SRAM Design for Ultra-Low-Voltage Operation,2007,2_sram_bitcells_stability
+10.1109/jssc.2008.2011972,A 32 kb 10T Sub-Threshold SRAM Array With Bit-Interleaving and Differential Read Scheme in 90 nm CMOS,2009,2_sram_bitcells_stability
+10.1109/tvlsi.2010.2100834,Ultralow-Voltage Process-Variation-Tolerant Schmitt-Trigger-Based SRAM Design,2011,2_sram_bitcells_stability
+10.1109/tcsvt.2011.2105550,A Priority-Based 6T8T Hybrid SRAM Architecture for Aggressive Voltage Scaling in Video Applications,2011,2_sram_bitcells_stability
+10.1109/isca.2016.32,Minerva - Enabling Low-Power Highly-Accurate Deep Neural Network Accelerators,2016,3_dnn_resilience_fault_injection
+10.1109/dac.2018.8465834,Ares - A framework for quantifying the resilience of deep neural networks,2018,3_dnn_resilience_fault_injection
+10.1109/vts.2018.8368656,Analyzing and mitigating the impact of permanent faults on a systolic array based neural network accelerator,2018,3_dnn_resilience_fault_injection
+10.1109/micro.2018.00064,Comprehensive Evaluation of Supply Voltage Underscaling in FPGA on-Chip Memories,2018,3_dnn_resilience_fault_injection
+10.1109/iccv.2019.00130,Bit-Flip Attack - Crushing Neural Network With Progressive Bit Search,2019,3_dnn_resilience_fault_injection
+10.1109/tns.2024.3349956,Artificial Neural Networks for Space and Safety-Critical Applications - Reliability Issues and Potential Solutions,2024,3_dnn_resilience_fault_injection
+10.1109/tvlsi.2020.3048829,Toward Functional Safety of Systolic Array-Based Deep Learning Hardware Accelerators,2021,3_dnn_resilience_fault_injection
+10.1109/dsn-w50199.2020.00014,PyTorchFI - A Runtime Perturbation Tool for DNNs,2020,3_dnn_resilience_fault_injection
+10.1109/issrew.2018.00024,TensorFI - A Configurable Fault Injector for TensorFlow Applications,2018,3_dnn_resilience_fault_injection
+10.1109/mdat.2025.3544537,Understanding Error Propagation in Deep-Learning Neural Networks Accelerators and Applications,2025,3_dnn_resilience_fault_injection
+10.1109/tcad.2005.852295,Modeling of failure probability and statistical design of SRAM array for yield enhancement in nanoscaled CMOS,2005,5_sram_failure_models
+10.1109/tvlsi.2007.909792,The Impact of Random Device Variation on SRAM Cell Stability in Sub-90-nm CMOS Technologies,2007,5_sram_failure_models
+10.1109/jssc.2006.873215,Static Noise Margin Variation for Sub-threshold SRAM in 65-nm CMOS,2006,5_sram_failure_models
+10.1109/4.913744,The impact of intrinsic device fluctuations on CMOS SRAM cell stability,2001,5_sram_failure_models
+10.1109/jssc.1987.1052809,Static-noise margin analysis of MOS SRAM cells,1987,5_sram_failure_models
+10.1109/tcad.2009.2020721,Statistical Blockade - Very Fast Statistical Simulation and Modeling of Rare Circuit Events and Its Application to Memory Design,2009,5_sram_failure_models
+10.1109/tvlsi.2009.2025766,Yield-Driven Near-Threshold SRAM Design,2009,5_sram_failure_models
+10.1109/mdt.2010.115,Challenges and Directions for Low-Voltage SRAM,2010,5_sram_failure_models
+10.1109/hpca.2019.00034,Resilient Low Voltage Accelerators for High Energy Efficiency,2019,6_dnn_bit_error_models
+10.1109/tcsi.2018.2839613,Energy-Efficient Neural Network Acceleration in the Presence of Bit-Level Memory Errors,2018,6_dnn_bit_error_models
+10.1109/tpami.2022.3181972,Random and Adversarial Bit Error Robustness - Energy-Efficient and Secure DNN Accelerators,2022,6_dnn_bit_error_models
+10.1109/mdat.2019.2947282,Impact of Memory Voltage Scaling on Accuracy and Resilience of Deep Learning Based Edge Devices,2019,6_dnn_bit_error_models
+10.1109/iscas.2018.8351255,Bit Error Tolerance of a CIFAR-10 Binarized Convolutional Neural Network Processor,2018,6_dnn_bit_error_models
+10.1109/tc.2021.3061086,E2CNNs - Ensembles of Convolutional Neural Networks to Improve Robustness Against Memory Errors in Edge-Computing Devices,2021,6_dnn_bit_error_models
+10.1109/iscas58744.2024.10558275,Reducing the Energy Dissipation of Large Language Models LLMs with Approximate Memories,2024,7_transformer_bit_errors
+10.1109/issre59848.2023.00052,Resilience Assessment of Large Language Models under Transient Hardware Faults,2023,7_transformer_bit_errors
+10.1109/tc.2025.3587957,WOLF - Weight-Level OutLier and Fault Integration for Reliable LLM Deployment,2025,7_transformer_bit_errors
+10.1109/tvlsi.2026.3735740,SAFT - Mitigating DRAM Faults in PIM-Based LLM Inference via Sensitivity-Aware Fine-Tuning,2026,7_transformer_bit_errors
+10.1109/ets69887.2026.11591952,Towards Resilient Transformer-Encoders - Fault Injection and Hardware Agnostic Error Mitigation,2026,7_transformer_bit_errors
+10.1109/vts69484.2026.11563363,The Fracture Bits in Large Language Models,2026,7_transformer_bit_errors
+10.1109/iccd65941.2025.00079,WSSR - Weight Set Segmentation and Recovery for Fault Resilient Transformers,2025,7_transformer_bit_errors

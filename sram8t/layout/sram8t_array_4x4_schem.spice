@@ -1,0 +1,31 @@
+* Read-decoupled 8T bitcell, schematic (sizes from sram8t/sim/cell8t.py SIZE)
+.subckt sram8t_cell WBL WBLB RBL WWL RWL VDD GND
+XPUL Q  QB VDD VDD sky130_fd_pr__pfet_01v8 w=0.42 l=0.15
+XPUR QB Q  VDD VDD sky130_fd_pr__pfet_01v8 w=0.42 l=0.15
+XPDL Q  QB GND GND sky130_fd_pr__nfet_01v8 w=0.64 l=0.15
+XPDR QB Q  GND GND sky130_fd_pr__nfet_01v8 w=0.64 l=0.15
+XPGL WBL  WWL Q  GND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+XPGR WBLB WWL QB GND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+XRPD X   QB  GND GND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+XRAX RBL RWL X   GND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+.ends
+
+* 4 x 4 sram8t array, schematic
+.subckt sram8t_array_4x4 WWL_0 RWL_0 WWL_1 RWL_1 WWL_2 RWL_2 WWL_3 RWL_3 WBL_0 WBLB_0 RBL_0 WBL_1 WBLB_1 RBL_1 WBL_2 WBLB_2 RBL_2 WBL_3 WBLB_3 RBL_3 GND VDD
+X0_0 WBL_0 WBLB_0 RBL_0 WWL_0 RWL_0 VDD GND sram8t_cell
+X0_1 WBL_1 WBLB_1 RBL_1 WWL_0 RWL_0 VDD GND sram8t_cell
+X0_2 WBL_2 WBLB_2 RBL_2 WWL_0 RWL_0 VDD GND sram8t_cell
+X0_3 WBL_3 WBLB_3 RBL_3 WWL_0 RWL_0 VDD GND sram8t_cell
+X1_0 WBL_0 WBLB_0 RBL_0 WWL_1 RWL_1 VDD GND sram8t_cell
+X1_1 WBL_1 WBLB_1 RBL_1 WWL_1 RWL_1 VDD GND sram8t_cell
+X1_2 WBL_2 WBLB_2 RBL_2 WWL_1 RWL_1 VDD GND sram8t_cell
+X1_3 WBL_3 WBLB_3 RBL_3 WWL_1 RWL_1 VDD GND sram8t_cell
+X2_0 WBL_0 WBLB_0 RBL_0 WWL_2 RWL_2 VDD GND sram8t_cell
+X2_1 WBL_1 WBLB_1 RBL_1 WWL_2 RWL_2 VDD GND sram8t_cell
+X2_2 WBL_2 WBLB_2 RBL_2 WWL_2 RWL_2 VDD GND sram8t_cell
+X2_3 WBL_3 WBLB_3 RBL_3 WWL_2 RWL_2 VDD GND sram8t_cell
+X3_0 WBL_0 WBLB_0 RBL_0 WWL_3 RWL_3 VDD GND sram8t_cell
+X3_1 WBL_1 WBLB_1 RBL_1 WWL_3 RWL_3 VDD GND sram8t_cell
+X3_2 WBL_2 WBLB_2 RBL_2 WWL_3 RWL_3 VDD GND sram8t_cell
+X3_3 WBL_3 WBLB_3 RBL_3 WWL_3 RWL_3 VDD GND sram8t_cell
+.ends

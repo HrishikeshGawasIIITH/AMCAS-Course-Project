@@ -1,0 +1,687 @@
+Flattening unmatched subcell sram8t_pair in circuit sram8t_array_128x64 (0)(4096 instances)
+
+Subcircuit summary:
+Circuit 1: sram8t_cell                     |Circuit 2: sram8t_cell                     
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (6)                |sky130_fd_pr__nfet_01v8 (6)                
+sky130_fd_pr__pfet_01v8 (2)                |sky130_fd_pr__pfet_01v8 (2)                
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sram8t_cell                     |Circuit 2: sram8t_cell                     
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+WWL                                        |WWL                                        
+WBL                                        |WBL                                        
+WBLB                                       |WBLB                                       
+RBL                                        |RBL                                        
+RWL                                        |RWL                                        
+GND                                        |GND                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sram8t_cell and sram8t_cell are equivalent.
+
+Cell sram8t_array_128x64 disconnected node: WBL_0
+Cell sram8t_array_128x64 disconnected node: WBLB_0
+Cell sram8t_array_128x64 disconnected node: RBL_0
+Cell sram8t_array_128x64 disconnected node: WBL_1
+Cell sram8t_array_128x64 disconnected node: WBLB_1
+Cell sram8t_array_128x64 disconnected node: RBL_1
+Cell sram8t_array_128x64 disconnected node: WBL_2
+Cell sram8t_array_128x64 disconnected node: WBLB_2
+Cell sram8t_array_128x64 disconnected node: RBL_2
+Cell sram8t_array_128x64 disconnected node: WBL_3
+Cell sram8t_array_128x64 disconnected node: WBLB_3
+Cell sram8t_array_128x64 disconnected node: RBL_3
+Cell sram8t_array_128x64 disconnected node: WBL_4
+Cell sram8t_array_128x64 disconnected node: WBLB_4
+Cell sram8t_array_128x64 disconnected node: RBL_4
+Cell sram8t_array_128x64 disconnected node: WBL_5
+Cell sram8t_array_128x64 disconnected node: WBLB_5
+Cell sram8t_array_128x64 disconnected node: RBL_5
+Cell sram8t_array_128x64 disconnected node: WBL_6
+Cell sram8t_array_128x64 disconnected node: WBLB_6
+Cell sram8t_array_128x64 disconnected node: RBL_6
+Cell sram8t_array_128x64 disconnected node: WBL_7
+Cell sram8t_array_128x64 disconnected node: WBLB_7
+Cell sram8t_array_128x64 disconnected node: RBL_7
+Cell sram8t_array_128x64 disconnected node: WBL_8
+Cell sram8t_array_128x64 disconnected node: WBLB_8
+Cell sram8t_array_128x64 disconnected node: RBL_8
+Cell sram8t_array_128x64 disconnected node: WBL_9
+Cell sram8t_array_128x64 disconnected node: WBLB_9
+Cell sram8t_array_128x64 disconnected node: RBL_9
+Cell sram8t_array_128x64 disconnected node: WBL_10
+Cell sram8t_array_128x64 disconnected node: WBLB_10
+Cell sram8t_array_128x64 disconnected node: RBL_10
+Cell sram8t_array_128x64 disconnected node: WBL_11
+Cell sram8t_array_128x64 disconnected node: WBLB_11
+Cell sram8t_array_128x64 disconnected node: RBL_11
+Cell sram8t_array_128x64 disconnected node: WBL_12
+Cell sram8t_array_128x64 disconnected node: WBLB_12
+Cell sram8t_array_128x64 disconnected node: RBL_12
+Cell sram8t_array_128x64 disconnected node: WBL_13
+Cell sram8t_array_128x64 disconnected node: WBLB_13
+Cell sram8t_array_128x64 disconnected node: RBL_13
+Cell sram8t_array_128x64 disconnected node: WBL_14
+Cell sram8t_array_128x64 disconnected node: WBLB_14
+Cell sram8t_array_128x64 disconnected node: RBL_14
+Cell sram8t_array_128x64 disconnected node: WBL_15
+Cell sram8t_array_128x64 disconnected node: WBLB_15
+Cell sram8t_array_128x64 disconnected node: RBL_15
+Cell sram8t_array_128x64 disconnected node: WBL_16
+Cell sram8t_array_128x64 disconnected node: WBLB_16
+Cell sram8t_array_128x64 disconnected node: RBL_16
+Cell sram8t_array_128x64 disconnected node: WBL_17
+Cell sram8t_array_128x64 disconnected node: WBLB_17
+Cell sram8t_array_128x64 disconnected node: RBL_17
+Cell sram8t_array_128x64 disconnected node: WBL_18
+Cell sram8t_array_128x64 disconnected node: WBLB_18
+Cell sram8t_array_128x64 disconnected node: RBL_18
+Cell sram8t_array_128x64 disconnected node: WBL_19
+Cell sram8t_array_128x64 disconnected node: WBLB_19
+Cell sram8t_array_128x64 disconnected node: RBL_19
+Cell sram8t_array_128x64 disconnected node: WBL_20
+Cell sram8t_array_128x64 disconnected node: WBLB_20
+Cell sram8t_array_128x64 disconnected node: RBL_20
+Cell sram8t_array_128x64 disconnected node: WBL_21
+Cell sram8t_array_128x64 disconnected node: WBLB_21
+Cell sram8t_array_128x64 disconnected node: RBL_21
+Cell sram8t_array_128x64 disconnected node: WBL_22
+Cell sram8t_array_128x64 disconnected node: WBLB_22
+Cell sram8t_array_128x64 disconnected node: RBL_22
+Cell sram8t_array_128x64 disconnected node: WBL_23
+Cell sram8t_array_128x64 disconnected node: WBLB_23
+Cell sram8t_array_128x64 disconnected node: RBL_23
+Cell sram8t_array_128x64 disconnected node: WBL_24
+Cell sram8t_array_128x64 disconnected node: WBLB_24
+Cell sram8t_array_128x64 disconnected node: RBL_24
+Cell sram8t_array_128x64 disconnected node: WBL_25
+Cell sram8t_array_128x64 disconnected node: WBLB_25
+Cell sram8t_array_128x64 disconnected node: RBL_25
+Cell sram8t_array_128x64 disconnected node: WBL_26
+Cell sram8t_array_128x64 disconnected node: WBLB_26
+Cell sram8t_array_128x64 disconnected node: RBL_26
+Cell sram8t_array_128x64 disconnected node: WBL_27
+Cell sram8t_array_128x64 disconnected node: WBLB_27
+Cell sram8t_array_128x64 disconnected node: RBL_27
+Cell sram8t_array_128x64 disconnected node: WBL_28
+Cell sram8t_array_128x64 disconnected node: WBLB_28
+Cell sram8t_array_128x64 disconnected node: RBL_28
+Cell sram8t_array_128x64 disconnected node: WBL_29
+Cell sram8t_array_128x64 disconnected node: WBLB_29
+Cell sram8t_array_128x64 disconnected node: RBL_29
+Cell sram8t_array_128x64 disconnected node: WBL_30
+Cell sram8t_array_128x64 disconnected node: WBLB_30
+Cell sram8t_array_128x64 disconnected node: RBL_30
+Cell sram8t_array_128x64 disconnected node: WBL_31
+Cell sram8t_array_128x64 disconnected node: WBLB_31
+Cell sram8t_array_128x64 disconnected node: RBL_31
+Cell sram8t_array_128x64 disconnected node: WBL_32
+Cell sram8t_array_128x64 disconnected node: WBLB_32
+Cell sram8t_array_128x64 disconnected node: RBL_32
+Cell sram8t_array_128x64 disconnected node: WBL_33
+Cell sram8t_array_128x64 disconnected node: WBLB_33
+Cell sram8t_array_128x64 disconnected node: RBL_33
+Cell sram8t_array_128x64 disconnected node: WBL_34
+Cell sram8t_array_128x64 disconnected node: WBLB_34
+Cell sram8t_array_128x64 disconnected node: RBL_34
+Cell sram8t_array_128x64 disconnected node: WBL_35
+Cell sram8t_array_128x64 disconnected node: WBLB_35
+Cell sram8t_array_128x64 disconnected node: RBL_35
+Cell sram8t_array_128x64 disconnected node: WBL_36
+Cell sram8t_array_128x64 disconnected node: WBLB_36
+Cell sram8t_array_128x64 disconnected node: RBL_36
+Cell sram8t_array_128x64 disconnected node: WBL_37
+Cell sram8t_array_128x64 disconnected node: WBLB_37
+Cell sram8t_array_128x64 disconnected node: RBL_37
+Cell sram8t_array_128x64 disconnected node: WBL_38
+Cell sram8t_array_128x64 disconnected node: WBLB_38
+Cell sram8t_array_128x64 disconnected node: RBL_38
+Cell sram8t_array_128x64 disconnected node: WBL_39
+Cell sram8t_array_128x64 disconnected node: WBLB_39
+Cell sram8t_array_128x64 disconnected node: RBL_39
+Cell sram8t_array_128x64 disconnected node: WBL_40
+Cell sram8t_array_128x64 disconnected node: WBLB_40
+Cell sram8t_array_128x64 disconnected node: RBL_40
+Cell sram8t_array_128x64 disconnected node: WBL_41
+Cell sram8t_array_128x64 disconnected node: WBLB_41
+Cell sram8t_array_128x64 disconnected node: RBL_41
+Cell sram8t_array_128x64 disconnected node: WBL_42
+Cell sram8t_array_128x64 disconnected node: WBLB_42
+Cell sram8t_array_128x64 disconnected node: RBL_42
+Cell sram8t_array_128x64 disconnected node: WBL_43
+Cell sram8t_array_128x64 disconnected node: WBLB_43
+Cell sram8t_array_128x64 disconnected node: RBL_43
+Cell sram8t_array_128x64 disconnected node: WBL_44
+Cell sram8t_array_128x64 disconnected node: WBLB_44
+Cell sram8t_array_128x64 disconnected node: RBL_44
+Cell sram8t_array_128x64 disconnected node: WBL_45
+Cell sram8t_array_128x64 disconnected node: WBLB_45
+Cell sram8t_array_128x64 disconnected node: RBL_45
+Cell sram8t_array_128x64 disconnected node: WBL_46
+Cell sram8t_array_128x64 disconnected node: WBLB_46
+Cell sram8t_array_128x64 disconnected node: RBL_46
+Cell sram8t_array_128x64 disconnected node: WBL_47
+Cell sram8t_array_128x64 disconnected node: WBLB_47
+Cell sram8t_array_128x64 disconnected node: RBL_47
+Cell sram8t_array_128x64 disconnected node: WBL_48
+Cell sram8t_array_128x64 disconnected node: WBLB_48
+Cell sram8t_array_128x64 disconnected node: RBL_48
+Cell sram8t_array_128x64 disconnected node: WBL_49
+Cell sram8t_array_128x64 disconnected node: WBLB_49
+Cell sram8t_array_128x64 disconnected node: RBL_49
+Cell sram8t_array_128x64 disconnected node: WBL_50
+Cell sram8t_array_128x64 disconnected node: WBLB_50
+Cell sram8t_array_128x64 disconnected node: RBL_50
+Cell sram8t_array_128x64 disconnected node: WBL_51
+Cell sram8t_array_128x64 disconnected node: WBLB_51
+Cell sram8t_array_128x64 disconnected node: RBL_51
+Cell sram8t_array_128x64 disconnected node: WBL_52
+Cell sram8t_array_128x64 disconnected node: WBLB_52
+Cell sram8t_array_128x64 disconnected node: RBL_52
+Cell sram8t_array_128x64 disconnected node: WBL_53
+Cell sram8t_array_128x64 disconnected node: WBLB_53
+Cell sram8t_array_128x64 disconnected node: RBL_53
+Cell sram8t_array_128x64 disconnected node: WBL_54
+Cell sram8t_array_128x64 disconnected node: WBLB_54
+Cell sram8t_array_128x64 disconnected node: RBL_54
+Cell sram8t_array_128x64 disconnected node: WBL_55
+Cell sram8t_array_128x64 disconnected node: WBLB_55
+Cell sram8t_array_128x64 disconnected node: RBL_55
+Cell sram8t_array_128x64 disconnected node: WBL_56
+Cell sram8t_array_128x64 disconnected node: WBLB_56
+Cell sram8t_array_128x64 disconnected node: RBL_56
+Cell sram8t_array_128x64 disconnected node: WBL_57
+Cell sram8t_array_128x64 disconnected node: WBLB_57
+Cell sram8t_array_128x64 disconnected node: RBL_57
+Cell sram8t_array_128x64 disconnected node: WBL_58
+Cell sram8t_array_128x64 disconnected node: WBLB_58
+Cell sram8t_array_128x64 disconnected node: RBL_58
+Cell sram8t_array_128x64 disconnected node: WBL_59
+Cell sram8t_array_128x64 disconnected node: WBLB_59
+Cell sram8t_array_128x64 disconnected node: RBL_59
+Cell sram8t_array_128x64 disconnected node: WBL_60
+Cell sram8t_array_128x64 disconnected node: WBLB_60
+Cell sram8t_array_128x64 disconnected node: RBL_60
+Cell sram8t_array_128x64 disconnected node: WBL_61
+Cell sram8t_array_128x64 disconnected node: WBLB_61
+Cell sram8t_array_128x64 disconnected node: RBL_61
+Cell sram8t_array_128x64 disconnected node: WBL_62
+Cell sram8t_array_128x64 disconnected node: WBLB_62
+Cell sram8t_array_128x64 disconnected node: RBL_62
+Cell sram8t_array_128x64 disconnected node: WBL_63
+Cell sram8t_array_128x64 disconnected node: WBLB_63
+Cell sram8t_array_128x64 disconnected node: RBL_63
+
+Subcircuit summary:
+Circuit 1: sram8t_array_128x64             |Circuit 2: sram8t_array_128x64             
+-------------------------------------------|-------------------------------------------
+sram8t_cell (8192)                         |sram8t_cell (8192)                         
+Number of devices: 8192                    |Number of devices: 8192                    
+Number of nets: 450                        |Number of nets: 450                        
+---------------------------------------------------------------------------------------
+Netlists match with 131 symmetries.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: sram8t_array_128x64             |Circuit 2: sram8t_array_128x64             
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+GND                                        |GND                                        
+WWL_127                                    |WWL_127                                    
+WWL_126                                    |WWL_126                                    
+WWL_125                                    |WWL_125                                    
+WWL_124                                    |WWL_124                                    
+WWL_123                                    |WWL_123                                    
+WWL_122                                    |WWL_122                                    
+WWL_121                                    |WWL_121                                    
+WWL_120                                    |WWL_120                                    
+WWL_119                                    |WWL_119                                    
+WWL_118                                    |WWL_118                                    
+WWL_117                                    |WWL_117                                    
+WWL_116                                    |WWL_116                                    
+WWL_115                                    |WWL_115                                    
+WWL_114                                    |WWL_114                                    
+WWL_113                                    |WWL_113                                    
+WWL_112                                    |WWL_112                                    
+WWL_111                                    |WWL_111                                    
+WWL_110                                    |WWL_110                                    
+WWL_109                                    |WWL_109                                    
+WWL_108                                    |WWL_108                                    
+WWL_107                                    |WWL_107                                    
+WWL_106                                    |WWL_106                                    
+WWL_105                                    |WWL_105                                    
+WWL_104                                    |WWL_104                                    
+WWL_103                                    |WWL_103                                    
+WWL_102                                    |WWL_102                                    
+WWL_101                                    |WWL_101                                    
+WWL_100                                    |WWL_100                                    
+WWL_99                                     |WWL_99                                     
+WWL_98                                     |WWL_98                                     
+WWL_97                                     |WWL_97                                     
+WWL_96                                     |WWL_96                                     
+WWL_95                                     |WWL_95                                     
+WWL_94                                     |WWL_94                                     
+WWL_93                                     |WWL_93                                     
+WWL_92                                     |WWL_92                                     
+WWL_91                                     |WWL_91                                     
+WWL_90                                     |WWL_90                                     
+WWL_89                                     |WWL_89                                     
+WWL_88                                     |WWL_88                                     
+WWL_87                                     |WWL_87                                     
+WWL_86                                     |WWL_86                                     
+WWL_85                                     |WWL_85                                     
+WWL_84                                     |WWL_84                                     
+WWL_83                                     |WWL_83                                     
+WWL_82                                     |WWL_82                                     
+WWL_81                                     |WWL_81                                     
+WWL_80                                     |WWL_80                                     
+WWL_79                                     |WWL_79                                     
+WWL_78                                     |WWL_78                                     
+WWL_77                                     |WWL_77                                     
+WWL_76                                     |WWL_76                                     
+WWL_75                                     |WWL_75                                     
+WWL_74                                     |WWL_74                                     
+WWL_73                                     |WWL_73                                     
+WWL_72                                     |WWL_72                                     
+WWL_71                                     |WWL_71                                     
+WWL_70                                     |WWL_70                                     
+WWL_69                                     |WWL_69                                     
+WWL_68                                     |WWL_68                                     
+WWL_67                                     |WWL_67                                     
+WWL_66                                     |WWL_66                                     
+WWL_65                                     |WWL_65                                     
+WWL_64                                     |WWL_64                                     
+WWL_63                                     |WWL_63                                     
+WWL_62                                     |WWL_62                                     
+WWL_61                                     |WWL_61                                     
+WWL_60                                     |WWL_60                                     
+WWL_59                                     |WWL_59                                     
+WWL_58                                     |WWL_58                                     
+WWL_57                                     |WWL_57                                     
+WWL_56                                     |WWL_56                                     
+WWL_55                                     |WWL_55                                     
+WWL_54                                     |WWL_54                                     
+WWL_53                                     |WWL_53                                     
+WWL_52                                     |WWL_52                                     
+WWL_51                                     |WWL_51                                     
+WWL_50                                     |WWL_50                                     
+WWL_49                                     |WWL_49                                     
+WWL_48                                     |WWL_48                                     
+WWL_47                                     |WWL_47                                     
+WWL_46                                     |WWL_46                                     
+WWL_45                                     |WWL_45                                     
+WWL_44                                     |WWL_44                                     
+WWL_43                                     |WWL_43                                     
+WWL_42                                     |WWL_42                                     
+WWL_41                                     |WWL_41                                     
+WWL_40                                     |WWL_40                                     
+WWL_39                                     |WWL_39                                     
+WWL_38                                     |WWL_38                                     
+WWL_37                                     |WWL_37                                     
+WWL_36                                     |WWL_36                                     
+WWL_35                                     |WWL_35                                     
+WWL_34                                     |WWL_34                                     
+WWL_33                                     |WWL_33                                     
+WWL_32                                     |WWL_32                                     
+WWL_31                                     |WWL_31                                     
+WWL_30                                     |WWL_30                                     
+WWL_29                                     |WWL_29                                     
+WWL_28                                     |WWL_28                                     
+WWL_27                                     |WWL_27                                     
+WWL_26                                     |WWL_26                                     
+WWL_25                                     |WWL_25                                     
+WWL_24                                     |WWL_24                                     
+WWL_23                                     |WWL_23                                     
+WWL_22                                     |WWL_22                                     
+WWL_21                                     |WWL_21                                     
+WWL_20                                     |WWL_20                                     
+WWL_19                                     |WWL_19                                     
+WWL_18                                     |WWL_18                                     
+WWL_17                                     |WWL_17                                     
+WWL_16                                     |WWL_16                                     
+WWL_15                                     |WWL_15                                     
+WWL_14                                     |WWL_14                                     
+WWL_13                                     |WWL_13                                     
+WWL_12                                     |WWL_12                                     
+WWL_11                                     |WWL_11                                     
+WWL_10                                     |WWL_10                                     
+WWL_9                                      |WWL_9                                      
+WWL_8                                      |WWL_8                                      
+WWL_7                                      |WWL_7                                      
+WWL_6                                      |WWL_6                                      
+WWL_5                                      |WWL_5                                      
+WWL_4                                      |WWL_4                                      
+WWL_3                                      |WWL_3                                      
+WWL_2                                      |WWL_2                                      
+WWL_1                                      |WWL_1                                      
+WWL_0                                      |WWL_0                                      
+RWL_126                                    |RWL_126                                    
+RWL_127                                    |RWL_127                                    
+RWL_124                                    |RWL_124                                    
+RWL_125                                    |RWL_125                                    
+RWL_122                                    |RWL_122                                    
+RWL_123                                    |RWL_123                                    
+RWL_120                                    |RWL_120                                    
+RWL_121                                    |RWL_121                                    
+RWL_118                                    |RWL_118                                    
+RWL_119                                    |RWL_119                                    
+RWL_116                                    |RWL_116                                    
+RWL_117                                    |RWL_117                                    
+RWL_114                                    |RWL_114                                    
+RWL_115                                    |RWL_115                                    
+RWL_112                                    |RWL_112                                    
+RWL_113                                    |RWL_113                                    
+RWL_110                                    |RWL_110                                    
+RWL_111                                    |RWL_111                                    
+RWL_108                                    |RWL_108                                    
+RWL_109                                    |RWL_109                                    
+RWL_106                                    |RWL_106                                    
+RWL_107                                    |RWL_107                                    
+RWL_104                                    |RWL_104                                    
+RWL_105                                    |RWL_105                                    
+RWL_102                                    |RWL_102                                    
+RWL_103                                    |RWL_103                                    
+RWL_100                                    |RWL_100                                    
+RWL_101                                    |RWL_101                                    
+RWL_98                                     |RWL_98                                     
+RWL_99                                     |RWL_99                                     
+RWL_96                                     |RWL_96                                     
+RWL_97                                     |RWL_97                                     
+RWL_94                                     |RWL_94                                     
+RWL_95                                     |RWL_95                                     
+RWL_92                                     |RWL_92                                     
+RWL_93                                     |RWL_93                                     
+RWL_90                                     |RWL_90                                     
+RWL_91                                     |RWL_91                                     
+RWL_88                                     |RWL_88                                     
+RWL_89                                     |RWL_89                                     
+RWL_86                                     |RWL_86                                     
+RWL_87                                     |RWL_87                                     
+RWL_84                                     |RWL_84                                     
+RWL_85                                     |RWL_85                                     
+RWL_82                                     |RWL_82                                     
+RWL_83                                     |RWL_83                                     
+RWL_80                                     |RWL_80                                     
+RWL_81                                     |RWL_81                                     
+RWL_78                                     |RWL_78                                     
+RWL_79                                     |RWL_79                                     
+RWL_76                                     |RWL_76                                     
+RWL_77                                     |RWL_77                                     
+RWL_74                                     |RWL_74                                     
+RWL_75                                     |RWL_75                                     
+RWL_72                                     |RWL_72                                     
+RWL_73                                     |RWL_73                                     
+RWL_70                                     |RWL_70                                     
+RWL_71                                     |RWL_71                                     
+RWL_68                                     |RWL_68                                     
+RWL_69                                     |RWL_69                                     
+RWL_66                                     |RWL_66                                     
+RWL_67                                     |RWL_67                                     
+RWL_64                                     |RWL_64                                     
+RWL_65                                     |RWL_65                                     
+RWL_62                                     |RWL_62                                     
+RWL_63                                     |RWL_63                                     
+RWL_60                                     |RWL_60                                     
+RWL_61                                     |RWL_61                                     
+RWL_58                                     |RWL_58                                     
+RWL_59                                     |RWL_59                                     
+RWL_56                                     |RWL_56                                     
+RWL_57                                     |RWL_57                                     
+RWL_54                                     |RWL_54                                     
+RWL_55                                     |RWL_55                                     
+RWL_52                                     |RWL_52                                     
+RWL_53                                     |RWL_53                                     
+RWL_50                                     |RWL_50                                     
+RWL_51                                     |RWL_51                                     
+RWL_48                                     |RWL_48                                     
+RWL_49                                     |RWL_49                                     
+RWL_46                                     |RWL_46                                     
+RWL_47                                     |RWL_47                                     
+RWL_44                                     |RWL_44                                     
+RWL_45                                     |RWL_45                                     
+RWL_42                                     |RWL_42                                     
+RWL_43                                     |RWL_43                                     
+RWL_40                                     |RWL_40                                     
+RWL_41                                     |RWL_41                                     
+RWL_38                                     |RWL_38                                     
+RWL_39                                     |RWL_39                                     
+RWL_36                                     |RWL_36                                     
+RWL_37                                     |RWL_37                                     
+RWL_34                                     |RWL_34                                     
+RWL_35                                     |RWL_35                                     
+RWL_32                                     |RWL_32                                     
+RWL_33                                     |RWL_33                                     
+RWL_30                                     |RWL_30                                     
+RWL_31                                     |RWL_31                                     
+RWL_28                                     |RWL_28                                     
+RWL_29                                     |RWL_29                                     
+RWL_26                                     |RWL_26                                     
+RWL_27                                     |RWL_27                                     
+RWL_24                                     |RWL_24                                     
+RWL_25                                     |RWL_25                                     
+RWL_22                                     |RWL_22                                     
+RWL_23                                     |RWL_23                                     
+RWL_20                                     |RWL_20                                     
+RWL_21                                     |RWL_21                                     
+RWL_18                                     |RWL_18                                     
+RWL_19                                     |RWL_19                                     
+RWL_16                                     |RWL_16                                     
+RWL_17                                     |RWL_17                                     
+RWL_14                                     |RWL_14                                     
+RWL_15                                     |RWL_15                                     
+RWL_12                                     |RWL_12                                     
+RWL_13                                     |RWL_13                                     
+RWL_10                                     |RWL_10                                     
+RWL_11                                     |RWL_11                                     
+RWL_8                                      |RWL_8                                      
+RWL_9                                      |RWL_9                                      
+RWL_6                                      |RWL_6                                      
+RWL_7                                      |RWL_7                                      
+RWL_4                                      |RWL_4                                      
+RWL_5                                      |RWL_5                                      
+RWL_2                                      |RWL_2                                      
+RWL_3                                      |RWL_3                                      
+RWL_0                                      |RWL_0                                      
+RWL_1                                      |RWL_1                                      
+WBL_0                                      |WBL_0                                      
+WBLB_0                                     |WBLB_0                                     
+RBL_0                                      |RBL_0                                      
+WBL_1                                      |WBL_1                                      
+WBLB_1                                     |WBLB_1                                     
+RBL_1                                      |RBL_1                                      
+WBL_2                                      |WBL_2                                      
+WBLB_2                                     |WBLB_2                                     
+RBL_2                                      |RBL_2                                      
+WBL_3                                      |WBL_3                                      
+WBLB_3                                     |WBLB_3                                     
+RBL_3                                      |RBL_3                                      
+WBL_4                                      |WBL_4                                      
+WBLB_4                                     |WBLB_4                                     
+RBL_4                                      |RBL_4                                      
+WBL_5                                      |WBL_5                                      
+WBLB_5                                     |WBLB_5                                     
+RBL_5                                      |RBL_5                                      
+WBL_6                                      |WBL_6                                      
+WBLB_6                                     |WBLB_6                                     
+RBL_6                                      |RBL_6                                      
+WBL_7                                      |WBL_7                                      
+WBLB_7                                     |WBLB_7                                     
+RBL_7                                      |RBL_7                                      
+WBL_8                                      |WBL_8                                      
+WBLB_8                                     |WBLB_8                                     
+RBL_8                                      |RBL_8                                      
+WBL_9                                      |WBL_9                                      
+WBLB_9                                     |WBLB_9                                     
+RBL_9                                      |RBL_9                                      
+WBL_10                                     |WBL_10                                     
+WBLB_10                                    |WBLB_10                                    
+RBL_10                                     |RBL_10                                     
+WBL_11                                     |WBL_11                                     
+WBLB_11                                    |WBLB_11                                    
+RBL_11                                     |RBL_11                                     
+WBL_12                                     |WBL_12                                     
+WBLB_12                                    |WBLB_12                                    
+RBL_12                                     |RBL_12                                     
+WBL_13                                     |WBL_13                                     
+WBLB_13                                    |WBLB_13                                    
+RBL_13                                     |RBL_13                                     
+WBL_14                                     |WBL_14                                     
+WBLB_14                                    |WBLB_14                                    
+RBL_14                                     |RBL_14                                     
+WBL_15                                     |WBL_15                                     
+WBLB_15                                    |WBLB_15                                    
+RBL_15                                     |RBL_15                                     
+WBL_16                                     |WBL_16                                     
+WBLB_16                                    |WBLB_16                                    
+RBL_16                                     |RBL_16                                     
+WBL_17                                     |WBL_17                                     
+WBLB_17                                    |WBLB_17                                    
+RBL_17                                     |RBL_17                                     
+WBL_18                                     |WBL_18                                     
+WBLB_18                                    |WBLB_18                                    
+RBL_18                                     |RBL_18                                     
+WBL_19                                     |WBL_19                                     
+WBLB_19                                    |WBLB_19                                    
+RBL_19                                     |RBL_19                                     
+WBL_20                                     |WBL_20                                     
+WBLB_20                                    |WBLB_20                                    
+RBL_20                                     |RBL_20                                     
+WBL_21                                     |WBL_21                                     
+WBLB_21                                    |WBLB_21                                    
+RBL_21                                     |RBL_21                                     
+WBL_22                                     |WBL_22                                     
+WBLB_22                                    |WBLB_22                                    
+RBL_22                                     |RBL_22                                     
+WBL_23                                     |WBL_23                                     
+WBLB_23                                    |WBLB_23                                    
+RBL_23                                     |RBL_23                                     
+WBL_24                                     |WBL_24                                     
+WBLB_24                                    |WBLB_24                                    
+RBL_24                                     |RBL_24                                     
+WBL_25                                     |WBL_25                                     
+WBLB_25                                    |WBLB_25                                    
+RBL_25                                     |RBL_25                                     
+WBL_26                                     |WBL_26                                     
+WBLB_26                                    |WBLB_26                                    
+RBL_26                                     |RBL_26                                     
+WBL_27                                     |WBL_27                                     
+WBLB_27                                    |WBLB_27                                    
+RBL_27                                     |RBL_27                                     
+WBL_28                                     |WBL_28                                     
+WBLB_28                                    |WBLB_28                                    
+RBL_28                                     |RBL_28                                     
+WBL_29                                     |WBL_29                                     
+WBLB_29                                    |WBLB_29                                    
+RBL_29                                     |RBL_29                                     
+WBL_30                                     |WBL_30                                     
+WBLB_30                                    |WBLB_30                                    
+RBL_30                                     |RBL_30                                     
+WBL_31                                     |WBL_31                                     
+WBLB_31                                    |WBLB_31                                    
+RBL_31                                     |RBL_31                                     
+WBL_32                                     |WBL_32                                     
+WBLB_32                                    |WBLB_32                                    
+RBL_32                                     |RBL_32                                     
+WBL_33                                     |WBL_33                                     
+WBLB_33                                    |WBLB_33                                    
+RBL_33                                     |RBL_33                                     
+WBL_34                                     |WBL_34                                     
+WBLB_34                                    |WBLB_34                                    
+RBL_34                                     |RBL_34                                     
+WBL_35                                     |WBL_35                                     
+WBLB_35                                    |WBLB_35                                    
+RBL_35                                     |RBL_35                                     
+WBL_36                                     |WBL_36                                     
+WBLB_36                                    |WBLB_36                                    
+RBL_36                                     |RBL_36                                     
+WBL_37                                     |WBL_37                                     
+WBLB_37                                    |WBLB_37                                    
+RBL_37                                     |RBL_37                                     
+WBL_38                                     |WBL_38                                     
+WBLB_38                                    |WBLB_38                                    
+RBL_38                                     |RBL_38                                     
+WBL_39                                     |WBL_39                                     
+WBLB_39                                    |WBLB_39                                    
+RBL_39                                     |RBL_39                                     
+WBL_40                                     |WBL_40                                     
+WBLB_40                                    |WBLB_40                                    
+RBL_40                                     |RBL_40                                     
+WBL_41                                     |WBL_41                                     
+WBLB_41                                    |WBLB_41                                    
+RBL_41                                     |RBL_41                                     
+WBL_42                                     |WBL_42                                     
+WBLB_42                                    |WBLB_42                                    
+RBL_42                                     |RBL_42                                     
+WBL_43                                     |WBL_43                                     
+WBLB_43                                    |WBLB_43                                    
+RBL_43                                     |RBL_43                                     
+WBL_44                                     |WBL_44                                     
+WBLB_44                                    |WBLB_44                                    
+RBL_44                                     |RBL_44                                     
+WBL_45                                     |WBL_45                                     
+WBLB_45                                    |WBLB_45                                    
+RBL_45                                     |RBL_45                                     
+WBL_46                                     |WBL_46                                     
+WBLB_46                                    |WBLB_46                                    
+RBL_46                                     |RBL_46                                     
+WBL_47                                     |WBL_47                                     
+WBLB_47                                    |WBLB_47                                    
+RBL_47                                     |RBL_47                                     
+WBL_48                                     |WBL_48                                     
+WBLB_48                                    |WBLB_48                                    
+RBL_48                                     |RBL_48                                     
+WBL_49                                     |WBL_49                                     
+WBLB_49                                    |WBLB_49                                    
+RBL_49                                     |RBL_49                                     
+WBL_50                                     |WBL_50                                     
+WBLB_50                                    |WBLB_50                                    
+RBL_50                                     |RBL_50                                     
+WBL_51                                     |WBL_51                                     
+WBLB_51                                    |WBLB_51                                    
+RBL_51                                     |RBL_51                                     
+WBL_52                                     |WBL_52                                     
+WBLB_52                                    |WBLB_52                                    
+RBL_52                                     |RBL_52                                     
+WBL_53                                     |WBL_53                                     
+WBLB_53                                    |WBLB_53                                    
+RBL_53                                     |RBL_53                                     
+WBL_54                                     |WBL_54                                     
+WBLB_54                                    |WBLB_54                                    
+RBL_54                                     |RBL_54                                     
+WBL_55                                     |WBL_55                                     
+WBLB_55                                    |WBLB_55                                    
+RBL_55                                     |RBL_55                                     
+WBL_56                                     |WBL_56                                     
+WBLB_56                                    |WBLB_56                                    
+RBL_56                                     |RBL_56                                     
+WBL_57                                     |WBL_57                                     
+WBLB_57                                    |WBLB_57                                    
+RBL_57                                     |RBL_57                                     
+WBL_58                                     |WBL_58                                     
+WBLB_58                                    |WBLB_58                                    
+RBL_58                                     |RBL_58                                     
+WBL_59                                     |WBL_59                                     
+WBLB_59                                    |WBLB_59                                    
+RBL_59                                     |RBL_59                                     
+WBL_60                                     |WBL_60                                     
+WBLB_60                                    |WBLB_60                                    
+RBL_60                                     |RBL_60                                     
+WBL_61                                     |WBL_61                                     
+WBLB_61                                    |WBLB_61                                    
+RBL_61                                     |RBL_61                                     
+WBL_62                                     |WBL_62                                     
+WBLB_62                                    |WBLB_62                                    
+RBL_62                                     |RBL_62                                     
+WBL_63                                     |WBL_63                                     
+WBLB_63                                    |WBLB_63                                    
+RBL_63                                     |RBL_63                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sram8t_array_128x64 and sram8t_array_128x64 are equivalent.
+Circuits match uniquely.

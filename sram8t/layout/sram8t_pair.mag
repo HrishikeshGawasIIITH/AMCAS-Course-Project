@@ -1,0 +1,15 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 0
+use sram8t_cell r0
+timestamp 0
+transform 1 0 0 0 1 0
+box 0 0 756 710
+use sram8t_cell r1
+timestamp 0
+transform 1 0 0 0 -1 1420
+box 0 0 756 710
+<< properties >>
+string FIXED_BBOX 0 0 756 1420
+<< end >>

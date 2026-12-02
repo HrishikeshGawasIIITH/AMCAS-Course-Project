@@ -1,0 +1,214 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   4%|▍         | 6/148 [00:00<00:03, 44.37it/s]Loading weights:  18%|█▊        | 26/148 [00:00<00:00, 124.00it/s]Loading weights:  51%|█████▏    | 76/148 [00:00<00:00, 267.08it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 366.74it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (287644 > 1024). Running this sequence through the model will result in indexing errors
+gpt2 2-D weight tensors: 50 params: 124318464
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+{'exp': 'clean', 'fmt': 'fp16', 'value': 31.02356792871053, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 1e-07, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 1e-07, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 1e-07, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 1e-06, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 1e-06, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 1e-06, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 1e-05, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 1e-05, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 1e-05, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 0.0001, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 0.0001, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 0.0001, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 0.001, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 0.001, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'fp16', 'ber': 0.001, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'clean', 'fmt': 'int8', 'value': 32.07296544540126, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 1e-06, 'map': 0, 'value': 30083.820538839973, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 1e-06, 'map': 1, 'value': 32.17261998727379, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 1e-06, 'map': 2, 'value': 697335.322118025, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 1e-05, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 1e-05, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 1e-05, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 0.0001, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 0.0001, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 0.0001, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 0.001, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 0.001, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 0.001, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 0.01, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 0.01, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int8', 'ber': 0.01, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'bitpos', 'fmt': 'int8', 'bit': 0, 'ber': 0.001, 'map': 0, 'value': 32.07628891288468, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'bitpos', 'fmt': 'int8', 'bit': 1, 'ber': 0.001, 'map': 0, 'value': 32.11516523465093, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'bitpos', 'fmt': 'int8', 'bit': 2, 'ber': 0.001, 'map': 0, 'value': 32.22928309075965, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'bitpos', 'fmt': 'int8', 'bit': 3, 'ber': 0.001, 'map': 0, 'value': 37.405436803286044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'bitpos', 'fmt': 'int8', 'bit': 4, 'ber': 0.001, 'map': 0, 'value': 510.5239666582242, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'bitpos', 'fmt': 'int8', 'bit': 5, 'ber': 0.001, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'bitpos', 'fmt': 'int8', 'bit': 6, 'ber': 0.001, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'bitpos', 'fmt': 'int8', 'bit': 7, 'ber': 0.001, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.8, 'policy': 'allL', 'map': 0, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 1.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.8, 'policy': 'allL', 'map': 1, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 1.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.8, 'policy': 'allL', 'map': 2, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 1.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.6, 'policy': 'allL', 'map': 0, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.6, 'policy': 'allL', 'map': 1, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.6, 'policy': 'allL', 'map': 2, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.4, 'policy': 'allL', 'map': 0, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.4, 'policy': 'allL', 'map': 1, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.4, 'policy': 'allL', 'map': 2, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.3, 'policy': 'allL', 'map': 0, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.3, 'policy': 'allL', 'map': 1, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.3, 'policy': 'allL', 'map': 2, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.2, 'policy': 'allL', 'map': 0, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.2, 'policy': 'allL', 'map': 1, 'value': 32.07159058187539, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.2, 'policy': 'allL', 'map': 2, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.1, 'policy': 'allL', 'map': 0, 'value': 32.0731795562597, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.1, 'policy': 'allL', 'map': 1, 'value': 32.073245319167434, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.1, 'policy': 'allL', 'map': 2, 'value': 32.072937916966005, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.1, 'policy': 'msb1H', 'map': 0, 'value': 32.0731795562597, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.1, 'policy': 'msb1H', 'map': 1, 'value': 32.072200775431966, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.1, 'policy': 'msb1H', 'map': 2, 'value': 32.073006738098414, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.1, 'policy': 'msbH', 'map': 0, 'value': 32.07296238668506, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.1, 'policy': 'msbH', 'map': 1, 'value': 32.07296544540126, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.1, 'policy': 'msbH', 'map': 2, 'value': 32.072937916966005, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.1, 'policy': 'embH', 'map': 0, 'value': 32.0731795562597, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.1, 'policy': 'embH', 'map': 1, 'value': 32.073248377910616, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.1, 'policy': 'embH', 'map': 2, 'value': 32.07291497662135, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.0, 'policy': 'allL', 'map': 0, 'value': 32.07833394182697, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.0, 'policy': 'allL', 'map': 1, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.0, 'policy': 'allL', 'map': 2, 'value': 32.09457337568127, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.0, 'policy': 'msb1H', 'map': 0, 'value': 32.07723263853724, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.0, 'policy': 'msb1H', 'map': 1, 'value': 32.07000321542918, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.0, 'policy': 'msb1H', 'map': 2, 'value': 32.07490931853968, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.0, 'policy': 'msbH', 'map': 0, 'value': 32.0727666294554, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.0, 'policy': 'msbH', 'map': 1, 'value': 32.07339060979046, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.0, 'policy': 'msbH', 'map': 2, 'value': 32.073185673733796, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.0, 'policy': 'embH', 'map': 0, 'value': 32.07885248521815, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.0, 'policy': 'embH', 'map': 1, 'value': 32.070588910857644, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 1.0, 'policy': 'embH', 'map': 2, 'value': 32.09457031490438, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.9, 'policy': 'allL', 'map': 0, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.9, 'policy': 'allL', 'map': 1, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.9, 'policy': 'allL', 'map': 2, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.9, 'policy': 'msb1H', 'map': 0, 'value': 5033.06896706455, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.9, 'policy': 'msb1H', 'map': 1, 'value': 4005.705529273697, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.9, 'policy': 'msb1H', 'map': 2, 'value': 130412.40696646151, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.9, 'policy': 'msbH', 'map': 0, 'value': 32.36834252003255, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.9, 'policy': 'msbH', 'map': 1, 'value': 32.586506964294095, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.9, 'policy': 'msbH', 'map': 2, 'value': 32.35414133172267, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.9, 'policy': 'embH', 'map': 0, 'value': 43.48700584558457, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.9, 'policy': 'embH', 'map': 1, 'value': 44.592479413260754, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.9, 'policy': 'embH', 'map': 2, 'value': 45.63353889025707, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.85, 'policy': 'allL', 'map': 0, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.85, 'policy': 'allL', 'map': 1, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.85, 'policy': 'allL', 'map': 2, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.85, 'policy': 'msb1H', 'map': 0, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.85, 'policy': 'msb1H', 'map': 1, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.85, 'policy': 'msb1H', 'map': 2, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.85, 'policy': 'msbH', 'map': 0, 'value': 37.19064861094718, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.85, 'policy': 'msbH', 'map': 1, 'value': 38.512345464882046, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.85, 'policy': 'msbH', 'map': 2, 'value': 58.46908392409289, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.85, 'policy': 'embH', 'map': 0, 'value': 1817.186748809867, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.85, 'policy': 'embH', 'map': 1, 'value': 2003.3196361508326, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.85, 'policy': 'embH', 'map': 2, 'value': 2871.043851582438, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.8, 'policy': 'allL', 'map': 0, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.8, 'policy': 'allL', 'map': 1, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.8, 'policy': 'allL', 'map': 2, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.8, 'policy': 'msb1H', 'map': 0, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.8, 'policy': 'msb1H', 'map': 1, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.8, 'policy': 'msb1H', 'map': 2, 'value': 485165195.4097903, 'total_bits': 994547712, 'frac_H': 0.125, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.8, 'policy': 'msbH', 'map': 0, 'value': 6322.557796316309, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.8, 'policy': 'msbH', 'map': 1, 'value': 3683.553907158603, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.8, 'policy': 'msbH', 'map': 2, 'value': 3712.9804432931405, 'total_bits': 994547712, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.8, 'policy': 'embH', 'map': 0, 'value': 1176242.1236928117, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.8, 'policy': 'embH', 'map': 1, 'value': 3325335.93709447, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int8', 'V': 0.8, 'policy': 'embH', 'map': 2, 'value': 2224062.081003942, 'total_bits': 994547712, 'frac_H': 0.31679773649713044, 'model': 'gpt2', 'metric': 'ppl'}
+int8 done 1216s
+{'exp': 'clean', 'fmt': 'int4', 'value': 35.319152236280814, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 1e-06, 'map': 0, 'value': 17950.61470388546, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 1e-06, 'map': 1, 'value': 35.36194034612048, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 1e-06, 'map': 2, 'value': 409329.5779880014, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 1e-05, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 1e-05, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 1e-05, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 0.0001, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 0.0001, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 0.0001, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 0.001, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 0.001, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 0.001, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 0.01, 'map': 0, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 0.01, 'map': 1, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'uniform', 'fmt': 'int4', 'ber': 0.01, 'map': 2, 'value': 485165195.4097903, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.8, 'policy': 'allL', 'map': 0, 'value': 35.319152236280814, 'total_bits': 654809088, 'frac_H': 1.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.8, 'policy': 'allL', 'map': 1, 'value': 35.319152236280814, 'total_bits': 654809088, 'frac_H': 1.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.8, 'policy': 'allL', 'map': 2, 'value': 35.319152236280814, 'total_bits': 654809088, 'frac_H': 1.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.6, 'policy': 'allL', 'map': 0, 'value': 35.319152236280814, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.6, 'policy': 'allL', 'map': 1, 'value': 35.319152236280814, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.6, 'policy': 'allL', 'map': 2, 'value': 35.319152236280814, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.4, 'policy': 'allL', 'map': 0, 'value': 35.319152236280814, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.4, 'policy': 'allL', 'map': 1, 'value': 35.31912697406358, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.4, 'policy': 'allL', 'map': 2, 'value': 35.319152236280814, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.3, 'policy': 'allL', 'map': 0, 'value': 35.319152236280814, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.3, 'policy': 'allL', 'map': 1, 'value': 35.318879405290836, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.3, 'policy': 'allL', 'map': 2, 'value': 35.319152236280814, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.2, 'policy': 'allL', 'map': 0, 'value': 35.319152236280814, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.2, 'policy': 'allL', 'map': 1, 'value': 35.31867730962, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.2, 'policy': 'allL', 'map': 2, 'value': 35.319152236280814, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.1, 'policy': 'allL', 'map': 0, 'value': 35.31904108266013, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.1, 'policy': 'allL', 'map': 1, 'value': 35.31884067019768, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.1, 'policy': 'allL', 'map': 2, 'value': 35.319281915947094, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.1, 'policy': 'msb1H', 'map': 0, 'value': 35.31904108266013, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.1, 'policy': 'msb1H', 'map': 1, 'value': 35.31884067019768, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.1, 'policy': 'msb1H', 'map': 2, 'value': 35.319281915947094, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.1, 'policy': 'msbH', 'map': 0, 'value': 35.319177498516126, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.1, 'policy': 'msbH', 'map': 1, 'value': 35.31884067019768, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.1, 'policy': 'msbH', 'map': 2, 'value': 35.319268442712854, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.1, 'policy': 'embH', 'map': 0, 'value': 35.31903771437405, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.1, 'policy': 'embH', 'map': 1, 'value': 35.31884067019768, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.1, 'policy': 'embH', 'map': 2, 'value': 35.319268442712854, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.0, 'policy': 'allL', 'map': 0, 'value': 35.31766684861164, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.0, 'policy': 'allL', 'map': 1, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.0, 'policy': 'allL', 'map': 2, 'value': 35.32144443665634, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.0, 'policy': 'msb1H', 'map': 0, 'value': 35.319094975281025, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.0, 'policy': 'msb1H', 'map': 1, 'value': 35.313923342541315, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.0, 'policy': 'msb1H', 'map': 2, 'value': 35.31899561082521, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.0, 'policy': 'msbH', 'map': 0, 'value': 35.31929538918648, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.0, 'policy': 'msbH', 'map': 1, 'value': 35.32004989879493, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.0, 'policy': 'msbH', 'map': 2, 'value': 35.32130127504036, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.0, 'policy': 'embH', 'map': 0, 'value': 35.31805250448522, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.0, 'policy': 'embH', 'map': 1, 'value': 35.32080442452163, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 1.0, 'policy': 'embH', 'map': 2, 'value': 35.321360223870784, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.9, 'policy': 'allL', 'map': 0, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.9, 'policy': 'allL', 'map': 1, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.9, 'policy': 'allL', 'map': 2, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.9, 'policy': 'msb1H', 'map': 0, 'value': 2810.804994714581, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.9, 'policy': 'msb1H', 'map': 1, 'value': 2386.865510684266, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.9, 'policy': 'msb1H', 'map': 2, 'value': 139073.94370023528, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.9, 'policy': 'msbH', 'map': 0, 'value': 36.056776942542285, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.9, 'policy': 'msbH', 'map': 1, 'value': 36.09889910458209, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.9, 'policy': 'msbH', 'map': 2, 'value': 35.70986254181092, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.9, 'policy': 'embH', 'map': 0, 'value': 42.38100990168733, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.9, 'policy': 'embH', 'map': 1, 'value': 40.610889129585885, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.9, 'policy': 'embH', 'map': 2, 'value': 41.971912985094036, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.85, 'policy': 'allL', 'map': 0, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.85, 'policy': 'allL', 'map': 1, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.85, 'policy': 'allL', 'map': 2, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.85, 'policy': 'msb1H', 'map': 0, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.85, 'policy': 'msb1H', 'map': 1, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.85, 'policy': 'msb1H', 'map': 2, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.85, 'policy': 'msbH', 'map': 0, 'value': 41.02124327529561, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.85, 'policy': 'msbH', 'map': 1, 'value': 43.322454637816136, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.85, 'policy': 'msbH', 'map': 2, 'value': 69.53256182965595, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.85, 'policy': 'embH', 'map': 0, 'value': 192.17211068498216, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.85, 'policy': 'embH', 'map': 1, 'value': 142.89594646412453, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.85, 'policy': 'embH', 'map': 2, 'value': 223.09466913973384, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.8, 'policy': 'allL', 'map': 0, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.8, 'policy': 'allL', 'map': 1, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.8, 'policy': 'allL', 'map': 2, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.0, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.8, 'policy': 'msb1H', 'map': 0, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.8, 'policy': 'msb1H', 'map': 1, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.8, 'policy': 'msb1H', 'map': 2, 'value': 485165195.4097903, 'total_bits': 654809088, 'frac_H': 0.1898545183294707, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.8, 'policy': 'msbH', 'map': 0, 'value': 41413.59306878063, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.8, 'policy': 'msbH', 'map': 1, 'value': 13589.120701310687, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.8, 'policy': 'msbH', 'map': 2, 'value': 11083.546300911034, 'total_bits': 654809088, 'frac_H': 0.5, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.8, 'policy': 'embH', 'map': 0, 'value': 53480.66278059476, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.8, 'policy': 'embH', 'map': 1, 'value': 161698.51857719306, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+{'exp': 'sram', 'fmt': 'int4', 'V': 0.8, 'policy': 'embH', 'map': 2, 'value': 39260.639348616845, 'total_bits': 654809088, 'frac_H': 0.4811638533642343, 'model': 'gpt2', 'metric': 'ppl'}
+int4 done 2080s
+ALL_DONE

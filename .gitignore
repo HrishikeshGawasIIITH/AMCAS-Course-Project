@@ -1,0 +1,25 @@
+# Third-party PDK and OpenRAM macros (several GB; download from the sky130 / OpenRAM sources)
+pdk/
+
+# Local tool environments
+_tools/venv/
+**/node_modules/
+__pycache__/
+*.pyc
+
+# SPICE run directories and raw waveforms (regenerate with the sweep / characterisation scripts)
+**/runs/
+*.raw
+
+# Downloaded papers (copyrighted; the folder README and reading guides are kept)
+references/**/*.pdf
+references/failed.csv
+
+# Local editor / agent settings
+.claude/
+*.bak
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

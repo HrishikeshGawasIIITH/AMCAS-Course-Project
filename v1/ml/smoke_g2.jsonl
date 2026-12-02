@@ -1,0 +1,34 @@
+{"exp": "clean", "fmt": "fp16", "value": 32.96469044746937, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-07, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-06, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-05, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "fp16", "ber": 0.0001, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "fp16", "ber": 0.001, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "clean", "fmt": "int8", "value": 33.994319191030314, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "int8", "ber": 1e-06, "map": 0, "value": 21933.956596751636, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "int8", "ber": 1e-05, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.0001, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.001, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.01, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "bitpos", "fmt": "int8", "bit": 0, "ber": 0.001, "map": 0, "value": 34.006433277588435, "model": "gpt2", "metric": "ppl"}
+{"exp": "bitpos", "fmt": "int8", "bit": 1, "ber": 0.001, "map": 0, "value": 34.019234605061584, "model": "gpt2", "metric": "ppl"}
+{"exp": "bitpos", "fmt": "int8", "bit": 2, "ber": 0.001, "map": 0, "value": 34.17903335380349, "model": "gpt2", "metric": "ppl"}
+{"exp": "bitpos", "fmt": "int8", "bit": 3, "ber": 0.001, "map": 0, "value": 41.67727859016833, "model": "gpt2", "metric": "ppl"}
+{"exp": "bitpos", "fmt": "int8", "bit": 4, "ber": 0.001, "map": 0, "value": 584.9908146349579, "model": "gpt2", "metric": "ppl"}
+{"exp": "bitpos", "fmt": "int8", "bit": 5, "ber": 0.001, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "bitpos", "fmt": "int8", "bit": 6, "ber": 0.001, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "bitpos", "fmt": "int8", "bit": 7, "ber": 0.001, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "sram", "fmt": "int8", "V": 1.8, "policy": "allL", "map": 0, "value": 33.99443914342569, "model": "gpt2", "metric": "ppl"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "allL", "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "msb1H", "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "msbH", "map": 0, "value": 122.18133880035964, "model": "gpt2", "metric": "ppl"}
+{"exp": "clean", "fmt": "int4", "value": 1968.5674203538001, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "int4", "ber": 1e-06, "map": 0, "value": 10957.081281097044, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "int4", "ber": 1e-05, "map": 0, "value": 59609189.8641101, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.0001, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.001, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.01, "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "sram", "fmt": "int4", "V": 1.8, "policy": "allL", "map": 0, "value": 1968.5674203538001, "model": "gpt2", "metric": "ppl"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "allL", "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "msb1H", "map": 0, "value": 485165195.4097903, "model": "gpt2", "metric": "ppl"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "msbH", "map": 0, "value": 129536827.93880256, "model": "gpt2", "metric": "ppl"}

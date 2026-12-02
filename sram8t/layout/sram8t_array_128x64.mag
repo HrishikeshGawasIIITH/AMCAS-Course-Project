@@ -1,0 +1,1432 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 0
+<< metal1 >>
+rect -340 -48 0 48
+rect -340 1372 0 1468
+rect -340 2792 0 2888
+rect -340 4212 0 4308
+rect -340 5632 0 5728
+rect -340 7052 0 7148
+rect -340 8472 0 8568
+rect -340 9892 0 9988
+rect -340 11312 0 11408
+rect -340 12732 0 12828
+rect -340 14152 0 14248
+rect -340 15572 0 15668
+rect -340 16992 0 17088
+rect -340 18412 0 18508
+rect -340 19832 0 19928
+rect -340 21252 0 21348
+rect -340 22672 0 22768
+rect -340 24092 0 24188
+rect -340 25512 0 25608
+rect -340 26932 0 27028
+rect -340 28352 0 28448
+rect -340 29772 0 29868
+rect -340 31192 0 31288
+rect -340 32612 0 32708
+rect -340 34032 0 34128
+rect -340 35452 0 35548
+rect -340 36872 0 36968
+rect -340 38292 0 38388
+rect -340 39712 0 39808
+rect -340 41132 0 41228
+rect -340 42552 0 42648
+rect -340 43972 0 44068
+rect -340 45392 0 45488
+rect -340 46812 0 46908
+rect -340 48232 0 48328
+rect -340 49652 0 49748
+rect -340 51072 0 51168
+rect -340 52492 0 52588
+rect -340 53912 0 54008
+rect -340 55332 0 55428
+rect -340 56752 0 56848
+rect -340 58172 0 58268
+rect -340 59592 0 59688
+rect -340 61012 0 61108
+rect -340 62432 0 62528
+rect -340 63852 0 63948
+rect -340 65272 0 65368
+rect -340 66692 0 66788
+rect -340 68112 0 68208
+rect -340 69532 0 69628
+rect -340 70952 0 71048
+rect -340 72372 0 72468
+rect -340 73792 0 73888
+rect -340 75212 0 75308
+rect -340 76632 0 76728
+rect -340 78052 0 78148
+rect -340 79472 0 79568
+rect -340 80892 0 80988
+rect -340 82312 0 82408
+rect -340 83732 0 83828
+rect -340 85152 0 85248
+rect -340 86572 0 86668
+rect -340 87992 0 88088
+rect -340 89412 0 89508
+rect -340 90832 0 90928
+rect -200 662 0 758
+rect -200 2082 0 2178
+rect -200 3502 0 3598
+rect -200 4922 0 5018
+rect -200 6342 0 6438
+rect -200 7762 0 7858
+rect -200 9182 0 9278
+rect -200 10602 0 10698
+rect -200 12022 0 12118
+rect -200 13442 0 13538
+rect -200 14862 0 14958
+rect -200 16282 0 16378
+rect -200 17702 0 17798
+rect -200 19122 0 19218
+rect -200 20542 0 20638
+rect -200 21962 0 22058
+rect -200 23382 0 23478
+rect -200 24802 0 24898
+rect -200 26222 0 26318
+rect -200 27642 0 27738
+rect -200 29062 0 29158
+rect -200 30482 0 30578
+rect -200 31902 0 31998
+rect -200 33322 0 33418
+rect -200 34742 0 34838
+rect -200 36162 0 36258
+rect -200 37582 0 37678
+rect -200 39002 0 39098
+rect -200 40422 0 40518
+rect -200 41842 0 41938
+rect -200 43262 0 43358
+rect -200 44682 0 44778
+rect -200 46102 0 46198
+rect -200 47522 0 47618
+rect -200 48942 0 49038
+rect -200 50362 0 50458
+rect -200 51782 0 51878
+rect -200 53202 0 53298
+rect -200 54622 0 54718
+rect -200 56042 0 56138
+rect -200 57462 0 57558
+rect -200 58882 0 58978
+rect -200 60302 0 60398
+rect -200 61722 0 61818
+rect -200 63142 0 63238
+rect -200 64562 0 64658
+rect -200 65982 0 66078
+rect -200 67402 0 67498
+rect -200 68822 0 68918
+rect -200 70242 0 70338
+rect -200 71662 0 71758
+rect -200 73082 0 73178
+rect -200 74502 0 74598
+rect -200 75922 0 76018
+rect -200 77342 0 77438
+rect -200 78762 0 78858
+rect -200 80182 0 80278
+rect -200 81602 0 81698
+rect -200 83022 0 83118
+rect -200 84442 0 84538
+rect -200 85862 0 85958
+rect -200 87282 0 87378
+rect -200 88702 0 88798
+rect -200 90122 0 90218
+rect -400 150 0 196
+rect -400 76 0 122
+rect -400 1224 0 1270
+rect -400 1298 0 1344
+rect -400 1570 0 1616
+rect -400 1496 0 1542
+rect -400 2644 0 2690
+rect -400 2718 0 2764
+rect -400 2990 0 3036
+rect -400 2916 0 2962
+rect -400 4064 0 4110
+rect -400 4138 0 4184
+rect -400 4410 0 4456
+rect -400 4336 0 4382
+rect -400 5484 0 5530
+rect -400 5558 0 5604
+rect -400 5830 0 5876
+rect -400 5756 0 5802
+rect -400 6904 0 6950
+rect -400 6978 0 7024
+rect -400 7250 0 7296
+rect -400 7176 0 7222
+rect -400 8324 0 8370
+rect -400 8398 0 8444
+rect -400 8670 0 8716
+rect -400 8596 0 8642
+rect -400 9744 0 9790
+rect -400 9818 0 9864
+rect -400 10090 0 10136
+rect -400 10016 0 10062
+rect -400 11164 0 11210
+rect -400 11238 0 11284
+rect -400 11510 0 11556
+rect -400 11436 0 11482
+rect -400 12584 0 12630
+rect -400 12658 0 12704
+rect -400 12930 0 12976
+rect -400 12856 0 12902
+rect -400 14004 0 14050
+rect -400 14078 0 14124
+rect -400 14350 0 14396
+rect -400 14276 0 14322
+rect -400 15424 0 15470
+rect -400 15498 0 15544
+rect -400 15770 0 15816
+rect -400 15696 0 15742
+rect -400 16844 0 16890
+rect -400 16918 0 16964
+rect -400 17190 0 17236
+rect -400 17116 0 17162
+rect -400 18264 0 18310
+rect -400 18338 0 18384
+rect -400 18610 0 18656
+rect -400 18536 0 18582
+rect -400 19684 0 19730
+rect -400 19758 0 19804
+rect -400 20030 0 20076
+rect -400 19956 0 20002
+rect -400 21104 0 21150
+rect -400 21178 0 21224
+rect -400 21450 0 21496
+rect -400 21376 0 21422
+rect -400 22524 0 22570
+rect -400 22598 0 22644
+rect -400 22870 0 22916
+rect -400 22796 0 22842
+rect -400 23944 0 23990
+rect -400 24018 0 24064
+rect -400 24290 0 24336
+rect -400 24216 0 24262
+rect -400 25364 0 25410
+rect -400 25438 0 25484
+rect -400 25710 0 25756
+rect -400 25636 0 25682
+rect -400 26784 0 26830
+rect -400 26858 0 26904
+rect -400 27130 0 27176
+rect -400 27056 0 27102
+rect -400 28204 0 28250
+rect -400 28278 0 28324
+rect -400 28550 0 28596
+rect -400 28476 0 28522
+rect -400 29624 0 29670
+rect -400 29698 0 29744
+rect -400 29970 0 30016
+rect -400 29896 0 29942
+rect -400 31044 0 31090
+rect -400 31118 0 31164
+rect -400 31390 0 31436
+rect -400 31316 0 31362
+rect -400 32464 0 32510
+rect -400 32538 0 32584
+rect -400 32810 0 32856
+rect -400 32736 0 32782
+rect -400 33884 0 33930
+rect -400 33958 0 34004
+rect -400 34230 0 34276
+rect -400 34156 0 34202
+rect -400 35304 0 35350
+rect -400 35378 0 35424
+rect -400 35650 0 35696
+rect -400 35576 0 35622
+rect -400 36724 0 36770
+rect -400 36798 0 36844
+rect -400 37070 0 37116
+rect -400 36996 0 37042
+rect -400 38144 0 38190
+rect -400 38218 0 38264
+rect -400 38490 0 38536
+rect -400 38416 0 38462
+rect -400 39564 0 39610
+rect -400 39638 0 39684
+rect -400 39910 0 39956
+rect -400 39836 0 39882
+rect -400 40984 0 41030
+rect -400 41058 0 41104
+rect -400 41330 0 41376
+rect -400 41256 0 41302
+rect -400 42404 0 42450
+rect -400 42478 0 42524
+rect -400 42750 0 42796
+rect -400 42676 0 42722
+rect -400 43824 0 43870
+rect -400 43898 0 43944
+rect -400 44170 0 44216
+rect -400 44096 0 44142
+rect -400 45244 0 45290
+rect -400 45318 0 45364
+rect -400 45590 0 45636
+rect -400 45516 0 45562
+rect -400 46664 0 46710
+rect -400 46738 0 46784
+rect -400 47010 0 47056
+rect -400 46936 0 46982
+rect -400 48084 0 48130
+rect -400 48158 0 48204
+rect -400 48430 0 48476
+rect -400 48356 0 48402
+rect -400 49504 0 49550
+rect -400 49578 0 49624
+rect -400 49850 0 49896
+rect -400 49776 0 49822
+rect -400 50924 0 50970
+rect -400 50998 0 51044
+rect -400 51270 0 51316
+rect -400 51196 0 51242
+rect -400 52344 0 52390
+rect -400 52418 0 52464
+rect -400 52690 0 52736
+rect -400 52616 0 52662
+rect -400 53764 0 53810
+rect -400 53838 0 53884
+rect -400 54110 0 54156
+rect -400 54036 0 54082
+rect -400 55184 0 55230
+rect -400 55258 0 55304
+rect -400 55530 0 55576
+rect -400 55456 0 55502
+rect -400 56604 0 56650
+rect -400 56678 0 56724
+rect -400 56950 0 56996
+rect -400 56876 0 56922
+rect -400 58024 0 58070
+rect -400 58098 0 58144
+rect -400 58370 0 58416
+rect -400 58296 0 58342
+rect -400 59444 0 59490
+rect -400 59518 0 59564
+rect -400 59790 0 59836
+rect -400 59716 0 59762
+rect -400 60864 0 60910
+rect -400 60938 0 60984
+rect -400 61210 0 61256
+rect -400 61136 0 61182
+rect -400 62284 0 62330
+rect -400 62358 0 62404
+rect -400 62630 0 62676
+rect -400 62556 0 62602
+rect -400 63704 0 63750
+rect -400 63778 0 63824
+rect -400 64050 0 64096
+rect -400 63976 0 64022
+rect -400 65124 0 65170
+rect -400 65198 0 65244
+rect -400 65470 0 65516
+rect -400 65396 0 65442
+rect -400 66544 0 66590
+rect -400 66618 0 66664
+rect -400 66890 0 66936
+rect -400 66816 0 66862
+rect -400 67964 0 68010
+rect -400 68038 0 68084
+rect -400 68310 0 68356
+rect -400 68236 0 68282
+rect -400 69384 0 69430
+rect -400 69458 0 69504
+rect -400 69730 0 69776
+rect -400 69656 0 69702
+rect -400 70804 0 70850
+rect -400 70878 0 70924
+rect -400 71150 0 71196
+rect -400 71076 0 71122
+rect -400 72224 0 72270
+rect -400 72298 0 72344
+rect -400 72570 0 72616
+rect -400 72496 0 72542
+rect -400 73644 0 73690
+rect -400 73718 0 73764
+rect -400 73990 0 74036
+rect -400 73916 0 73962
+rect -400 75064 0 75110
+rect -400 75138 0 75184
+rect -400 75410 0 75456
+rect -400 75336 0 75382
+rect -400 76484 0 76530
+rect -400 76558 0 76604
+rect -400 76830 0 76876
+rect -400 76756 0 76802
+rect -400 77904 0 77950
+rect -400 77978 0 78024
+rect -400 78250 0 78296
+rect -400 78176 0 78222
+rect -400 79324 0 79370
+rect -400 79398 0 79444
+rect -400 79670 0 79716
+rect -400 79596 0 79642
+rect -400 80744 0 80790
+rect -400 80818 0 80864
+rect -400 81090 0 81136
+rect -400 81016 0 81062
+rect -400 82164 0 82210
+rect -400 82238 0 82284
+rect -400 82510 0 82556
+rect -400 82436 0 82482
+rect -400 83584 0 83630
+rect -400 83658 0 83704
+rect -400 83930 0 83976
+rect -400 83856 0 83902
+rect -400 85004 0 85050
+rect -400 85078 0 85124
+rect -400 85350 0 85396
+rect -400 85276 0 85322
+rect -400 86424 0 86470
+rect -400 86498 0 86544
+rect -400 86770 0 86816
+rect -400 86696 0 86742
+rect -400 87844 0 87890
+rect -400 87918 0 87964
+rect -400 88190 0 88236
+rect -400 88116 0 88162
+rect -400 89264 0 89310
+rect -400 89338 0 89384
+rect -400 89610 0 89656
+rect -400 89536 0 89582
+rect -400 90684 0 90730
+rect -400 90758 0 90804
+<< metal2 >>
+rect -320 -48 -260 90928
+rect -180 -48 -120 90928
+<< via1 >>
+rect -316 -26 -264 26
+rect -316 1394 -264 1446
+rect -316 2814 -264 2866
+rect -316 4234 -264 4286
+rect -316 5654 -264 5706
+rect -316 7074 -264 7126
+rect -316 8494 -264 8546
+rect -316 9914 -264 9966
+rect -316 11334 -264 11386
+rect -316 12754 -264 12806
+rect -316 14174 -264 14226
+rect -316 15594 -264 15646
+rect -316 17014 -264 17066
+rect -316 18434 -264 18486
+rect -316 19854 -264 19906
+rect -316 21274 -264 21326
+rect -316 22694 -264 22746
+rect -316 24114 -264 24166
+rect -316 25534 -264 25586
+rect -316 26954 -264 27006
+rect -316 28374 -264 28426
+rect -316 29794 -264 29846
+rect -316 31214 -264 31266
+rect -316 32634 -264 32686
+rect -316 34054 -264 34106
+rect -316 35474 -264 35526
+rect -316 36894 -264 36946
+rect -316 38314 -264 38366
+rect -316 39734 -264 39786
+rect -316 41154 -264 41206
+rect -316 42574 -264 42626
+rect -316 43994 -264 44046
+rect -316 45414 -264 45466
+rect -316 46834 -264 46886
+rect -316 48254 -264 48306
+rect -316 49674 -264 49726
+rect -316 51094 -264 51146
+rect -316 52514 -264 52566
+rect -316 53934 -264 53986
+rect -316 55354 -264 55406
+rect -316 56774 -264 56826
+rect -316 58194 -264 58246
+rect -316 59614 -264 59666
+rect -316 61034 -264 61086
+rect -316 62454 -264 62506
+rect -316 63874 -264 63926
+rect -316 65294 -264 65346
+rect -316 66714 -264 66766
+rect -316 68134 -264 68186
+rect -316 69554 -264 69606
+rect -316 70974 -264 71026
+rect -316 72394 -264 72446
+rect -316 73814 -264 73866
+rect -316 75234 -264 75286
+rect -316 76654 -264 76706
+rect -316 78074 -264 78126
+rect -316 79494 -264 79546
+rect -316 80914 -264 80966
+rect -316 82334 -264 82386
+rect -316 83754 -264 83806
+rect -316 85174 -264 85226
+rect -316 86594 -264 86646
+rect -316 88014 -264 88066
+rect -316 89434 -264 89486
+rect -316 90854 -264 90906
+rect -176 684 -124 736
+rect -176 2104 -124 2156
+rect -176 3524 -124 3576
+rect -176 4944 -124 4996
+rect -176 6364 -124 6416
+rect -176 7784 -124 7836
+rect -176 9204 -124 9256
+rect -176 10624 -124 10676
+rect -176 12044 -124 12096
+rect -176 13464 -124 13516
+rect -176 14884 -124 14936
+rect -176 16304 -124 16356
+rect -176 17724 -124 17776
+rect -176 19144 -124 19196
+rect -176 20564 -124 20616
+rect -176 21984 -124 22036
+rect -176 23404 -124 23456
+rect -176 24824 -124 24876
+rect -176 26244 -124 26296
+rect -176 27664 -124 27716
+rect -176 29084 -124 29136
+rect -176 30504 -124 30556
+rect -176 31924 -124 31976
+rect -176 33344 -124 33396
+rect -176 34764 -124 34816
+rect -176 36184 -124 36236
+rect -176 37604 -124 37656
+rect -176 39024 -124 39076
+rect -176 40444 -124 40496
+rect -176 41864 -124 41916
+rect -176 43284 -124 43336
+rect -176 44704 -124 44756
+rect -176 46124 -124 46176
+rect -176 47544 -124 47596
+rect -176 48964 -124 49016
+rect -176 50384 -124 50436
+rect -176 51804 -124 51856
+rect -176 53224 -124 53276
+rect -176 54644 -124 54696
+rect -176 56064 -124 56116
+rect -176 57484 -124 57536
+rect -176 58904 -124 58956
+rect -176 60324 -124 60376
+rect -176 61744 -124 61796
+rect -176 63164 -124 63216
+rect -176 64584 -124 64636
+rect -176 66004 -124 66056
+rect -176 67424 -124 67476
+rect -176 68844 -124 68896
+rect -176 70264 -124 70316
+rect -176 71684 -124 71736
+rect -176 73104 -124 73156
+rect -176 74524 -124 74576
+rect -176 75944 -124 75996
+rect -176 77364 -124 77416
+rect -176 78784 -124 78836
+rect -176 80204 -124 80256
+rect -176 81624 -124 81676
+rect -176 83044 -124 83096
+rect -176 84464 -124 84516
+rect -176 85884 -124 85936
+rect -176 87304 -124 87356
+rect -176 88724 -124 88776
+rect -176 90144 -124 90196
+use sram8t_pair pair
+array 0 63 756 0 63 1420
+timestamp 0
+transform 1 0 0 0 1 0
+box 0 0 756 1420
+<< labels >>
+rlabel metal1 -395 173 -395 173 0 WWL_0
+port 1 nsew
+rlabel metal1 -395 99 -395 99 0 RWL_0
+port 2 nsew
+rlabel metal1 -395 1247 -395 1247 0 WWL_1
+port 3 nsew
+rlabel metal1 -395 1321 -395 1321 0 RWL_1
+port 4 nsew
+rlabel metal1 -395 1593 -395 1593 0 WWL_2
+port 5 nsew
+rlabel metal1 -395 1519 -395 1519 0 RWL_2
+port 6 nsew
+rlabel metal1 -395 2667 -395 2667 0 WWL_3
+port 7 nsew
+rlabel metal1 -395 2741 -395 2741 0 RWL_3
+port 8 nsew
+rlabel metal1 -395 3013 -395 3013 0 WWL_4
+port 9 nsew
+rlabel metal1 -395 2939 -395 2939 0 RWL_4
+port 10 nsew
+rlabel metal1 -395 4087 -395 4087 0 WWL_5
+port 11 nsew
+rlabel metal1 -395 4161 -395 4161 0 RWL_5
+port 12 nsew
+rlabel metal1 -395 4433 -395 4433 0 WWL_6
+port 13 nsew
+rlabel metal1 -395 4359 -395 4359 0 RWL_6
+port 14 nsew
+rlabel metal1 -395 5507 -395 5507 0 WWL_7
+port 15 nsew
+rlabel metal1 -395 5581 -395 5581 0 RWL_7
+port 16 nsew
+rlabel metal1 -395 5853 -395 5853 0 WWL_8
+port 17 nsew
+rlabel metal1 -395 5779 -395 5779 0 RWL_8
+port 18 nsew
+rlabel metal1 -395 6927 -395 6927 0 WWL_9
+port 19 nsew
+rlabel metal1 -395 7001 -395 7001 0 RWL_9
+port 20 nsew
+rlabel metal1 -395 7273 -395 7273 0 WWL_10
+port 21 nsew
+rlabel metal1 -395 7199 -395 7199 0 RWL_10
+port 22 nsew
+rlabel metal1 -395 8347 -395 8347 0 WWL_11
+port 23 nsew
+rlabel metal1 -395 8421 -395 8421 0 RWL_11
+port 24 nsew
+rlabel metal1 -395 8693 -395 8693 0 WWL_12
+port 25 nsew
+rlabel metal1 -395 8619 -395 8619 0 RWL_12
+port 26 nsew
+rlabel metal1 -395 9767 -395 9767 0 WWL_13
+port 27 nsew
+rlabel metal1 -395 9841 -395 9841 0 RWL_13
+port 28 nsew
+rlabel metal1 -395 10113 -395 10113 0 WWL_14
+port 29 nsew
+rlabel metal1 -395 10039 -395 10039 0 RWL_14
+port 30 nsew
+rlabel metal1 -395 11187 -395 11187 0 WWL_15
+port 31 nsew
+rlabel metal1 -395 11261 -395 11261 0 RWL_15
+port 32 nsew
+rlabel metal1 -395 11533 -395 11533 0 WWL_16
+port 33 nsew
+rlabel metal1 -395 11459 -395 11459 0 RWL_16
+port 34 nsew
+rlabel metal1 -395 12607 -395 12607 0 WWL_17
+port 35 nsew
+rlabel metal1 -395 12681 -395 12681 0 RWL_17
+port 36 nsew
+rlabel metal1 -395 12953 -395 12953 0 WWL_18
+port 37 nsew
+rlabel metal1 -395 12879 -395 12879 0 RWL_18
+port 38 nsew
+rlabel metal1 -395 14027 -395 14027 0 WWL_19
+port 39 nsew
+rlabel metal1 -395 14101 -395 14101 0 RWL_19
+port 40 nsew
+rlabel metal1 -395 14373 -395 14373 0 WWL_20
+port 41 nsew
+rlabel metal1 -395 14299 -395 14299 0 RWL_20
+port 42 nsew
+rlabel metal1 -395 15447 -395 15447 0 WWL_21
+port 43 nsew
+rlabel metal1 -395 15521 -395 15521 0 RWL_21
+port 44 nsew
+rlabel metal1 -395 15793 -395 15793 0 WWL_22
+port 45 nsew
+rlabel metal1 -395 15719 -395 15719 0 RWL_22
+port 46 nsew
+rlabel metal1 -395 16867 -395 16867 0 WWL_23
+port 47 nsew
+rlabel metal1 -395 16941 -395 16941 0 RWL_23
+port 48 nsew
+rlabel metal1 -395 17213 -395 17213 0 WWL_24
+port 49 nsew
+rlabel metal1 -395 17139 -395 17139 0 RWL_24
+port 50 nsew
+rlabel metal1 -395 18287 -395 18287 0 WWL_25
+port 51 nsew
+rlabel metal1 -395 18361 -395 18361 0 RWL_25
+port 52 nsew
+rlabel metal1 -395 18633 -395 18633 0 WWL_26
+port 53 nsew
+rlabel metal1 -395 18559 -395 18559 0 RWL_26
+port 54 nsew
+rlabel metal1 -395 19707 -395 19707 0 WWL_27
+port 55 nsew
+rlabel metal1 -395 19781 -395 19781 0 RWL_27
+port 56 nsew
+rlabel metal1 -395 20053 -395 20053 0 WWL_28
+port 57 nsew
+rlabel metal1 -395 19979 -395 19979 0 RWL_28
+port 58 nsew
+rlabel metal1 -395 21127 -395 21127 0 WWL_29
+port 59 nsew
+rlabel metal1 -395 21201 -395 21201 0 RWL_29
+port 60 nsew
+rlabel metal1 -395 21473 -395 21473 0 WWL_30
+port 61 nsew
+rlabel metal1 -395 21399 -395 21399 0 RWL_30
+port 62 nsew
+rlabel metal1 -395 22547 -395 22547 0 WWL_31
+port 63 nsew
+rlabel metal1 -395 22621 -395 22621 0 RWL_31
+port 64 nsew
+rlabel metal1 -395 22893 -395 22893 0 WWL_32
+port 65 nsew
+rlabel metal1 -395 22819 -395 22819 0 RWL_32
+port 66 nsew
+rlabel metal1 -395 23967 -395 23967 0 WWL_33
+port 67 nsew
+rlabel metal1 -395 24041 -395 24041 0 RWL_33
+port 68 nsew
+rlabel metal1 -395 24313 -395 24313 0 WWL_34
+port 69 nsew
+rlabel metal1 -395 24239 -395 24239 0 RWL_34
+port 70 nsew
+rlabel metal1 -395 25387 -395 25387 0 WWL_35
+port 71 nsew
+rlabel metal1 -395 25461 -395 25461 0 RWL_35
+port 72 nsew
+rlabel metal1 -395 25733 -395 25733 0 WWL_36
+port 73 nsew
+rlabel metal1 -395 25659 -395 25659 0 RWL_36
+port 74 nsew
+rlabel metal1 -395 26807 -395 26807 0 WWL_37
+port 75 nsew
+rlabel metal1 -395 26881 -395 26881 0 RWL_37
+port 76 nsew
+rlabel metal1 -395 27153 -395 27153 0 WWL_38
+port 77 nsew
+rlabel metal1 -395 27079 -395 27079 0 RWL_38
+port 78 nsew
+rlabel metal1 -395 28227 -395 28227 0 WWL_39
+port 79 nsew
+rlabel metal1 -395 28301 -395 28301 0 RWL_39
+port 80 nsew
+rlabel metal1 -395 28573 -395 28573 0 WWL_40
+port 81 nsew
+rlabel metal1 -395 28499 -395 28499 0 RWL_40
+port 82 nsew
+rlabel metal1 -395 29647 -395 29647 0 WWL_41
+port 83 nsew
+rlabel metal1 -395 29721 -395 29721 0 RWL_41
+port 84 nsew
+rlabel metal1 -395 29993 -395 29993 0 WWL_42
+port 85 nsew
+rlabel metal1 -395 29919 -395 29919 0 RWL_42
+port 86 nsew
+rlabel metal1 -395 31067 -395 31067 0 WWL_43
+port 87 nsew
+rlabel metal1 -395 31141 -395 31141 0 RWL_43
+port 88 nsew
+rlabel metal1 -395 31413 -395 31413 0 WWL_44
+port 89 nsew
+rlabel metal1 -395 31339 -395 31339 0 RWL_44
+port 90 nsew
+rlabel metal1 -395 32487 -395 32487 0 WWL_45
+port 91 nsew
+rlabel metal1 -395 32561 -395 32561 0 RWL_45
+port 92 nsew
+rlabel metal1 -395 32833 -395 32833 0 WWL_46
+port 93 nsew
+rlabel metal1 -395 32759 -395 32759 0 RWL_46
+port 94 nsew
+rlabel metal1 -395 33907 -395 33907 0 WWL_47
+port 95 nsew
+rlabel metal1 -395 33981 -395 33981 0 RWL_47
+port 96 nsew
+rlabel metal1 -395 34253 -395 34253 0 WWL_48
+port 97 nsew
+rlabel metal1 -395 34179 -395 34179 0 RWL_48
+port 98 nsew
+rlabel metal1 -395 35327 -395 35327 0 WWL_49
+port 99 nsew
+rlabel metal1 -395 35401 -395 35401 0 RWL_49
+port 100 nsew
+rlabel metal1 -395 35673 -395 35673 0 WWL_50
+port 101 nsew
+rlabel metal1 -395 35599 -395 35599 0 RWL_50
+port 102 nsew
+rlabel metal1 -395 36747 -395 36747 0 WWL_51
+port 103 nsew
+rlabel metal1 -395 36821 -395 36821 0 RWL_51
+port 104 nsew
+rlabel metal1 -395 37093 -395 37093 0 WWL_52
+port 105 nsew
+rlabel metal1 -395 37019 -395 37019 0 RWL_52
+port 106 nsew
+rlabel metal1 -395 38167 -395 38167 0 WWL_53
+port 107 nsew
+rlabel metal1 -395 38241 -395 38241 0 RWL_53
+port 108 nsew
+rlabel metal1 -395 38513 -395 38513 0 WWL_54
+port 109 nsew
+rlabel metal1 -395 38439 -395 38439 0 RWL_54
+port 110 nsew
+rlabel metal1 -395 39587 -395 39587 0 WWL_55
+port 111 nsew
+rlabel metal1 -395 39661 -395 39661 0 RWL_55
+port 112 nsew
+rlabel metal1 -395 39933 -395 39933 0 WWL_56
+port 113 nsew
+rlabel metal1 -395 39859 -395 39859 0 RWL_56
+port 114 nsew
+rlabel metal1 -395 41007 -395 41007 0 WWL_57
+port 115 nsew
+rlabel metal1 -395 41081 -395 41081 0 RWL_57
+port 116 nsew
+rlabel metal1 -395 41353 -395 41353 0 WWL_58
+port 117 nsew
+rlabel metal1 -395 41279 -395 41279 0 RWL_58
+port 118 nsew
+rlabel metal1 -395 42427 -395 42427 0 WWL_59
+port 119 nsew
+rlabel metal1 -395 42501 -395 42501 0 RWL_59
+port 120 nsew
+rlabel metal1 -395 42773 -395 42773 0 WWL_60
+port 121 nsew
+rlabel metal1 -395 42699 -395 42699 0 RWL_60
+port 122 nsew
+rlabel metal1 -395 43847 -395 43847 0 WWL_61
+port 123 nsew
+rlabel metal1 -395 43921 -395 43921 0 RWL_61
+port 124 nsew
+rlabel metal1 -395 44193 -395 44193 0 WWL_62
+port 125 nsew
+rlabel metal1 -395 44119 -395 44119 0 RWL_62
+port 126 nsew
+rlabel metal1 -395 45267 -395 45267 0 WWL_63
+port 127 nsew
+rlabel metal1 -395 45341 -395 45341 0 RWL_63
+port 128 nsew
+rlabel metal1 -395 45613 -395 45613 0 WWL_64
+port 129 nsew
+rlabel metal1 -395 45539 -395 45539 0 RWL_64
+port 130 nsew
+rlabel metal1 -395 46687 -395 46687 0 WWL_65
+port 131 nsew
+rlabel metal1 -395 46761 -395 46761 0 RWL_65
+port 132 nsew
+rlabel metal1 -395 47033 -395 47033 0 WWL_66
+port 133 nsew
+rlabel metal1 -395 46959 -395 46959 0 RWL_66
+port 134 nsew
+rlabel metal1 -395 48107 -395 48107 0 WWL_67
+port 135 nsew
+rlabel metal1 -395 48181 -395 48181 0 RWL_67
+port 136 nsew
+rlabel metal1 -395 48453 -395 48453 0 WWL_68
+port 137 nsew
+rlabel metal1 -395 48379 -395 48379 0 RWL_68
+port 138 nsew
+rlabel metal1 -395 49527 -395 49527 0 WWL_69
+port 139 nsew
+rlabel metal1 -395 49601 -395 49601 0 RWL_69
+port 140 nsew
+rlabel metal1 -395 49873 -395 49873 0 WWL_70
+port 141 nsew
+rlabel metal1 -395 49799 -395 49799 0 RWL_70
+port 142 nsew
+rlabel metal1 -395 50947 -395 50947 0 WWL_71
+port 143 nsew
+rlabel metal1 -395 51021 -395 51021 0 RWL_71
+port 144 nsew
+rlabel metal1 -395 51293 -395 51293 0 WWL_72
+port 145 nsew
+rlabel metal1 -395 51219 -395 51219 0 RWL_72
+port 146 nsew
+rlabel metal1 -395 52367 -395 52367 0 WWL_73
+port 147 nsew
+rlabel metal1 -395 52441 -395 52441 0 RWL_73
+port 148 nsew
+rlabel metal1 -395 52713 -395 52713 0 WWL_74
+port 149 nsew
+rlabel metal1 -395 52639 -395 52639 0 RWL_74
+port 150 nsew
+rlabel metal1 -395 53787 -395 53787 0 WWL_75
+port 151 nsew
+rlabel metal1 -395 53861 -395 53861 0 RWL_75
+port 152 nsew
+rlabel metal1 -395 54133 -395 54133 0 WWL_76
+port 153 nsew
+rlabel metal1 -395 54059 -395 54059 0 RWL_76
+port 154 nsew
+rlabel metal1 -395 55207 -395 55207 0 WWL_77
+port 155 nsew
+rlabel metal1 -395 55281 -395 55281 0 RWL_77
+port 156 nsew
+rlabel metal1 -395 55553 -395 55553 0 WWL_78
+port 157 nsew
+rlabel metal1 -395 55479 -395 55479 0 RWL_78
+port 158 nsew
+rlabel metal1 -395 56627 -395 56627 0 WWL_79
+port 159 nsew
+rlabel metal1 -395 56701 -395 56701 0 RWL_79
+port 160 nsew
+rlabel metal1 -395 56973 -395 56973 0 WWL_80
+port 161 nsew
+rlabel metal1 -395 56899 -395 56899 0 RWL_80
+port 162 nsew
+rlabel metal1 -395 58047 -395 58047 0 WWL_81
+port 163 nsew
+rlabel metal1 -395 58121 -395 58121 0 RWL_81
+port 164 nsew
+rlabel metal1 -395 58393 -395 58393 0 WWL_82
+port 165 nsew
+rlabel metal1 -395 58319 -395 58319 0 RWL_82
+port 166 nsew
+rlabel metal1 -395 59467 -395 59467 0 WWL_83
+port 167 nsew
+rlabel metal1 -395 59541 -395 59541 0 RWL_83
+port 168 nsew
+rlabel metal1 -395 59813 -395 59813 0 WWL_84
+port 169 nsew
+rlabel metal1 -395 59739 -395 59739 0 RWL_84
+port 170 nsew
+rlabel metal1 -395 60887 -395 60887 0 WWL_85
+port 171 nsew
+rlabel metal1 -395 60961 -395 60961 0 RWL_85
+port 172 nsew
+rlabel metal1 -395 61233 -395 61233 0 WWL_86
+port 173 nsew
+rlabel metal1 -395 61159 -395 61159 0 RWL_86
+port 174 nsew
+rlabel metal1 -395 62307 -395 62307 0 WWL_87
+port 175 nsew
+rlabel metal1 -395 62381 -395 62381 0 RWL_87
+port 176 nsew
+rlabel metal1 -395 62653 -395 62653 0 WWL_88
+port 177 nsew
+rlabel metal1 -395 62579 -395 62579 0 RWL_88
+port 178 nsew
+rlabel metal1 -395 63727 -395 63727 0 WWL_89
+port 179 nsew
+rlabel metal1 -395 63801 -395 63801 0 RWL_89
+port 180 nsew
+rlabel metal1 -395 64073 -395 64073 0 WWL_90
+port 181 nsew
+rlabel metal1 -395 63999 -395 63999 0 RWL_90
+port 182 nsew
+rlabel metal1 -395 65147 -395 65147 0 WWL_91
+port 183 nsew
+rlabel metal1 -395 65221 -395 65221 0 RWL_91
+port 184 nsew
+rlabel metal1 -395 65493 -395 65493 0 WWL_92
+port 185 nsew
+rlabel metal1 -395 65419 -395 65419 0 RWL_92
+port 186 nsew
+rlabel metal1 -395 66567 -395 66567 0 WWL_93
+port 187 nsew
+rlabel metal1 -395 66641 -395 66641 0 RWL_93
+port 188 nsew
+rlabel metal1 -395 66913 -395 66913 0 WWL_94
+port 189 nsew
+rlabel metal1 -395 66839 -395 66839 0 RWL_94
+port 190 nsew
+rlabel metal1 -395 67987 -395 67987 0 WWL_95
+port 191 nsew
+rlabel metal1 -395 68061 -395 68061 0 RWL_95
+port 192 nsew
+rlabel metal1 -395 68333 -395 68333 0 WWL_96
+port 193 nsew
+rlabel metal1 -395 68259 -395 68259 0 RWL_96
+port 194 nsew
+rlabel metal1 -395 69407 -395 69407 0 WWL_97
+port 195 nsew
+rlabel metal1 -395 69481 -395 69481 0 RWL_97
+port 196 nsew
+rlabel metal1 -395 69753 -395 69753 0 WWL_98
+port 197 nsew
+rlabel metal1 -395 69679 -395 69679 0 RWL_98
+port 198 nsew
+rlabel metal1 -395 70827 -395 70827 0 WWL_99
+port 199 nsew
+rlabel metal1 -395 70901 -395 70901 0 RWL_99
+port 200 nsew
+rlabel metal1 -395 71173 -395 71173 0 WWL_100
+port 201 nsew
+rlabel metal1 -395 71099 -395 71099 0 RWL_100
+port 202 nsew
+rlabel metal1 -395 72247 -395 72247 0 WWL_101
+port 203 nsew
+rlabel metal1 -395 72321 -395 72321 0 RWL_101
+port 204 nsew
+rlabel metal1 -395 72593 -395 72593 0 WWL_102
+port 205 nsew
+rlabel metal1 -395 72519 -395 72519 0 RWL_102
+port 206 nsew
+rlabel metal1 -395 73667 -395 73667 0 WWL_103
+port 207 nsew
+rlabel metal1 -395 73741 -395 73741 0 RWL_103
+port 208 nsew
+rlabel metal1 -395 74013 -395 74013 0 WWL_104
+port 209 nsew
+rlabel metal1 -395 73939 -395 73939 0 RWL_104
+port 210 nsew
+rlabel metal1 -395 75087 -395 75087 0 WWL_105
+port 211 nsew
+rlabel metal1 -395 75161 -395 75161 0 RWL_105
+port 212 nsew
+rlabel metal1 -395 75433 -395 75433 0 WWL_106
+port 213 nsew
+rlabel metal1 -395 75359 -395 75359 0 RWL_106
+port 214 nsew
+rlabel metal1 -395 76507 -395 76507 0 WWL_107
+port 215 nsew
+rlabel metal1 -395 76581 -395 76581 0 RWL_107
+port 216 nsew
+rlabel metal1 -395 76853 -395 76853 0 WWL_108
+port 217 nsew
+rlabel metal1 -395 76779 -395 76779 0 RWL_108
+port 218 nsew
+rlabel metal1 -395 77927 -395 77927 0 WWL_109
+port 219 nsew
+rlabel metal1 -395 78001 -395 78001 0 RWL_109
+port 220 nsew
+rlabel metal1 -395 78273 -395 78273 0 WWL_110
+port 221 nsew
+rlabel metal1 -395 78199 -395 78199 0 RWL_110
+port 222 nsew
+rlabel metal1 -395 79347 -395 79347 0 WWL_111
+port 223 nsew
+rlabel metal1 -395 79421 -395 79421 0 RWL_111
+port 224 nsew
+rlabel metal1 -395 79693 -395 79693 0 WWL_112
+port 225 nsew
+rlabel metal1 -395 79619 -395 79619 0 RWL_112
+port 226 nsew
+rlabel metal1 -395 80767 -395 80767 0 WWL_113
+port 227 nsew
+rlabel metal1 -395 80841 -395 80841 0 RWL_113
+port 228 nsew
+rlabel metal1 -395 81113 -395 81113 0 WWL_114
+port 229 nsew
+rlabel metal1 -395 81039 -395 81039 0 RWL_114
+port 230 nsew
+rlabel metal1 -395 82187 -395 82187 0 WWL_115
+port 231 nsew
+rlabel metal1 -395 82261 -395 82261 0 RWL_115
+port 232 nsew
+rlabel metal1 -395 82533 -395 82533 0 WWL_116
+port 233 nsew
+rlabel metal1 -395 82459 -395 82459 0 RWL_116
+port 234 nsew
+rlabel metal1 -395 83607 -395 83607 0 WWL_117
+port 235 nsew
+rlabel metal1 -395 83681 -395 83681 0 RWL_117
+port 236 nsew
+rlabel metal1 -395 83953 -395 83953 0 WWL_118
+port 237 nsew
+rlabel metal1 -395 83879 -395 83879 0 RWL_118
+port 238 nsew
+rlabel metal1 -395 85027 -395 85027 0 WWL_119
+port 239 nsew
+rlabel metal1 -395 85101 -395 85101 0 RWL_119
+port 240 nsew
+rlabel metal1 -395 85373 -395 85373 0 WWL_120
+port 241 nsew
+rlabel metal1 -395 85299 -395 85299 0 RWL_120
+port 242 nsew
+rlabel metal1 -395 86447 -395 86447 0 WWL_121
+port 243 nsew
+rlabel metal1 -395 86521 -395 86521 0 RWL_121
+port 244 nsew
+rlabel metal1 -395 86793 -395 86793 0 WWL_122
+port 245 nsew
+rlabel metal1 -395 86719 -395 86719 0 RWL_122
+port 246 nsew
+rlabel metal1 -395 87867 -395 87867 0 WWL_123
+port 247 nsew
+rlabel metal1 -395 87941 -395 87941 0 RWL_123
+port 248 nsew
+rlabel metal1 -395 88213 -395 88213 0 WWL_124
+port 249 nsew
+rlabel metal1 -395 88139 -395 88139 0 RWL_124
+port 250 nsew
+rlabel metal1 -395 89287 -395 89287 0 WWL_125
+port 251 nsew
+rlabel metal1 -395 89361 -395 89361 0 RWL_125
+port 252 nsew
+rlabel metal1 -395 89633 -395 89633 0 WWL_126
+port 253 nsew
+rlabel metal1 -395 89559 -395 89559 0 RWL_126
+port 254 nsew
+rlabel metal1 -395 90707 -395 90707 0 WWL_127
+port 255 nsew
+rlabel metal1 -395 90781 -395 90781 0 RWL_127
+port 256 nsew
+rlabel metal2 56 90875 56 90875 0 WBL_0
+port 257 nsew
+rlabel metal2 429 90875 429 90875 0 WBLB_0
+port 258 nsew
+rlabel metal2 699 90875 699 90875 0 RBL_0
+port 259 nsew
+rlabel metal2 812 90875 812 90875 0 WBL_1
+port 260 nsew
+rlabel metal2 1185 90875 1185 90875 0 WBLB_1
+port 261 nsew
+rlabel metal2 1455 90875 1455 90875 0 RBL_1
+port 262 nsew
+rlabel metal2 1568 90875 1568 90875 0 WBL_2
+port 263 nsew
+rlabel metal2 1941 90875 1941 90875 0 WBLB_2
+port 264 nsew
+rlabel metal2 2211 90875 2211 90875 0 RBL_2
+port 265 nsew
+rlabel metal2 2324 90875 2324 90875 0 WBL_3
+port 266 nsew
+rlabel metal2 2697 90875 2697 90875 0 WBLB_3
+port 267 nsew
+rlabel metal2 2967 90875 2967 90875 0 RBL_3
+port 268 nsew
+rlabel metal2 3080 90875 3080 90875 0 WBL_4
+port 269 nsew
+rlabel metal2 3453 90875 3453 90875 0 WBLB_4
+port 270 nsew
+rlabel metal2 3723 90875 3723 90875 0 RBL_4
+port 271 nsew
+rlabel metal2 3836 90875 3836 90875 0 WBL_5
+port 272 nsew
+rlabel metal2 4209 90875 4209 90875 0 WBLB_5
+port 273 nsew
+rlabel metal2 4479 90875 4479 90875 0 RBL_5
+port 274 nsew
+rlabel metal2 4592 90875 4592 90875 0 WBL_6
+port 275 nsew
+rlabel metal2 4965 90875 4965 90875 0 WBLB_6
+port 276 nsew
+rlabel metal2 5235 90875 5235 90875 0 RBL_6
+port 277 nsew
+rlabel metal2 5348 90875 5348 90875 0 WBL_7
+port 278 nsew
+rlabel metal2 5721 90875 5721 90875 0 WBLB_7
+port 279 nsew
+rlabel metal2 5991 90875 5991 90875 0 RBL_7
+port 280 nsew
+rlabel metal2 6104 90875 6104 90875 0 WBL_8
+port 281 nsew
+rlabel metal2 6477 90875 6477 90875 0 WBLB_8
+port 282 nsew
+rlabel metal2 6747 90875 6747 90875 0 RBL_8
+port 283 nsew
+rlabel metal2 6860 90875 6860 90875 0 WBL_9
+port 284 nsew
+rlabel metal2 7233 90875 7233 90875 0 WBLB_9
+port 285 nsew
+rlabel metal2 7503 90875 7503 90875 0 RBL_9
+port 286 nsew
+rlabel metal2 7616 90875 7616 90875 0 WBL_10
+port 287 nsew
+rlabel metal2 7989 90875 7989 90875 0 WBLB_10
+port 288 nsew
+rlabel metal2 8259 90875 8259 90875 0 RBL_10
+port 289 nsew
+rlabel metal2 8372 90875 8372 90875 0 WBL_11
+port 290 nsew
+rlabel metal2 8745 90875 8745 90875 0 WBLB_11
+port 291 nsew
+rlabel metal2 9015 90875 9015 90875 0 RBL_11
+port 292 nsew
+rlabel metal2 9128 90875 9128 90875 0 WBL_12
+port 293 nsew
+rlabel metal2 9501 90875 9501 90875 0 WBLB_12
+port 294 nsew
+rlabel metal2 9771 90875 9771 90875 0 RBL_12
+port 295 nsew
+rlabel metal2 9884 90875 9884 90875 0 WBL_13
+port 296 nsew
+rlabel metal2 10257 90875 10257 90875 0 WBLB_13
+port 297 nsew
+rlabel metal2 10527 90875 10527 90875 0 RBL_13
+port 298 nsew
+rlabel metal2 10640 90875 10640 90875 0 WBL_14
+port 299 nsew
+rlabel metal2 11013 90875 11013 90875 0 WBLB_14
+port 300 nsew
+rlabel metal2 11283 90875 11283 90875 0 RBL_14
+port 301 nsew
+rlabel metal2 11396 90875 11396 90875 0 WBL_15
+port 302 nsew
+rlabel metal2 11769 90875 11769 90875 0 WBLB_15
+port 303 nsew
+rlabel metal2 12039 90875 12039 90875 0 RBL_15
+port 304 nsew
+rlabel metal2 12152 90875 12152 90875 0 WBL_16
+port 305 nsew
+rlabel metal2 12525 90875 12525 90875 0 WBLB_16
+port 306 nsew
+rlabel metal2 12795 90875 12795 90875 0 RBL_16
+port 307 nsew
+rlabel metal2 12908 90875 12908 90875 0 WBL_17
+port 308 nsew
+rlabel metal2 13281 90875 13281 90875 0 WBLB_17
+port 309 nsew
+rlabel metal2 13551 90875 13551 90875 0 RBL_17
+port 310 nsew
+rlabel metal2 13664 90875 13664 90875 0 WBL_18
+port 311 nsew
+rlabel metal2 14037 90875 14037 90875 0 WBLB_18
+port 312 nsew
+rlabel metal2 14307 90875 14307 90875 0 RBL_18
+port 313 nsew
+rlabel metal2 14420 90875 14420 90875 0 WBL_19
+port 314 nsew
+rlabel metal2 14793 90875 14793 90875 0 WBLB_19
+port 315 nsew
+rlabel metal2 15063 90875 15063 90875 0 RBL_19
+port 316 nsew
+rlabel metal2 15176 90875 15176 90875 0 WBL_20
+port 317 nsew
+rlabel metal2 15549 90875 15549 90875 0 WBLB_20
+port 318 nsew
+rlabel metal2 15819 90875 15819 90875 0 RBL_20
+port 319 nsew
+rlabel metal2 15932 90875 15932 90875 0 WBL_21
+port 320 nsew
+rlabel metal2 16305 90875 16305 90875 0 WBLB_21
+port 321 nsew
+rlabel metal2 16575 90875 16575 90875 0 RBL_21
+port 322 nsew
+rlabel metal2 16688 90875 16688 90875 0 WBL_22
+port 323 nsew
+rlabel metal2 17061 90875 17061 90875 0 WBLB_22
+port 324 nsew
+rlabel metal2 17331 90875 17331 90875 0 RBL_22
+port 325 nsew
+rlabel metal2 17444 90875 17444 90875 0 WBL_23
+port 326 nsew
+rlabel metal2 17817 90875 17817 90875 0 WBLB_23
+port 327 nsew
+rlabel metal2 18087 90875 18087 90875 0 RBL_23
+port 328 nsew
+rlabel metal2 18200 90875 18200 90875 0 WBL_24
+port 329 nsew
+rlabel metal2 18573 90875 18573 90875 0 WBLB_24
+port 330 nsew
+rlabel metal2 18843 90875 18843 90875 0 RBL_24
+port 331 nsew
+rlabel metal2 18956 90875 18956 90875 0 WBL_25
+port 332 nsew
+rlabel metal2 19329 90875 19329 90875 0 WBLB_25
+port 333 nsew
+rlabel metal2 19599 90875 19599 90875 0 RBL_25
+port 334 nsew
+rlabel metal2 19712 90875 19712 90875 0 WBL_26
+port 335 nsew
+rlabel metal2 20085 90875 20085 90875 0 WBLB_26
+port 336 nsew
+rlabel metal2 20355 90875 20355 90875 0 RBL_26
+port 337 nsew
+rlabel metal2 20468 90875 20468 90875 0 WBL_27
+port 338 nsew
+rlabel metal2 20841 90875 20841 90875 0 WBLB_27
+port 339 nsew
+rlabel metal2 21111 90875 21111 90875 0 RBL_27
+port 340 nsew
+rlabel metal2 21224 90875 21224 90875 0 WBL_28
+port 341 nsew
+rlabel metal2 21597 90875 21597 90875 0 WBLB_28
+port 342 nsew
+rlabel metal2 21867 90875 21867 90875 0 RBL_28
+port 343 nsew
+rlabel metal2 21980 90875 21980 90875 0 WBL_29
+port 344 nsew
+rlabel metal2 22353 90875 22353 90875 0 WBLB_29
+port 345 nsew
+rlabel metal2 22623 90875 22623 90875 0 RBL_29
+port 346 nsew
+rlabel metal2 22736 90875 22736 90875 0 WBL_30
+port 347 nsew
+rlabel metal2 23109 90875 23109 90875 0 WBLB_30
+port 348 nsew
+rlabel metal2 23379 90875 23379 90875 0 RBL_30
+port 349 nsew
+rlabel metal2 23492 90875 23492 90875 0 WBL_31
+port 350 nsew
+rlabel metal2 23865 90875 23865 90875 0 WBLB_31
+port 351 nsew
+rlabel metal2 24135 90875 24135 90875 0 RBL_31
+port 352 nsew
+rlabel metal2 24248 90875 24248 90875 0 WBL_32
+port 353 nsew
+rlabel metal2 24621 90875 24621 90875 0 WBLB_32
+port 354 nsew
+rlabel metal2 24891 90875 24891 90875 0 RBL_32
+port 355 nsew
+rlabel metal2 25004 90875 25004 90875 0 WBL_33
+port 356 nsew
+rlabel metal2 25377 90875 25377 90875 0 WBLB_33
+port 357 nsew
+rlabel metal2 25647 90875 25647 90875 0 RBL_33
+port 358 nsew
+rlabel metal2 25760 90875 25760 90875 0 WBL_34
+port 359 nsew
+rlabel metal2 26133 90875 26133 90875 0 WBLB_34
+port 360 nsew
+rlabel metal2 26403 90875 26403 90875 0 RBL_34
+port 361 nsew
+rlabel metal2 26516 90875 26516 90875 0 WBL_35
+port 362 nsew
+rlabel metal2 26889 90875 26889 90875 0 WBLB_35
+port 363 nsew
+rlabel metal2 27159 90875 27159 90875 0 RBL_35
+port 364 nsew
+rlabel metal2 27272 90875 27272 90875 0 WBL_36
+port 365 nsew
+rlabel metal2 27645 90875 27645 90875 0 WBLB_36
+port 366 nsew
+rlabel metal2 27915 90875 27915 90875 0 RBL_36
+port 367 nsew
+rlabel metal2 28028 90875 28028 90875 0 WBL_37
+port 368 nsew
+rlabel metal2 28401 90875 28401 90875 0 WBLB_37
+port 369 nsew
+rlabel metal2 28671 90875 28671 90875 0 RBL_37
+port 370 nsew
+rlabel metal2 28784 90875 28784 90875 0 WBL_38
+port 371 nsew
+rlabel metal2 29157 90875 29157 90875 0 WBLB_38
+port 372 nsew
+rlabel metal2 29427 90875 29427 90875 0 RBL_38
+port 373 nsew
+rlabel metal2 29540 90875 29540 90875 0 WBL_39
+port 374 nsew
+rlabel metal2 29913 90875 29913 90875 0 WBLB_39
+port 375 nsew
+rlabel metal2 30183 90875 30183 90875 0 RBL_39
+port 376 nsew
+rlabel metal2 30296 90875 30296 90875 0 WBL_40
+port 377 nsew
+rlabel metal2 30669 90875 30669 90875 0 WBLB_40
+port 378 nsew
+rlabel metal2 30939 90875 30939 90875 0 RBL_40
+port 379 nsew
+rlabel metal2 31052 90875 31052 90875 0 WBL_41
+port 380 nsew
+rlabel metal2 31425 90875 31425 90875 0 WBLB_41
+port 381 nsew
+rlabel metal2 31695 90875 31695 90875 0 RBL_41
+port 382 nsew
+rlabel metal2 31808 90875 31808 90875 0 WBL_42
+port 383 nsew
+rlabel metal2 32181 90875 32181 90875 0 WBLB_42
+port 384 nsew
+rlabel metal2 32451 90875 32451 90875 0 RBL_42
+port 385 nsew
+rlabel metal2 32564 90875 32564 90875 0 WBL_43
+port 386 nsew
+rlabel metal2 32937 90875 32937 90875 0 WBLB_43
+port 387 nsew
+rlabel metal2 33207 90875 33207 90875 0 RBL_43
+port 388 nsew
+rlabel metal2 33320 90875 33320 90875 0 WBL_44
+port 389 nsew
+rlabel metal2 33693 90875 33693 90875 0 WBLB_44
+port 390 nsew
+rlabel metal2 33963 90875 33963 90875 0 RBL_44
+port 391 nsew
+rlabel metal2 34076 90875 34076 90875 0 WBL_45
+port 392 nsew
+rlabel metal2 34449 90875 34449 90875 0 WBLB_45
+port 393 nsew
+rlabel metal2 34719 90875 34719 90875 0 RBL_45
+port 394 nsew
+rlabel metal2 34832 90875 34832 90875 0 WBL_46
+port 395 nsew
+rlabel metal2 35205 90875 35205 90875 0 WBLB_46
+port 396 nsew
+rlabel metal2 35475 90875 35475 90875 0 RBL_46
+port 397 nsew
+rlabel metal2 35588 90875 35588 90875 0 WBL_47
+port 398 nsew
+rlabel metal2 35961 90875 35961 90875 0 WBLB_47
+port 399 nsew
+rlabel metal2 36231 90875 36231 90875 0 RBL_47
+port 400 nsew
+rlabel metal2 36344 90875 36344 90875 0 WBL_48
+port 401 nsew
+rlabel metal2 36717 90875 36717 90875 0 WBLB_48
+port 402 nsew
+rlabel metal2 36987 90875 36987 90875 0 RBL_48
+port 403 nsew
+rlabel metal2 37100 90875 37100 90875 0 WBL_49
+port 404 nsew
+rlabel metal2 37473 90875 37473 90875 0 WBLB_49
+port 405 nsew
+rlabel metal2 37743 90875 37743 90875 0 RBL_49
+port 406 nsew
+rlabel metal2 37856 90875 37856 90875 0 WBL_50
+port 407 nsew
+rlabel metal2 38229 90875 38229 90875 0 WBLB_50
+port 408 nsew
+rlabel metal2 38499 90875 38499 90875 0 RBL_50
+port 409 nsew
+rlabel metal2 38612 90875 38612 90875 0 WBL_51
+port 410 nsew
+rlabel metal2 38985 90875 38985 90875 0 WBLB_51
+port 411 nsew
+rlabel metal2 39255 90875 39255 90875 0 RBL_51
+port 412 nsew
+rlabel metal2 39368 90875 39368 90875 0 WBL_52
+port 413 nsew
+rlabel metal2 39741 90875 39741 90875 0 WBLB_52
+port 414 nsew
+rlabel metal2 40011 90875 40011 90875 0 RBL_52
+port 415 nsew
+rlabel metal2 40124 90875 40124 90875 0 WBL_53
+port 416 nsew
+rlabel metal2 40497 90875 40497 90875 0 WBLB_53
+port 417 nsew
+rlabel metal2 40767 90875 40767 90875 0 RBL_53
+port 418 nsew
+rlabel metal2 40880 90875 40880 90875 0 WBL_54
+port 419 nsew
+rlabel metal2 41253 90875 41253 90875 0 WBLB_54
+port 420 nsew
+rlabel metal2 41523 90875 41523 90875 0 RBL_54
+port 421 nsew
+rlabel metal2 41636 90875 41636 90875 0 WBL_55
+port 422 nsew
+rlabel metal2 42009 90875 42009 90875 0 WBLB_55
+port 423 nsew
+rlabel metal2 42279 90875 42279 90875 0 RBL_55
+port 424 nsew
+rlabel metal2 42392 90875 42392 90875 0 WBL_56
+port 425 nsew
+rlabel metal2 42765 90875 42765 90875 0 WBLB_56
+port 426 nsew
+rlabel metal2 43035 90875 43035 90875 0 RBL_56
+port 427 nsew
+rlabel metal2 43148 90875 43148 90875 0 WBL_57
+port 428 nsew
+rlabel metal2 43521 90875 43521 90875 0 WBLB_57
+port 429 nsew
+rlabel metal2 43791 90875 43791 90875 0 RBL_57
+port 430 nsew
+rlabel metal2 43904 90875 43904 90875 0 WBL_58
+port 431 nsew
+rlabel metal2 44277 90875 44277 90875 0 WBLB_58
+port 432 nsew
+rlabel metal2 44547 90875 44547 90875 0 RBL_58
+port 433 nsew
+rlabel metal2 44660 90875 44660 90875 0 WBL_59
+port 434 nsew
+rlabel metal2 45033 90875 45033 90875 0 WBLB_59
+port 435 nsew
+rlabel metal2 45303 90875 45303 90875 0 RBL_59
+port 436 nsew
+rlabel metal2 45416 90875 45416 90875 0 WBL_60
+port 437 nsew
+rlabel metal2 45789 90875 45789 90875 0 WBLB_60
+port 438 nsew
+rlabel metal2 46059 90875 46059 90875 0 RBL_60
+port 439 nsew
+rlabel metal2 46172 90875 46172 90875 0 WBL_61
+port 440 nsew
+rlabel metal2 46545 90875 46545 90875 0 WBLB_61
+port 441 nsew
+rlabel metal2 46815 90875 46815 90875 0 RBL_61
+port 442 nsew
+rlabel metal2 46928 90875 46928 90875 0 WBL_62
+port 443 nsew
+rlabel metal2 47301 90875 47301 90875 0 WBLB_62
+port 444 nsew
+rlabel metal2 47571 90875 47571 90875 0 RBL_62
+port 445 nsew
+rlabel metal2 47684 90875 47684 90875 0 WBL_63
+port 446 nsew
+rlabel metal2 48057 90875 48057 90875 0 WBLB_63
+port 447 nsew
+rlabel metal2 48327 90875 48327 90875 0 RBL_63
+port 448 nsew
+rlabel metal2 -290 90880 -290 90880 0 GND
+port 449 nsew
+rlabel metal2 -150 90880 -150 90880 0 VDD
+port 450 nsew
+<< properties >>
+string FIXED_BBOX -400 0 48384 90880
+<< end >>

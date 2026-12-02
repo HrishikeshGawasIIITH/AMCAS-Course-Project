@@ -1,0 +1,77 @@
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights:  50%|█████     | 52/104 [00:00<00:00, 515.11it/s]Loading weights: 100%|██████████| 104/104 [00:00<00:00, 673.43it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'exp': 'clean', 'fmt': 'int8', 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'clean', 'fmt': 'fp16', 'value': 0.922, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.0, 'map': 0, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.0, 'map': 1, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.0, 'map': 2, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.0, 'map': 0, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.0, 'map': 1, 'value': 0.921, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.0, 'map': 2, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 1e-05, 'map': 0, 'value': 0.921, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 1e-05, 'map': 1, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 1e-05, 'map': 2, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.0001, 'map': 0, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.0001, 'map': 1, 'value': 0.924, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.0001, 'map': 2, 'value': 0.924, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.001, 'map': 0, 'value': 0.926, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.001, 'map': 1, 'value': 0.927, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.001, 'map': 2, 'value': 0.926, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.01, 'map': 0, 'value': 0.337, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.01, 'map': 1, 'value': 0.181, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'int8_w', 'ber': 0.01, 'map': 2, 'value': 0.471, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.0, 'map': 0, 'value': 0.116, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.0, 'map': 1, 'value': 0.31, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.0, 'map': 2, 'value': 0.196, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.0, 'map': 0, 'value': 0.287, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.0, 'map': 1, 'value': 0.14, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.0, 'map': 2, 'value': 0.337, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 1e-05, 'map': 0, 'value': 0.031, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 1e-05, 'map': 1, 'value': 0.146, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 1e-05, 'map': 2, 'value': 0.272, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.0001, 'map': 0, 'value': 0.115, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.0001, 'map': 1, 'value': 0.115, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.0001, 'map': 2, 'value': 0.14, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.001, 'map': 0, 'value': 0.295, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.001, 'map': 1, 'value': 0.14, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.001, 'map': 2, 'value': 0.295, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.01, 'map': 0, 'value': 0.137, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.01, 'map': 1, 'value': 0.086, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_w', 'ber': 0.01, 'map': 2, 'value': 0.296, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.0, 'map': 0, 'value': 0.921, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.0, 'map': 1, 'value': 0.918, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.0, 'map': 2, 'value': 0.921, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.0, 'map': 0, 'value': 0.884, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.0, 'map': 1, 'value': 0.886, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.0, 'map': 2, 'value': 0.891, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 1e-05, 'map': 0, 'value': 0.652, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 1e-05, 'map': 1, 'value': 0.626, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 1e-05, 'map': 2, 'value': 0.663, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.0001, 'map': 0, 'value': 0.213, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.0001, 'map': 1, 'value': 0.19, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.0001, 'map': 2, 'value': 0.22, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.001, 'map': 0, 'value': 0.193, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.001, 'map': 1, 'value': 0.177, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.001, 'map': 2, 'value': 0.172, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.01, 'map': 0, 'value': 0.178, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.01, 'map': 1, 'value': 0.178, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_act', 'ber': 0.01, 'map': 2, 'value': 0.183, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.0, 'map': 0, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.0, 'map': 1, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.0, 'map': 2, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.0, 'map': 0, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.0, 'map': 1, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.0, 'map': 2, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 1e-05, 'map': 0, 'value': 0.925, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 1e-05, 'map': 1, 'value': 0.442, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 1e-05, 'map': 2, 'value': 0.923, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.0001, 'map': 0, 'value': 0.115, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.0001, 'map': 1, 'value': 0.337, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.0001, 'map': 2, 'value': 0.295, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.001, 'map': 0, 'value': 0.337, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.001, 'map': 1, 'value': 0.337, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.001, 'map': 2, 'value': 0.083, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.01, 'map': 0, 'value': 0.15, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.01, 'map': 1, 'value': 0.123, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+{'exp': 'premise', 'target': 'fp16_ln_bias', 'ber': 0.01, 'map': 2, 'value': 0.289, 'model': 'distilbert', 'metric': 'acc', 'cfg': 'tt_27'}
+ALL_DONE 361s

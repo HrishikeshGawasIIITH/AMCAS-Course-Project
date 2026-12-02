@@ -1,0 +1,26 @@
+
+Subcircuit summary:
+Circuit 1: sram8t_cell                     |Circuit 2: sram8t_cell                     
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (6)                |sky130_fd_pr__nfet_01v8 (6)                
+sky130_fd_pr__pfet_01v8 (2)                |sky130_fd_pr__pfet_01v8 (2)                
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sram8t_cell                     |Circuit 2: sram8t_cell                     
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+WWL                                        |WWL                                        
+WBL                                        |WBL                                        
+WBLB                                       |WBLB                                       
+RBL                                        |RBL                                        
+RWL                                        |RWL                                        
+GND                                        |GND                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sram8t_cell and sram8t_cell are equivalent.
+Circuits match uniquely.

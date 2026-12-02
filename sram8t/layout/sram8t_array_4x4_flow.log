@@ -1,0 +1,46 @@
+
+Magic 8.3 revision 698 - Compiled on Fri Nov 13 03:03:39 IST 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=10240]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Using technology "sky130A", version 1.0.588-126-g5740c4a
+Cell sram8t_array_4x4 read from current working directory
+"sram8t_array_4x4" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Processing timestamp mismatches.
+Cell sram8t_pair read from current working directory
+"sram8t_pair" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Cell sram8t_cell read from current working directory
+Timestamp mismatches found in these cells: sram8t_cell, sram8t_pair.
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_COUNT 0
+No errors found.
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Extraction style is now "ngspice()"
+Extracting sram8t_cell into sram8t_cell.ext:
+Processing sram8t_cell
+Extracting sram8t_pair into sram8t_pair.ext:
+Processing sram8t_pair
+Extracting sram8t_array_4x4 into sram8t_array_4x4.ext:
+Processing sram8t_array_4x4
+exttospice finished.
+   Generating output for cell sram8t_cell
+   Generating output for cell sram8t_pair
+   Generating output for cell sram8t_array_4x4
+FLOW_DONE

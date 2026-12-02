@@ -1,0 +1,59 @@
+timestamp 0
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sram8t_cell r0 1 0 0 0 1 0
+use sram8t_cell r1 1 0 0 0 -1 1420
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "r0/VDD" "r0/GND" -4.44089e-16
+cap "r0/VDD" "r0/WBL" -11.687
+cap "r0/VDD" "r0/WWL" 0.940797
+cap "r0/VDD" "r1/WWL" 0.940797
+cap "r0/VDD" "r0/Q" 0.267105
+cap "r0/VDD" "r1/Q" 0.267105
+cap "r0/VDD" "r0/QB" 1.2274
+cap "r0/VDD" "r1/QB" 1.2274
+cap "r0/VDD" "r0/WBLB" -11.687
+cap "r0/VDD" "r0/RBL" -11.687
+cap "r0/GND" "r0/WBL" 0.0909553
+cap "r0/GND" "r1/WWL" 0.0279764
+cap "r0/GND" "r0/WBLB" -5.68434e-14
+cap "r0/GND" "r1/a_599_228#" 0.0552249
+cap "r0/GND" "r1/RWL" 0.0249035
+cap "r0/GND" "r0/RBL" 0.110744
+cap "r0/WBL" "r0/WWL" 0.258004
+cap "r0/WBL" "r1/WWL" 0.258004
+cap "r0/WBL" "r0/WBLB" 1.42109e-14
+cap "r0/WWL" "r1/WWL" 2.58087
+cap "r0/WWL" "r1/Q" 0.0599784
+cap "r0/WWL" "r1/QB" 0.0883201
+cap "r0/WWL" "r0/WBLB" 0.103185
+cap "r0/WWL" "r1/RWL" 0.0302903
+cap "r1/WWL" "r0/Q" 0.0599784
+cap "r1/WWL" "r0/QB" 0.0883201
+cap "r1/WWL" "r0/WBLB" 0.103185
+cap "r1/WWL" "r0/RWL" 0.0302903
+cap "r0/Q" "r1/Q" 3.89419
+cap "r0/Q" "r1/QB" 0.369427
+cap "r1/Q" "r0/QB" 0.369427
+cap "r0/QB" "r1/QB" 16.6059
+cap "r0/QB" "r0/WBLB" 0.78099
+cap "r1/QB" "r0/WBLB" 0.78099
+cap "r0/a_599_228#" "r1/RWL" 0.0221703
+cap "r1/a_599_228#" "r0/RWL" 0.0221703
+cap "r0/RWL" "r1/RWL" 1.89479
+cap "r0/RWL" "r0/RBL" 0.363611
+cap "r1/RWL" "r0/RBL" 0.363611
+cap "r0/GND" "r0/WBL" 0.0909553
+cap "r0/GND" "r0/WWL" 0.0279764
+cap "r0/GND" "r0/a_599_228#" 0.0552249
+cap "r0/GND" "r0/RWL" 0.0249035
+cap "r0/GND" "r0/RBL" 0.110744
+merge "r1/GND" "r0/GND" -4.51735 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "r0/GND" "VSUBS"
+merge "r1/WBLB" "r0/WBLB" -16.1598 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -104 0 0 0 0 0 0 0 0
+merge "r1/VDD" "r0/VDD" -542.325 0 0 0 0 -41340 -896 0 0 -14268 -608 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8364 -560 -72576 -1704 0 0 0 0 0 0 0 0 0 0
+merge "r1/RBL" "r0/RBL" -18.8551 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -104 0 0 0 0 0 0 0 0
+merge "r1/WBL" "r0/WBL" -18.5976 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -104 0 0 0 0 0 0 0 0

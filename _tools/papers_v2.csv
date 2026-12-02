@@ -1,0 +1,6 @@
+doi,title,year,folder
+10.1109/jssc.2009.2015789,Pang Nikolic - Measurements and Analysis of Process Variability in 90 nm CMOS,2009,8_v2_correlated_model
+10.1109/isqed.2004.1283650,Qin - SRAM leakage suppression by minimizing standby supply voltage,2004,8_v2_correlated_model
+10.1109/jssc.2007.914328,Kim - A 0.2 V 480 kb Subthreshold SRAM With 1 k Cells Per Bitline,2008,8_v2_correlated_model
+10.1109/isqed.2017.7918284,Yang Murmann - SRAM voltage scaling for energy-efficient CNNs,2017,8_v2_correlated_model
+10.1109/isscc.2014.6757323,Horowitz - Computings energy problem,2014,8_v2_correlated_model

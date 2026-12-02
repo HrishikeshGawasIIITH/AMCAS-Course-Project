@@ -1,0 +1,344 @@
+{"exp": "clean", "fmt": "fp16", "value": 0.922, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-07, "map": 0, "value": 0.116, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-07, "map": 1, "value": 0.31, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-07, "map": 2, "value": 0.196, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-07, "map": 3, "value": 0.17, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-07, "map": 4, "value": 0.385, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-06, "map": 0, "value": 0.287, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-06, "map": 1, "value": 0.14, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-06, "map": 2, "value": 0.337, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-06, "map": 3, "value": 0.03, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-06, "map": 4, "value": 0.295, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-05, "map": 0, "value": 0.031, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-05, "map": 1, "value": 0.146, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-05, "map": 2, "value": 0.272, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-05, "map": 3, "value": 0.053, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 1e-05, "map": 4, "value": 0.117, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 0.0001, "map": 0, "value": 0.115, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 0.0001, "map": 1, "value": 0.115, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 0.0001, "map": 2, "value": 0.14, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 0.0001, "map": 3, "value": 0.03, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 0.0001, "map": 4, "value": 0.115, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 0.001, "map": 0, "value": 0.295, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 0.001, "map": 1, "value": 0.14, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 0.001, "map": 2, "value": 0.295, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 0.001, "map": 3, "value": 0.337, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "fp16", "ber": 0.001, "map": 4, "value": 0.27, "model": "distilbert", "metric": "acc"}
+{"exp": "clean", "fmt": "int8", "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 1e-06, "map": 0, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 1e-06, "map": 1, "value": 0.921, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 1e-06, "map": 2, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 1e-06, "map": 3, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 1e-06, "map": 4, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 1e-05, "map": 0, "value": 0.921, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 1e-05, "map": 1, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 1e-05, "map": 2, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 1e-05, "map": 3, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 1e-05, "map": 4, "value": 0.925, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.0001, "map": 0, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.0001, "map": 1, "value": 0.924, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.0001, "map": 2, "value": 0.924, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.0001, "map": 3, "value": 0.928, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.0001, "map": 4, "value": 0.925, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.001, "map": 0, "value": 0.926, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.001, "map": 1, "value": 0.927, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.001, "map": 2, "value": 0.926, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.001, "map": 3, "value": 0.925, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.001, "map": 4, "value": 0.919, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.01, "map": 0, "value": 0.337, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.01, "map": 1, "value": 0.181, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.01, "map": 2, "value": 0.471, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.01, "map": 3, "value": 0.337, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int8", "ber": 0.01, "map": 4, "value": 0.365, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 0, "ber": 0.001, "map": 0, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 0, "ber": 0.001, "map": 1, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 1, "ber": 0.001, "map": 0, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 1, "ber": 0.001, "map": 1, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 2, "ber": 0.001, "map": 0, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 2, "ber": 0.001, "map": 1, "value": 0.922, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 3, "ber": 0.001, "map": 0, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 3, "ber": 0.001, "map": 1, "value": 0.922, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 4, "ber": 0.001, "map": 0, "value": 0.921, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 4, "ber": 0.001, "map": 1, "value": 0.924, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 5, "ber": 0.001, "map": 0, "value": 0.92, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 5, "ber": 0.001, "map": 1, "value": 0.922, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 6, "ber": 0.001, "map": 0, "value": 0.923, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 6, "ber": 0.001, "map": 1, "value": 0.927, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 7, "ber": 0.001, "map": 0, "value": 0.928, "model": "distilbert", "metric": "acc"}
+{"exp": "bitpos", "fmt": "int8", "bit": 7, "ber": 0.001, "map": 1, "value": 0.92, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.8, "policy": "allL", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 1.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.8, "policy": "allL", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 1.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.8, "policy": "allL", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 1.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.8, "policy": "allL", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 1.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.8, "policy": "allL", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 1.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.6, "policy": "allL", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.6, "policy": "allL", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.6, "policy": "allL", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.6, "policy": "allL", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.6, "policy": "allL", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.4, "policy": "allL", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.4, "policy": "allL", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.4, "policy": "allL", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.4, "policy": "allL", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.4, "policy": "allL", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.3, "policy": "allL", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.3, "policy": "allL", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.3, "policy": "allL", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.3, "policy": "allL", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.3, "policy": "allL", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.2, "policy": "allL", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.2, "policy": "allL", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.2, "policy": "allL", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.2, "policy": "allL", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.2, "policy": "allL", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "allL", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "allL", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "allL", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "allL", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "allL", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "msb1H", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "msb1H", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "msb1H", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "msb1H", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "msb1H", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "msbH", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "msbH", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "msbH", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "msbH", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "msbH", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "embH", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "embH", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "embH", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "embH", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.1, "policy": "embH", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "allL", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "allL", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "allL", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "allL", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "allL", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "msb1H", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "msb1H", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "msb1H", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "msb1H", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "msb1H", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "msbH", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "msbH", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "msbH", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "msbH", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "msbH", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "embH", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "embH", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "embH", "map": 2, "value": 0.923, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "embH", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 1.0, "policy": "embH", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "allL", "map": 0, "value": 0.914, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "allL", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "allL", "map": 2, "value": 0.927, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "allL", "map": 3, "value": 0.92, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "allL", "map": 4, "value": 0.898, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "msb1H", "map": 0, "value": 0.923, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "msb1H", "map": 1, "value": 0.925, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "msb1H", "map": 2, "value": 0.928, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "msb1H", "map": 3, "value": 0.928, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "msb1H", "map": 4, "value": 0.922, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "msbH", "map": 0, "value": 0.925, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "msbH", "map": 1, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "msbH", "map": 2, "value": 0.92, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "msbH", "map": 3, "value": 0.921, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "msbH", "map": 4, "value": 0.922, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "embH", "map": 0, "value": 0.916, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "embH", "map": 1, "value": 0.922, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "embH", "map": 2, "value": 0.93, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "embH", "map": 3, "value": 0.924, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.9, "policy": "embH", "map": 4, "value": 0.912, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "allL", "map": 0, "value": 0.633, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "allL", "map": 1, "value": 0.535, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "allL", "map": 2, "value": 0.497, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "allL", "map": 3, "value": 0.464, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "allL", "map": 4, "value": 0.525, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "msb1H", "map": 0, "value": 0.922, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "msb1H", "map": 1, "value": 0.92, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "msb1H", "map": 2, "value": 0.925, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "msb1H", "map": 3, "value": 0.927, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "msb1H", "map": 4, "value": 0.925, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "msbH", "map": 0, "value": 0.925, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "msbH", "map": 1, "value": 0.924, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "msbH", "map": 2, "value": 0.922, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "msbH", "map": 3, "value": 0.92, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "msbH", "map": 4, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "embH", "map": 0, "value": 0.643, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "embH", "map": 1, "value": 0.547, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "embH", "map": 2, "value": 0.681, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "embH", "map": 3, "value": 0.79, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.85, "policy": "embH", "map": 4, "value": 0.642, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "allL", "map": 0, "value": 0.03, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "allL", "map": 1, "value": 0.295, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "allL", "map": 2, "value": 0.115, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "allL", "map": 3, "value": 0.295, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "allL", "map": 4, "value": 0.115, "total_bits": 535166976, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "msb1H", "map": 0, "value": 0.115, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "msb1H", "map": 1, "value": 0.115, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "msb1H", "map": 2, "value": 0.152, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "msb1H", "map": 3, "value": 0.175, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "msb1H", "map": 4, "value": 0.31, "total_bits": 535166976, "frac_H": 0.125, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "msbH", "map": 0, "value": 0.93, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "msbH", "map": 1, "value": 0.928, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "msbH", "map": 2, "value": 0.928, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "msbH", "map": 3, "value": 0.923, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "msbH", "map": 4, "value": 0.927, "total_bits": 535166976, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "embH", "map": 0, "value": 0.03, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "embH", "map": 1, "value": 0.295, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "embH", "map": 2, "value": 0.115, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "embH", "map": 3, "value": 0.295, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int8", "V": 0.8, "policy": "embH", "map": 4, "value": 0.115, "total_bits": 535166976, "frac_H": 0.3562867376928729, "model": "distilbert", "metric": "acc"}
+{"exp": "clean", "fmt": "int4", "value": 0.929, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 1e-06, "map": 0, "value": 0.929, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 1e-06, "map": 1, "value": 0.929, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 1e-06, "map": 2, "value": 0.928, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 1e-06, "map": 3, "value": 0.928, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 1e-06, "map": 4, "value": 0.927, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 1e-05, "map": 0, "value": 0.929, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 1e-05, "map": 1, "value": 0.928, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 1e-05, "map": 2, "value": 0.929, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 1e-05, "map": 3, "value": 0.929, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 1e-05, "map": 4, "value": 0.928, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.0001, "map": 0, "value": 0.927, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.0001, "map": 1, "value": 0.932, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.0001, "map": 2, "value": 0.929, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.0001, "map": 3, "value": 0.928, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.0001, "map": 4, "value": 0.93, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.001, "map": 0, "value": 0.931, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.001, "map": 1, "value": 0.931, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.001, "map": 2, "value": 0.93, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.001, "map": 3, "value": 0.932, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.001, "map": 4, "value": 0.929, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.01, "map": 0, "value": 0.635, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.01, "map": 1, "value": 0.43, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.01, "map": 2, "value": 0.452, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.01, "map": 3, "value": 0.365, "model": "distilbert", "metric": "acc"}
+{"exp": "uniform", "fmt": "int4", "ber": 0.01, "map": 4, "value": 0.666, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.8, "policy": "allL", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 1.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.8, "policy": "allL", "map": 1, "value": 0.929, "total_bits": 362919936, "frac_H": 1.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.8, "policy": "allL", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 1.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.8, "policy": "allL", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 1.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.8, "policy": "allL", "map": 4, "value": 0.929, "total_bits": 362919936, "frac_H": 1.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.6, "policy": "allL", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.6, "policy": "allL", "map": 1, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.6, "policy": "allL", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.6, "policy": "allL", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.6, "policy": "allL", "map": 4, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.4, "policy": "allL", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.4, "policy": "allL", "map": 1, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.4, "policy": "allL", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.4, "policy": "allL", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.4, "policy": "allL", "map": 4, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.3, "policy": "allL", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.3, "policy": "allL", "map": 1, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.3, "policy": "allL", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.3, "policy": "allL", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.3, "policy": "allL", "map": 4, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.2, "policy": "allL", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.2, "policy": "allL", "map": 1, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.2, "policy": "allL", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.2, "policy": "allL", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.2, "policy": "allL", "map": 4, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "allL", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "allL", "map": 1, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "allL", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "allL", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "allL", "map": 4, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "msb1H", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "msb1H", "map": 1, "value": 0.929, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "msb1H", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "msb1H", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "msb1H", "map": 4, "value": 0.929, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "msbH", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "msbH", "map": 1, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "msbH", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "msbH", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "msbH", "map": 4, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "embH", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "embH", "map": 1, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "embH", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "embH", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.1, "policy": "embH", "map": 4, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "allL", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "allL", "map": 1, "value": 0.928, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "allL", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "allL", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "allL", "map": 4, "value": 0.928, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "msb1H", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "msb1H", "map": 1, "value": 0.928, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "msb1H", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "msb1H", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "msb1H", "map": 4, "value": 0.929, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "msbH", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "msbH", "map": 1, "value": 0.928, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "msbH", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "msbH", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "msbH", "map": 4, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "embH", "map": 0, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "embH", "map": 1, "value": 0.928, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "embH", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "embH", "map": 3, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 1.0, "policy": "embH", "map": 4, "value": 0.928, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "allL", "map": 0, "value": 0.925, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "allL", "map": 1, "value": 0.932, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "allL", "map": 2, "value": 0.93, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "allL", "map": 3, "value": 0.925, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "allL", "map": 4, "value": 0.927, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "msb1H", "map": 0, "value": 0.927, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "msb1H", "map": 1, "value": 0.926, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "msb1H", "map": 2, "value": 0.928, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "msb1H", "map": 3, "value": 0.928, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "msb1H", "map": 4, "value": 0.931, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "msbH", "map": 0, "value": 0.93, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "msbH", "map": 1, "value": 0.93, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "msbH", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "msbH", "map": 3, "value": 0.93, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "msbH", "map": 4, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "embH", "map": 0, "value": 0.931, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "embH", "map": 1, "value": 0.928, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "embH", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "embH", "map": 3, "value": 0.926, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.9, "policy": "embH", "map": 4, "value": 0.928, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "allL", "map": 0, "value": 0.848, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "allL", "map": 1, "value": 0.869, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "allL", "map": 2, "value": 0.83, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "allL", "map": 3, "value": 0.604, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "allL", "map": 4, "value": 0.863, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "msb1H", "map": 0, "value": 0.924, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "msb1H", "map": 1, "value": 0.925, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "msb1H", "map": 2, "value": 0.924, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "msb1H", "map": 3, "value": 0.92, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "msb1H", "map": 4, "value": 0.925, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "msbH", "map": 0, "value": 0.934, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "msbH", "map": 1, "value": 0.93, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "msbH", "map": 2, "value": 0.929, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "msbH", "map": 3, "value": 0.93, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "msbH", "map": 4, "value": 0.927, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "embH", "map": 0, "value": 0.882, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "embH", "map": 1, "value": 0.902, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "embH", "map": 2, "value": 0.897, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "embH", "map": 3, "value": 0.795, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.85, "policy": "embH", "map": 4, "value": 0.904, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "allL", "map": 0, "value": 0.109, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "allL", "map": 1, "value": 0.295, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "allL", "map": 2, "value": 0.14, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "allL", "map": 3, "value": 0.115, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "allL", "map": 4, "value": 0.289, "total_bits": 362919936, "frac_H": 0.0, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "msb1H", "map": 0, "value": 0.231, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "msb1H", "map": 1, "value": 0.348, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "msb1H", "map": 2, "value": 0.345, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "msb1H", "map": 3, "value": 0.335, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "msb1H", "map": 4, "value": 0.341, "total_bits": 362919936, "frac_H": 0.18432680424588194, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "msbH", "map": 0, "value": 0.915, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "msbH", "map": 1, "value": 0.915, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "msbH", "map": 2, "value": 0.913, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "msbH", "map": 3, "value": 0.92, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "msbH", "map": 4, "value": 0.917, "total_bits": 362919936, "frac_H": 0.5, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "embH", "map": 0, "value": 0.1, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "embH", "map": 1, "value": 0.295, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "embH", "map": 2, "value": 0.14, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "embH", "map": 3, "value": 0.115, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}
+{"exp": "sram", "fmt": "int4", "V": 0.8, "policy": "embH", "map": 4, "value": 0.292, "total_bits": 362919936, "frac_H": 0.5253855660329445, "model": "distilbert", "metric": "acc"}

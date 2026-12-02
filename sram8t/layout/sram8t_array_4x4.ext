@@ -1,0 +1,427 @@
+timestamp 0
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sram8t_pair pair[0:3:756][0:1:1420] 1 0 0 0 1 0
+port "RBL_3" 20 2967 2835 2967 2835 m2
+port "WBLB_3" 19 2697 2835 2697 2835 m2
+port "WBL_3" 18 2324 2835 2324 2835 m2
+port "RBL_2" 17 2211 2835 2211 2835 m2
+port "WBLB_2" 16 1941 2835 1941 2835 m2
+port "WBL_2" 15 1568 2835 1568 2835 m2
+port "RBL_1" 14 1455 2835 1455 2835 m2
+port "WBLB_1" 13 1185 2835 1185 2835 m2
+port "WBL_1" 12 812 2835 812 2835 m2
+port "RBL_0" 11 699 2835 699 2835 m2
+port "WBLB_0" 10 429 2835 429 2835 m2
+port "WBL_0" 9 56 2835 56 2835 m2
+port "RWL_0" 2 -395 99 -395 99 m1
+port "WWL_0" 1 -395 173 -395 173 m1
+port "WWL_1" 3 -395 1247 -395 1247 m1
+port "RWL_1" 4 -395 1321 -395 1321 m1
+port "RWL_2" 6 -395 1519 -395 1519 m1
+port "WWL_2" 5 -395 1593 -395 1593 m1
+port "VDD" 22 -150 2840 -150 2840 m2
+port "WWL_3" 7 -395 2667 -395 2667 m1
+port "RWL_3" 8 -395 2741 -395 2741 m1
+port "GND" 21 -290 2840 -290 2840 m2
+node "RBL_3" 0 0 2967 2835 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "WBLB_3" 0 0 2697 2835 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "WBL_3" 0 0 2324 2835 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "RBL_2" 0 0 2211 2835 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "WBLB_2" 0 0 1941 2835 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "WBL_2" 0 0 1568 2835 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "RBL_1" 0 0 1455 2835 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "WBLB_1" 0 0 1185 2835 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "WBL_1" 0 0 812 2835 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "RBL_0" 0 0 699 2835 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "WBLB_0" 0 0 429 2835 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "WBL_0" 0 0 56 2835 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "RWL_0" 1 45.7241 -395 99 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 18400 892 0 0 0 0 0 0 0 0 0 0
+node "WWL_0" 1 80.3192 -395 173 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 18400 892 0 0 0 0 0 0 0 0 0 0
+node "WWL_1" 1 80.3192 -395 1247 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 18400 892 0 0 0 0 0 0 0 0 0 0
+node "RWL_1" 1 37.4548 -395 1321 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 18400 892 0 0 0 0 0 0 0 0 0 0
+node "RWL_2" 1 37.4548 -395 1519 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 18400 892 0 0 0 0 0 0 0 0 0 0
+node "WWL_2" 1 80.3192 -395 1593 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 18400 892 0 0 0 0 0 0 0 0 0 0
+node "VDD" 7 751.625 -150 2840 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 38400 1184 176160 5992 0 0 0 0 0 0 0 0
+node "WWL_3" 1 80.3192 -395 2667 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 18400 892 0 0 0 0 0 0 0 0 0 0
+node "RWL_3" 1 45.7241 -395 2741 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 18400 892 0 0 0 0 0 0 0 0 0 0
+node "GND" 8 896.379 -290 2840 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 97920 2616 176160 5992 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "RWL_0" "WWL_0" 223.333
+cap "RWL_0" "GND" 221.647
+cap "RWL_0" "VDD" 33.3964
+cap "WWL_0" "WWL_1" 8.42456
+cap "WWL_0" "GND" 41.8561
+cap "WWL_0" "VDD" 60.2666
+cap "WWL_1" "RWL_1" 223.333
+cap "WWL_1" "GND" 41.8561
+cap "WWL_1" "VDD" 60.2666
+cap "RWL_1" "RWL_2" 13.2957
+cap "RWL_1" "GND" 221.647
+cap "RWL_1" "VDD" 33.3964
+cap "RWL_2" "WWL_2" 223.333
+cap "RWL_2" "GND" 221.647
+cap "RWL_2" "VDD" 33.3964
+cap "WWL_2" "WWL_3" 8.42456
+cap "WWL_2" "GND" 41.8561
+cap "WWL_2" "VDD" 60.2666
+cap "WWL_3" "RWL_3" 223.333
+cap "WWL_3" "GND" 41.8561
+cap "WWL_3" "VDD" 60.2666
+cap "RWL_3" "GND" 221.647
+cap "RWL_3" "VDD" 33.3964
+cap "GND" "VDD" 1231.12
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/GND" 6.21333
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/WBL" 336.017
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/WWL" 1.00372
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r1/WWL" 1.00372
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/Q" 3.27237
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r1/Q" 3.27237
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/QB" 0.909929
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r1/QB" 0.909929
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/WBLB" 4.26326e-14
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/RWL" 0.781937
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r1/RWL" 0.781937
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/RBL" -2.84217e-14
+cap "pair[0,0]/r0/VDD" "pair[0,1]/r0/WBL" -1.42109e-14
+cap "pair[0,0]/r0/VDD" "pair[0,1]/r1/QB" 1.42109e-14
+cap "pair[0,0]/r0/GND" "pair[0,0]/r0/WBL" 7.75653
+cap "pair[0,0]/r0/GND" "pair[0,0]/r0/WWL" 0.481486
+cap "pair[0,0]/r0/GND" "pair[0,0]/r1/WWL" 0.481486
+cap "pair[0,0]/r0/GND" "pair[0,0]/r0/Q" 1.56566
+cap "pair[0,0]/r0/GND" "pair[0,0]/r1/Q" 1.56566
+cap "pair[0,0]/r0/GND" "pair[0,0]/r0/QB" 0.607828
+cap "pair[0,0]/r0/GND" "pair[0,0]/r1/QB" 0.607828
+cap "pair[0,0]/r0/GND" "pair[0,0]/r0/WBLB" 1.42109e-14
+cap "pair[0,0]/r0/GND" "pair[0,0]/r0/RWL" 1.19337
+cap "pair[0,0]/r0/GND" "pair[0,0]/r1/RWL" 1.19337
+cap "pair[0,0]/r0/GND" "pair[0,0]/r0/RBL" -1.42109e-14
+cap "pair[0,0]/r0/GND" "pair[0,1]/r0/Q" -7.10543e-15
+cap "pair[0,0]/r0/GND" "pair[0,1]/r1/Q" 7.10543e-15
+cap "pair[0,0]/r0/WBL" "pair[0,0]/r0/WWL" 6.12042
+cap "pair[0,0]/r0/WBL" "pair[0,0]/r1/WWL" 6.12042
+cap "pair[0,0]/r0/WBL" "pair[0,0]/r0/RWL" 6.12042
+cap "pair[0,0]/r0/WBL" "pair[0,0]/r1/RWL" 6.12042
+cap "pair[0,0]/r0/VDD" "pair[0,1]/r0/QB" 1.42109e-14
+cap "pair[0,0]/r0/VDD" "pair[0,1]/r1/QB" -1.42109e-14
+cap "pair[0,0]/r0/VDD" "pair[0,1]/r0/WBLB" 2.84217e-14
+cap "pair[0,0]/r0/VDD" "pair[0,1]/r0/RBL" -2.84217e-14
+cap "pair[0,0]/r0/VDD" "pair[0,2]/r0/WBL" -1.42109e-14
+cap "pair[0,0]/r0/GND" "pair[0,1]/r1/QB" 7.10543e-15
+cap "pair[0,0]/r0/GND" "pair[0,1]/r0/WBLB" 1.42109e-14
+cap "pair[0,0]/r0/GND" "pair[0,1]/r0/RBL" -1.42109e-14
+cap "pair[0,0]/r0/GND" "pair[0,2]/r0/WBL" -3.55271e-15
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/GND" 2.92731
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/WBL" 347.368
+cap "pair[0,0]/r0/VDD" "pair[1,0]/r0/WWL" 1.00372
+cap "pair[0,0]/r0/VDD" "pair[1,0]/r1/WWL" 1.00372
+cap "pair[0,0]/r0/VDD" "pair[1,0]/r0/Q" 3.27237
+cap "pair[0,0]/r0/VDD" "pair[1,0]/r1/Q" 3.27237
+cap "pair[0,0]/r0/VDD" "pair[1,0]/r0/QB" 0.909929
+cap "pair[0,0]/r0/VDD" "pair[1,0]/r1/QB" 0.909929
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/WBLB" 4.26326e-14
+cap "pair[0,0]/r0/VDD" "pair[1,0]/r0/RWL" 0.781937
+cap "pair[0,0]/r0/VDD" "pair[1,0]/r1/RWL" 0.581364
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/RBL" -2.84217e-14
+cap "pair[0,0]/r0/VDD" "pair[0,1]/r0/WBL" -1.42109e-14
+cap "pair[0,0]/r0/VDD" "pair[1,1]/r1/QB" 1.42109e-14
+cap "pair[0,0]/r0/GND" "pair[0,0]/r0/WBL" 14.1431
+cap "pair[0,0]/r0/GND" "pair[1,0]/r0/WWL" 0.481486
+cap "pair[0,0]/r0/GND" "pair[1,0]/r1/WWL" 0.481486
+cap "pair[0,0]/r0/GND" "pair[1,0]/r0/Q" 1.56566
+cap "pair[0,0]/r0/GND" "pair[1,0]/r1/Q" 1.56566
+cap "pair[0,0]/r0/GND" "pair[1,0]/r0/QB" 0.607828
+cap "pair[0,0]/r0/GND" "pair[1,0]/r1/QB" 0.607828
+cap "pair[0,0]/r0/GND" "pair[0,0]/r1/RWL" 1.42109e-14
+cap "pair[0,0]/r0/GND" "pair[1,0]/r0/RWL" 1.19337
+cap "pair[0,0]/r0/GND" "pair[1,0]/r1/RWL" 0.884656
+cap "pair[0,0]/r0/GND" "pair[0,0]/r0/RBL" -2.84217e-14
+cap "pair[0,0]/r0/GND" "pair[0,1]/r0/WBL" 1.42109e-14
+cap "pair[0,0]/r0/GND" "pair[1,1]/r0/Q" -7.10543e-15
+cap "pair[0,0]/r0/GND" "pair[1,1]/r1/Q" 7.10543e-15
+cap "pair[0,0]/r0/WBL" "pair[1,0]/r0/WWL" 6.12042
+cap "pair[0,0]/r0/WBL" "pair[1,0]/r1/WWL" 6.12042
+cap "pair[0,0]/r0/WBL" "pair[1,0]/r0/RWL" 6.12042
+cap "pair[0,0]/r0/WBL" "pair[1,0]/r1/RWL" 4.52379
+cap "pair[0,0]/r0/VDD" "pair[0,0]/r0/GND" 2.22045e-16
+cap "pair[0,0]/r0/VDD" "pair[1,1]/r0/QB" 1.42109e-14
+cap "pair[0,0]/r0/VDD" "pair[1,1]/r1/QB" -1.42109e-14
+cap "pair[0,0]/r0/VDD" "pair[0,1]/r0/WBLB" 2.84217e-14
+cap "pair[0,0]/r0/VDD" "pair[0,1]/r0/RBL" -2.84217e-14
+cap "pair[0,0]/r0/VDD" "pair[0,2]/r0/WBL" -1.42109e-14
+cap "pair[0,0]/r0/GND" "pair[1,1]/r1/QB" 7.10543e-15
+cap "pair[0,0]/r0/GND" "pair[0,1]/r0/RBL" -2.84217e-14
+cap "pair[1,0]/r0/VDD" "pair[0,0]/r1/GND" 5.04777
+cap "pair[1,0]/r0/VDD" "pair[1,0]/r0/WBL" 20.8106
+cap "pair[1,0]/r0/VDD" "pair[1,0]/r1/RWL" 0.200573
+cap "pair[0,0]/r1/GND" "pair[1,0]/r0/WBL" 6.38652
+cap "pair[0,0]/r1/GND" "pair[1,0]/r1/RWL" 0.308716
+cap "pair[0,0]/r1/GND" "pair[1,0]/r0/RBL" 7.10543e-15
+cap "pair[0,0]/r1/GND" "pair[1,1]/r0/WBL" -7.10543e-15
+cap "pair[1,0]/r0/WBL" "pair[1,0]/r1/RWL" 1.59663
+cap "pair[0,0]/r1/GND" "pair[1,1]/r0/RBL" 7.10543e-15
+cap "pair[0,0]/r1/GND" "pair[1,2]/r0/WBL" -7.10543e-15
+cap "pair[0,0]/r1/GND" "pair[1,2]/r0/RBL" 7.10543e-15
+merge "pair[1,3]/VSUBS" "pair[0,3]/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pair[0,3]/VSUBS" "pair[1,2]/VSUBS"
+merge "pair[1,2]/VSUBS" "pair[0,2]/VSUBS"
+merge "pair[0,2]/VSUBS" "pair[1,1]/VSUBS"
+merge "pair[1,1]/VSUBS" "pair[0,1]/VSUBS"
+merge "pair[0,1]/VSUBS" "pair[1,0]/VSUBS"
+merge "pair[1,0]/VSUBS" "pair[0,0]/VSUBS"
+merge "pair[0,0]/VSUBS" "VSUBS"
+merge "pair[0,0]/r0/VDD" "pair[1,0]/r0/VDD" -471.598 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -384 0 0 0 0 0 0 0 0 0 0
+merge "pair[1,0]/r0/VDD" "VDD"
+merge "pair[0,0]/r1/GND" "pair[0,0]/r0/GND" -104.409 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -576 0 0 0 0 0 0 0 0 0 0
+merge "pair[0,0]/r0/GND" "GND"
+merge "pair[0,0]/r0/WWL" "WWL_0" -16.6764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -92 0 0 0 0 0 0 0 0 0 0
+merge "pair[0,0]/r1/WWL" "WWL_1" -16.6764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -92 0 0 0 0 0 0 0 0 0 0
+merge "pair[1,0]/r0/WWL" "WWL_2" -16.6764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -92 0 0 0 0 0 0 0 0 0 0
+merge "pair[1,0]/r1/WWL" "WWL_3" -16.6764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -92 0 0 0 0 0 0 0 0 0 0
+merge "pair[1,0]/r1/RWL" "RWL_3" -16.6764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -92 0 0 0 0 0 0 0 0 0 0
+merge "pair[0,0]/r1/RWL" "RWL_1" -16.6764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -92 0 0 0 0 0 0 0 0 0 0
+merge "pair[1,0]/r0/RWL" "RWL_2" -16.6764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -92 0 0 0 0 0 0 0 0 0 0
+merge "pair[0,0]/r0/RWL" "RWL_0" -16.6764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -92 0 0 0 0 0 0 0 0 0 0
+cap "pair[0:0,0:3]/r0/GND" "pair[0:0,0:3]/r0/WBL" -11.687
+cap "pair[0:0,0:3]/r0/GND" "pair[0:0,0:3]/r1/QB" 0.117916
+cap "pair[0:0,0:3]/r0/GND" "pair[1:1,0:3]/r0/QB" 0.117916
+cap "pair[0:0,0:3]/r0/GND" "pair[0:0,0:3]/r0/WBLB" -11.687
+cap "pair[0:0,0:3]/r0/GND" "pair[0:0,0:3]/r0/RBL" -11.687
+cap "pair[0:0,0:3]/r0/WBL" "pair[0:0,0:3]/r1/WWL" 0.0549298
+cap "pair[0:0,0:3]/r0/WBL" "pair[1:1,0:3]/r0/WWL" 0.0549298
+cap "pair[0:0,0:3]/r0/WBL" "pair[0:0,0:3]/r0/WBLB" -1.13687e-13
+cap "pair[0:0,0:3]/r1/WWL" "pair[1:1,0:3]/r0/WWL" 5.05984
+cap "pair[0:0,0:3]/r1/WWL" "pair[1:1,0:3]/r0/Q" 0.13397
+cap "pair[0:0,0:3]/r1/WWL" "pair[1:1,0:3]/r0/QB" 0.221833
+cap "pair[0:0,0:3]/r1/WWL" "pair[0:0,0:3]/r0/WBLB" 0.0446304
+cap "pair[0:0,0:3]/r1/WWL" "pair[1:1,0:3]/r0/RWL" 0.628288
+cap "pair[1:1,0:3]/r0/WWL" "pair[0:0,0:3]/r1/Q" 0.13397
+cap "pair[1:1,0:3]/r0/WWL" "pair[0:0,0:3]/r1/QB" 0.221833
+cap "pair[1:1,0:3]/r0/WWL" "pair[0:0,0:3]/r0/WBLB" 0.0446304
+cap "pair[1:1,0:3]/r0/WWL" "pair[0:0,0:3]/r1/RWL" 0.628288
+cap "pair[0:0,0:3]/r1/Q" "pair[1:1,0:3]/r0/Q" 1.3313
+cap "pair[0:0,0:3]/r1/Q" "pair[1:1,0:3]/r0/QB" 0.16591
+cap "pair[0:0,0:3]/r1/Q" "pair[1:1,0:3]/r0/RWL" 0.177596
+cap "pair[1:1,0:3]/r0/Q" "pair[0:0,0:3]/r1/QB" 0.16591
+cap "pair[1:1,0:3]/r0/Q" "pair[0:0,0:3]/r1/RWL" 0.177596
+cap "pair[0:0,0:3]/r1/QB" "pair[1:1,0:3]/r0/QB" 2.50686
+cap "pair[0:0,0:3]/r1/QB" "pair[1:1,0:3]/r0/RWL" 0.295
+cap "pair[1:1,0:3]/r0/QB" "pair[0:0,0:3]/r1/RWL" 0.295
+cap "pair[0:0,0:3]/r1/RWL" "pair[1:1,0:3]/r0/RWL" 5.37945
+cap "pair[0:0,0:3]/r1/RWL" "pair[0:0,0:3]/r0/RBL" 0.0555202
+cap "pair[1:1,0:3]/r0/RWL" "pair[0:0,0:3]/r0/RBL" 0.0555202
+cap "pair[0:0,0:2]/r0/GND" "pair[0:0,0:2]/r0/RBL" 9.24111
+cap "pair[0:0,0:2]/r0/GND" "pair[1:1,1:3]/r0/WBL" 9.34755
+cap "pair[0:0,0:1]/r0/GND" "pair[0:0,0:1]/r0/RBL" 0.367627
+cap "pair[0:0,0:1]/r0/GND" "pair[1:1,2:3]/r0/WBL" 0.36833
+cap "pair[0:0,0:0]/r0/GND" "pair[1:1,3:3]/r0/WBL" 0.0139167
+cap "pair[0:0,0:0]/r0/GND" "pair[1:1,3:3]/r0/GND" 0.407078
+cap "pair[0:0,0:0]/r0/GND" "pair[1:1,3:3]/r0/GND" 2.79366
+cap "pair[0:0,0:0]/r0/RBL" "pair[1:1,3:3]/r0/GND" 0.0136679
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,0:2]/r0/WWL" -1.42109e-14
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,0:2]/r0/Q" 0.280115
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,0:2]/r1/Q" 0.280115
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,0:2]/r0/QB" 0.737776
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,0:2]/r1/QB" 0.737776
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,0:2]/r0/WBLB" 0.19948
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,0:2]/r0/RWL" 8.88178e-16
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,0:2]/r0/RBL" 5.84282
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,1:3]/r0/WBL" 5.7315
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,1:3]/r0/Q" 0.737776
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,1:3]/r1/Q" 0.737776
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,1:3]/r0/QB" 0.280115
+cap "pair[0:1,0:2]/r0/VDD" "pair[0:1,1:3]/r1/QB" 0.280115
+cap "pair[0:1,0:2]/r0/GND" "pair[0:1,0:2]/r0/WWL" 3.45648
+cap "pair[0:1,0:2]/r0/GND" "pair[0:1,0:2]/r1/WWL" 3.45648
+cap "pair[0:1,0:2]/r0/GND" "pair[0:1,0:2]/r0/QB" 0.0634664
+cap "pair[0:1,0:2]/r0/GND" "pair[0:1,0:2]/r1/QB" 0.0634664
+cap "pair[0:1,0:2]/r0/GND" "pair[0:1,0:2]/r0/RWL" 3.61945
+cap "pair[0:1,0:2]/r0/GND" "pair[0:1,0:2]/r1/RWL" 3.61945
+cap "pair[0:1,0:2]/r0/GND" "pair[0:1,0:2]/r0/RBL" 6.3309
+cap "pair[0:1,0:2]/r0/GND" "pair[0:1,1:3]/r0/WBL" 6.66356
+cap "pair[0:1,0:2]/r0/GND" "pair[0:1,1:3]/r0/Q" 1.18339
+cap "pair[0:1,0:2]/r0/GND" "pair[0:1,1:3]/r1/Q" 1.18339
+cap "pair[0:1,0:2]/r0/GND" "pair[0:1,1:3]/r0/QB" 0.0643721
+cap "pair[0:1,0:2]/r0/GND" "pair[0:1,1:3]/r1/QB" 0.0643721
+cap "pair[0:1,0:2]/r0/WWL" "pair[0:1,0:2]/r1/WWL" 4.44089e-15
+cap "pair[0:1,0:2]/r0/WWL" "pair[0:1,0:2]/r0/QB" 0.170861
+cap "pair[0:1,0:2]/r0/WWL" "pair[0:1,0:2]/r0/WBLB" 0.0576432
+cap "pair[0:1,0:2]/r0/WWL" "pair[0:1,0:2]/r0/RWL" 7.04396
+cap "pair[0:1,0:2]/r0/WWL" "pair[0:1,0:2]/r1/RWL" 6.93889e-18
+cap "pair[0:1,0:2]/r0/WWL" "pair[0:1,0:2]/r0/RBL" 2.83089
+cap "pair[0:1,0:2]/r0/WWL" "pair[0:1,1:3]/r0/WBL" 2.70881
+cap "pair[0:1,0:2]/r0/WWL" "pair[0:1,1:3]/r0/Q" 0.170861
+cap "pair[0:1,0:2]/r1/WWL" "pair[0:1,0:2]/r1/QB" 0.170861
+cap "pair[0:1,0:2]/r1/WWL" "pair[0:1,0:2]/r0/WBLB" 0.0576432
+cap "pair[0:1,0:2]/r1/WWL" "pair[0:1,0:2]/r1/RWL" 7.04396
+cap "pair[0:1,0:2]/r1/WWL" "pair[0:1,0:2]/r0/RBL" 2.83089
+cap "pair[0:1,0:2]/r1/WWL" "pair[0:1,1:3]/r0/WBL" 2.70881
+cap "pair[0:1,0:2]/r1/WWL" "pair[0:1,1:3]/r1/Q" 0.170861
+cap "pair[0:1,0:2]/r0/Q" "pair[0:1,1:3]/r0/WBL" 0.276534
+cap "pair[0:1,0:2]/r0/Q" "pair[0:1,1:3]/r0/Q" 1.21464
+cap "pair[0:1,0:2]/r0/Q" "pair[0:1,1:3]/r0/QB" 1.7872
+cap "pair[0:1,0:2]/r1/Q" "pair[0:1,1:3]/r0/WBL" 0.276534
+cap "pair[0:1,0:2]/r1/Q" "pair[0:1,1:3]/r1/Q" 1.21464
+cap "pair[0:1,0:2]/r1/Q" "pair[0:1,1:3]/r1/QB" 1.7872
+cap "pair[0:1,0:2]/r0/QB" "pair[0:1,1:3]/r0/WBL" 1.83787
+cap "pair[0:1,0:2]/r0/QB" "pair[0:1,1:3]/r0/Q" 31.6197
+cap "pair[0:1,0:2]/r0/QB" "pair[0:1,1:3]/r0/QB" 5.24628
+cap "pair[0:1,0:2]/r1/QB" "pair[0:1,0:2]/r1/a_599_228#" 4.44089e-16
+cap "pair[0:1,0:2]/r1/QB" "pair[0:1,1:3]/r0/WBL" 1.83787
+cap "pair[0:1,0:2]/r1/QB" "pair[0:1,1:3]/r1/Q" 31.6197
+cap "pair[0:1,0:2]/r1/QB" "pair[0:1,1:3]/r1/QB" 5.24628
+cap "pair[0:1,0:2]/r0/WBLB" "pair[0:1,1:3]/r0/Q" 1.37218
+cap "pair[0:1,0:2]/r0/WBLB" "pair[0:1,1:3]/r1/Q" 1.37218
+cap "pair[0:1,0:2]/r0/WBLB" "pair[0:1,1:3]/r0/QB" 0.178157
+cap "pair[0:1,0:2]/r0/WBLB" "pair[0:1,1:3]/r1/QB" 0.178157
+cap "pair[0:1,0:2]/r0/a_599_228#" "pair[0:1,1:3]/r0/Q" 1.16527
+cap "pair[0:1,0:2]/r1/a_599_228#" "pair[0:1,1:3]/r1/Q" 1.16527
+cap "pair[0:1,0:2]/r0/RWL" "pair[0:1,0:2]/r1/RWL" 3.9968e-15
+cap "pair[0:1,0:2]/r0/RWL" "pair[0:1,0:2]/r0/RBL" 2.57491
+cap "pair[0:1,0:2]/r0/RWL" "pair[0:1,1:3]/r0/WBL" 3.04277
+cap "pair[0:1,0:2]/r0/RWL" "pair[0:1,1:3]/r0/Q" 1.64194
+cap "pair[0:1,0:2]/r0/RWL" "pair[0:1,1:3]/r0/QB" 1.10325
+cap "pair[0:1,0:2]/r0/RWL" "pair[0:1,1:3]/r0/WBLB" 0.0486592
+cap "pair[0:1,0:2]/r1/RWL" "pair[0:1,0:2]/r0/RBL" 2.57491
+cap "pair[0:1,0:2]/r1/RWL" "pair[0:1,1:3]/r0/WBL" 3.04277
+cap "pair[0:1,0:2]/r1/RWL" "pair[0:1,1:3]/r1/Q" 1.64194
+cap "pair[0:1,0:2]/r1/RWL" "pair[0:1,1:3]/r1/QB" 1.10325
+cap "pair[0:1,0:2]/r1/RWL" "pair[0:1,1:3]/r0/WBLB" 0.0486592
+cap "pair[0:1,0:2]/r0/RBL" "pair[0:1,1:3]/r0/WBL" 660.435
+cap "pair[0:1,0:2]/r0/RBL" "pair[0:1,1:3]/r0/Q" 7.74903
+cap "pair[0:1,0:2]/r0/RBL" "pair[0:1,1:3]/r1/Q" 7.74903
+cap "pair[0:1,0:2]/r0/RBL" "pair[0:1,1:3]/r0/QB" 1.03124
+cap "pair[0:1,0:2]/r0/RBL" "pair[0:1,1:3]/r1/QB" 1.03124
+cap "pair[0:1,0:1]/r0/VDD" "pair[0:1,2:3]/r0/VDD" 8.70258
+cap "pair[0:1,0:1]/r0/VDD" "pair[0:1,2:3]/r0/WBL" 0.0975903
+cap "pair[0:1,0:1]/r0/VDD" "pair[0:1,2:3]/r0/Q" 0.161531
+cap "pair[0:1,0:1]/r0/VDD" "pair[0:1,2:3]/r1/Q" 0.161531
+cap "pair[0:1,0:1]/r0/VDD" "pair[0:1,2:3]/r0/QB" 0.0554486
+cap "pair[0:1,0:1]/r0/VDD" "pair[0:1,2:3]/r1/QB" 0.0554486
+cap "pair[0:1,2:3]/r0/VDD" "pair[0:1,0:1]/r0/Q" 0.0554486
+cap "pair[0:1,2:3]/r0/VDD" "pair[0:1,0:1]/r1/Q" 0.0554486
+cap "pair[0:1,2:3]/r0/VDD" "pair[0:1,0:1]/r0/QB" 0.161531
+cap "pair[0:1,2:3]/r0/VDD" "pair[0:1,0:1]/r1/QB" 0.161531
+cap "pair[0:1,2:3]/r0/VDD" "pair[0:1,0:1]/r0/WBLB" 0.0409159
+cap "pair[0:1,2:3]/r0/VDD" "pair[0:1,0:1]/r0/RBL" 0.1187
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,0:1]/r0/WWL" 0.0194858
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,0:1]/r1/WWL" 0.0194858
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,0:1]/r0/QB" 0.00797582
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,0:1]/r1/QB" 0.00797582
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,0:1]/r0/RWL" 0.70349
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,0:1]/r1/RWL" 0.70349
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,0:1]/r0/RBL" 0.178102
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,2:3]/r0/WBL" 0.186314
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,2:3]/r0/WWL" 0.675035
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,2:3]/r1/WWL" 0.675035
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,2:3]/r0/Q" 0.181086
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,2:3]/r1/Q" 0.181086
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,2:3]/r0/QB" 0.00801717
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,2:3]/r1/QB" 0.00801717
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,2:3]/r0/RWL" 0.0226409
+cap "pair[0:1,0:1]/r0/GND" "pair[0:1,2:3]/r1/RWL" 0.0226409
+cap "pair[0:1,0:1]/r0/WWL" "pair[0:1,2:3]/r0/WBL" 0.0391541
+cap "pair[0:1,0:1]/r0/WWL" "pair[0:1,2:3]/r0/WWL" 2.95472
+cap "pair[0:1,0:1]/r0/WWL" "pair[0:1,2:3]/r0/Q" 0.0312138
+cap "pair[0:1,0:1]/r1/WWL" "pair[0:1,2:3]/r0/WBL" 0.0391541
+cap "pair[0:1,0:1]/r1/WWL" "pair[0:1,2:3]/r1/WWL" 2.95472
+cap "pair[0:1,0:1]/r1/WWL" "pair[0:1,2:3]/r1/Q" 0.0312138
+cap "pair[0:1,0:1]/r0/Q" "pair[0:1,2:3]/r0/WBL" 0.0588267
+cap "pair[0:1,0:1]/r0/Q" "pair[0:1,2:3]/r0/Q" 0.493273
+cap "pair[0:1,0:1]/r0/Q" "pair[0:1,2:3]/r0/QB" 0.80324
+cap "pair[0:1,0:1]/r1/Q" "pair[0:1,2:3]/r0/WBL" 0.0588267
+cap "pair[0:1,0:1]/r1/Q" "pair[0:1,2:3]/r1/Q" 0.493273
+cap "pair[0:1,0:1]/r1/Q" "pair[0:1,2:3]/r1/QB" 0.80324
+cap "pair[0:1,0:1]/r0/QB" "pair[0:1,2:3]/r0/WBL" 0.275126
+cap "pair[0:1,0:1]/r0/QB" "pair[0:1,2:3]/r0/WWL" 0.0312138
+cap "pair[0:1,0:1]/r0/QB" "pair[0:1,2:3]/r0/Q" 12.6887
+cap "pair[0:1,0:1]/r0/QB" "pair[0:1,2:3]/r0/QB" 1.46456
+cap "pair[0:1,0:1]/r1/QB" "pair[0:1,0:1]/r1/a_599_228#" 4.44089e-16
+cap "pair[0:1,0:1]/r1/QB" "pair[0:1,2:3]/r0/WBL" 0.275126
+cap "pair[0:1,0:1]/r1/QB" "pair[0:1,2:3]/r1/WWL" 0.0312138
+cap "pair[0:1,0:1]/r1/QB" "pair[0:1,2:3]/r1/Q" 12.6887
+cap "pair[0:1,0:1]/r1/QB" "pair[0:1,2:3]/r1/QB" 1.46456
+cap "pair[0:1,0:1]/r0/WBLB" "pair[0:1,2:3]/r0/WWL" 0.0119663
+cap "pair[0:1,0:1]/r0/WBLB" "pair[0:1,2:3]/r1/WWL" 0.0119663
+cap "pair[0:1,0:1]/r0/WBLB" "pair[0:1,2:3]/r0/Q" 0.213508
+cap "pair[0:1,0:1]/r0/WBLB" "pair[0:1,2:3]/r1/Q" 0.213508
+cap "pair[0:1,0:1]/r0/WBLB" "pair[0:1,2:3]/r0/QB" 0.0410438
+cap "pair[0:1,0:1]/r0/WBLB" "pair[0:1,2:3]/r1/QB" 0.0410438
+cap "pair[0:1,0:1]/r0/a_599_228#" "pair[0:1,2:3]/r0/Q" 0.158022
+cap "pair[0:1,0:1]/r1/a_599_228#" "pair[0:1,2:3]/r1/Q" 0.158022
+cap "pair[0:1,0:1]/r0/RWL" "pair[0:1,2:3]/r0/WBL" 0.0912374
+cap "pair[0:1,0:1]/r0/RWL" "pair[0:1,2:3]/r0/WWL" 1.03568
+cap "pair[0:1,0:1]/r0/RWL" "pair[0:1,2:3]/r0/Q" 0.149704
+cap "pair[0:1,0:1]/r0/RWL" "pair[0:1,2:3]/r0/QB" 0.27614
+cap "pair[0:1,0:1]/r0/RWL" "pair[0:1,2:3]/r0/WBLB" 0.0111862
+cap "pair[0:1,0:1]/r0/RWL" "pair[0:1,2:3]/r0/RWL" 3.48053
+cap "pair[0:1,0:1]/r1/RWL" "pair[0:1,2:3]/r0/WBL" 0.0912374
+cap "pair[0:1,0:1]/r1/RWL" "pair[0:1,2:3]/r1/WWL" 1.03568
+cap "pair[0:1,0:1]/r1/RWL" "pair[0:1,2:3]/r1/Q" 0.149704
+cap "pair[0:1,0:1]/r1/RWL" "pair[0:1,2:3]/r1/QB" 0.27614
+cap "pair[0:1,0:1]/r1/RWL" "pair[0:1,2:3]/r0/WBLB" 0.0111862
+cap "pair[0:1,0:1]/r1/RWL" "pair[0:1,2:3]/r1/RWL" 3.48053
+cap "pair[0:1,0:1]/r0/RBL" "pair[0:1,2:3]/r0/WBL" 89.5258
+cap "pair[0:1,0:1]/r0/RBL" "pair[0:1,2:3]/r0/WWL" 0.0714591
+cap "pair[0:1,0:1]/r0/RBL" "pair[0:1,2:3]/r1/WWL" 0.0714591
+cap "pair[0:1,0:1]/r0/RBL" "pair[0:1,2:3]/r0/Q" 0.528869
+cap "pair[0:1,0:1]/r0/RBL" "pair[0:1,2:3]/r1/Q" 0.528869
+cap "pair[0:1,0:1]/r0/RBL" "pair[0:1,2:3]/r0/QB" 0.161273
+cap "pair[0:1,0:1]/r0/RBL" "pair[0:1,2:3]/r1/QB" 0.161273
+cap "pair[0:1,0:1]/r0/RBL" "pair[0:1,2:3]/r0/RWL" 0.0336312
+cap "pair[0:1,0:1]/r0/RBL" "pair[0:1,2:3]/r1/RWL" 0.0336312
+cap "pair[0:1,0:0]/r0/VDD" "pair[0:1,3:3]/r0/WBL" 0.0151314
+cap "pair[0:1,0:0]/r0/VDD" "pair[0:1,3:3]/r0/VDD" 2.79366
+cap "pair[0:1,0:0]/r0/GND" "pair[0:1,3:3]/r0/WBL" 0.0151314
+cap "pair[0:1,0:0]/r0/GND" "pair[0:1,3:3]/r0/GND" 0.407078
+cap "pair[0:1,0:0]/r0/GND" "pair[0:1,3:3]/r1/GND" 0.407078
+cap "pair[0:1,0:0]/r0/GND" "pair[0:1,3:3]/r0/GND" 2.79366
+cap "pair[0:1,0:0]/r0/GND" "pair[0:1,3:3]/r1/GND" 2.79366
+cap "pair[0:1,0:0]/r0/WWL" "pair[0:1,3:3]/r0/WBL" 0.00725044
+cap "pair[0:1,0:0]/r0/WWL" "pair[0:1,3:3]/r0/WWL" 1.34587
+cap "pair[0:1,0:0]/r1/WWL" "pair[0:1,3:3]/r0/WBL" 0.00725044
+cap "pair[0:1,0:0]/r1/WWL" "pair[0:1,3:3]/r1/WWL" 1.34587
+cap "pair[0:1,0:0]/r0/RWL" "pair[0:1,3:3]/r0/WBL" 0.0073689
+cap "pair[0:1,0:0]/r0/RWL" "pair[0:1,3:3]/r0/WWL" 0.000595976
+cap "pair[0:1,0:0]/r0/RWL" "pair[0:1,3:3]/r0/RWL" 1.34956
+cap "pair[0:1,0:0]/r1/RWL" "pair[0:1,3:3]/r0/WBL" 0.0073689
+cap "pair[0:1,0:0]/r1/RWL" "pair[0:1,3:3]/r1/WWL" 0.000595976
+cap "pair[0:1,0:0]/r1/RWL" "pair[0:1,3:3]/r1/RWL" 1.34956
+cap "pair[0:1,0:0]/r0/RBL" "pair[0:1,3:3]/r0/WBL" 47.9904
+cap "pair[0:1,0:0]/r0/RBL" "pair[0:1,3:3]/r0/WWL" 0.00701202
+cap "pair[0:1,0:0]/r0/RBL" "pair[0:1,3:3]/r1/WWL" 0.00701202
+cap "pair[0:1,0:0]/r0/RBL" "pair[0:1,3:3]/r0/GND" 0.00731689
+cap "pair[0:1,0:0]/r0/RBL" "pair[0:1,3:3]/r0/RWL" 0.00701202
+cap "pair[0:1,0:0]/r0/RBL" "pair[0:1,3:3]/r0/VDD" 0.0146338
+cap "pair[0:1,0:0]/r0/RBL" "pair[0:1,3:3]/r1/RWL" 0.00701202
+cap "pair[0:1,0:0]/r0/RBL" "pair[0:1,3:3]/r1/GND" 0.00731689
+cap "pair[1:1,0:2]/r0/GND" "pair[1:1,0:2]/r0/RBL" 9.24111
+cap "pair[1:1,0:2]/r0/GND" "pair[0:0,1:3]/r0/WBL" 9.34755
+cap "pair[1:1,0:1]/r0/GND" "pair[1:1,0:1]/r0/RBL" 0.367627
+cap "pair[1:1,0:1]/r0/GND" "pair[0:0,2:3]/r0/WBL" 0.36833
+cap "pair[1:1,0:0]/r0/GND" "pair[0:0,3:3]/r0/WBL" 0.0139167
+cap "pair[1:1,0:0]/r0/GND" "pair[0:0,3:3]/r1/GND" 0.407078
+cap "pair[1:1,0:0]/r0/GND" "pair[0:0,3:3]/r1/GND" 2.79366
+cap "pair[1:1,0:0]/r0/RBL" "pair[0:0,3:3]/r1/GND" 0.0136679
+merge "pair[0,3]/VSUBS" "pair[0,2]/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pair[0,2]/VSUBS" "pair[0,1]/VSUBS"
+merge "pair[0,1]/VSUBS" "pair[1,3]/VSUBS"
+merge "pair[1,3]/VSUBS" "pair[1,2]/VSUBS"
+merge "pair[1,2]/VSUBS" "pair[1,1]/VSUBS"
+merge "pair[1,1]/VSUBS" "pair[1,0]/VSUBS"
+merge "pair[1,0]/VSUBS" "VSUBS"
+merge "pair[1:1,0:3]/r0/RBL" "pair[0:0,0:3]/r0/RBL" -16.1598 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -104 0 0 0 0 0 0 0 0
+merge "pair[1:1,0:3]/r0/WBLB" "pair[0:0,0:3]/r0/WBLB" -16.1598 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -104 0 0 0 0 0 0 0 0
+merge "pair[0:1,1:3]/r1/WWL" "pair[0:1,0:2]/r1/WWL" -28.3416 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -92 0 0 0 0 0 0 0 0 0 0
+merge "pair[0:1,1:3]/r0/RWL" "pair[0:1,0:2]/r0/RWL" -30.6077 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -92 0 0 0 0 0 0 0 0 0 0
+merge "pair[0:1,1:3]/r0/GND" "pair[0:1,0:2]/r0/GND" -145.325 0 0 0 0 0 0 0 0 0 0 0 -232 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -136 0 -384 0 0 0 0 0 0 0 0 0 0
+merge "pair[1:1,1:3]/r0/GND" "pair[0:0,0:2]/r0/GND" -48.4632 0 0 0 0 0 0 0 0 0 0 0 -116 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -68 0 -192 0 0 0 0 0 0 0 0 0 0
+merge "pair[0:1,1:3]/r0/VDD" "pair[0:1,0:2]/r0/VDD" -54.1238 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -192 0 0 0 0 0 0 0 0 0 0
+merge "pair[0:1,1:3]/r1/RWL" "pair[0:1,0:2]/r1/RWL" -30.6077 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -92 0 0 0 0 0 0 0 0 0 0
+merge "pair[1:1,0:3]/r0/WBL" "pair[0:0,0:3]/r0/WBL" -16.1598 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -104 0 0 0 0 0 0 0 0
+merge "pair[0:1,1:3]/r0/WWL" "pair[0:1,0:2]/r0/WWL" -28.3416 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -92 0 0 0 0 0 0 0 0 0 0
+merge "pair[1:1,0:3]/r0/GND" "pair[0:0,0:3]/r0/GND" -633.251 0 0 0 0 0 0 0 0 0 0 -43848 -1628 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25704 -1580 -72576 -1704 0 0 0 0 0 0 0 0 0 0
+merge "pair[0:0,1:3]/r0/GND" "pair[1:1,0:2]/r0/GND" -48.4632 0 0 0 0 0 0 0 0 0 0 0 -116 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -68 0 -192 0 0 0 0 0 0 0 0 0 0

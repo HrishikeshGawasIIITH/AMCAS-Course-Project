@@ -1,0 +1,11 @@
+* Read-decoupled 8T bitcell, schematic (sizes from sram8t/sim/cell8t.py SIZE)
+.subckt sram8t_cell WBL WBLB RBL WWL RWL VDD GND
+XPUL Q  QB VDD VDD sky130_fd_pr__pfet_01v8 w=0.42 l=0.15
+XPUR QB Q  VDD VDD sky130_fd_pr__pfet_01v8 w=0.42 l=0.15
+XPDL Q  QB GND GND sky130_fd_pr__nfet_01v8 w=0.64 l=0.15
+XPDR QB Q  GND GND sky130_fd_pr__nfet_01v8 w=0.64 l=0.15
+XPGL WBL  WWL Q  GND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+XPGR WBLB WWL QB GND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+XRPD X   QB  GND GND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+XRAX RBL RWL X   GND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+.ends

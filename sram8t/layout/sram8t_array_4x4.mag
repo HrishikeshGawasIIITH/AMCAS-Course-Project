@@ -1,0 +1,80 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 0
+<< metal1 >>
+rect -340 -48 0 48
+rect -340 1372 0 1468
+rect -340 2792 0 2888
+rect -200 662 0 758
+rect -200 2082 0 2178
+rect -400 150 0 196
+rect -400 76 0 122
+rect -400 1224 0 1270
+rect -400 1298 0 1344
+rect -400 1570 0 1616
+rect -400 1496 0 1542
+rect -400 2644 0 2690
+rect -400 2718 0 2764
+<< metal2 >>
+rect -320 -48 -260 2888
+rect -180 -48 -120 2888
+<< via1 >>
+rect -316 -26 -264 26
+rect -316 1394 -264 1446
+rect -316 2814 -264 2866
+rect -176 684 -124 736
+rect -176 2104 -124 2156
+use sram8t_pair pair
+array 0 3 756 0 1 1420
+timestamp 0
+transform 1 0 0 0 1 0
+box 0 0 756 1420
+<< labels >>
+rlabel metal1 -395 173 -395 173 0 WWL_0
+port 1 nsew
+rlabel metal1 -395 99 -395 99 0 RWL_0
+port 2 nsew
+rlabel metal1 -395 1247 -395 1247 0 WWL_1
+port 3 nsew
+rlabel metal1 -395 1321 -395 1321 0 RWL_1
+port 4 nsew
+rlabel metal1 -395 1593 -395 1593 0 WWL_2
+port 5 nsew
+rlabel metal1 -395 1519 -395 1519 0 RWL_2
+port 6 nsew
+rlabel metal1 -395 2667 -395 2667 0 WWL_3
+port 7 nsew
+rlabel metal1 -395 2741 -395 2741 0 RWL_3
+port 8 nsew
+rlabel metal2 56 2835 56 2835 0 WBL_0
+port 9 nsew
+rlabel metal2 429 2835 429 2835 0 WBLB_0
+port 10 nsew
+rlabel metal2 699 2835 699 2835 0 RBL_0
+port 11 nsew
+rlabel metal2 812 2835 812 2835 0 WBL_1
+port 12 nsew
+rlabel metal2 1185 2835 1185 2835 0 WBLB_1
+port 13 nsew
+rlabel metal2 1455 2835 1455 2835 0 RBL_1
+port 14 nsew
+rlabel metal2 1568 2835 1568 2835 0 WBL_2
+port 15 nsew
+rlabel metal2 1941 2835 1941 2835 0 WBLB_2
+port 16 nsew
+rlabel metal2 2211 2835 2211 2835 0 RBL_2
+port 17 nsew
+rlabel metal2 2324 2835 2324 2835 0 WBL_3
+port 18 nsew
+rlabel metal2 2697 2835 2697 2835 0 WBLB_3
+port 19 nsew
+rlabel metal2 2967 2835 2967 2835 0 RBL_3
+port 20 nsew
+rlabel metal2 -290 2840 -290 2840 0 GND
+port 21 nsew
+rlabel metal2 -150 2840 -150 2840 0 VDD
+port 22 nsew
+<< properties >>
+string FIXED_BBOX -400 0 3024 2840
+<< end >>

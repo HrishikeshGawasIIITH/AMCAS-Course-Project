@@ -1,0 +1,13 @@
+* NGSPICE file created from sram8t_cell.ext - technology: sky130A
+
+.subckt sram8t_cell WBL WBLB RBL WWL RWL VDD GND
+X0 GND QB Q GND sky130_fd_pr__nfet_01v8 ad=0.0992 pd=0.95 as=0.0968 ps=0.97 w=0.64 l=0.15
+X1 QB Q GND GND sky130_fd_pr__nfet_01v8 ad=0.0968 pd=0.97 as=0.0992 ps=0.95 w=0.64 l=0.15
+X2 WBLB WWL QB GND sky130_fd_pr__nfet_01v8 ad=0.126 pd=1.44 as=0.0968 ps=0.97 w=0.42 l=0.15
+X3 Q WWL WBL GND sky130_fd_pr__nfet_01v8 ad=0.0968 pd=0.97 as=0.1197 ps=1.41 w=0.42 l=0.15
+X4 VDD QB Q VDD sky130_fd_pr__pfet_01v8 ad=0.0651 pd=0.73 as=0.1302 ps=1.46 w=0.42 l=0.15
+X5 RBL RWL a_599_228# GND sky130_fd_pr__nfet_01v8 ad=0.2394 pd=2.25 as=0.0882 ps=1.05 w=0.84 l=0.15
+X6 QB Q VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1302 pd=1.46 as=0.0651 ps=0.73 w=0.42 l=0.15
+X7 a_599_228# QB GND GND sky130_fd_pr__nfet_01v8 ad=0.0882 pd=1.05 as=0.2394 ps=2.25 w=0.84 l=0.15
+.ends
+

@@ -1,0 +1,2807 @@
+{
+"model": "gpt2",
+"vprobe": 0.83,
+"clean": 32.07296544540126,
+"slices": [
+{
+"tensor": "transformer.wte.weight",
+"layer": -1,
+"bit": 0,
+"n": 38597376,
+"kl": 0.015480942791327834
+},
+{
+"tensor": "transformer.wte.weight",
+"layer": -1,
+"bit": 1,
+"n": 38597376,
+"kl": 0.05530982092022896
+},
+{
+"tensor": "transformer.wte.weight",
+"layer": -1,
+"bit": 2,
+"n": 38597376,
+"kl": 1.4686818569898605
+},
+{
+"tensor": "transformer.wte.weight",
+"layer": -1,
+"bit": 3,
+"n": 38597376,
+"kl": 4.409606456756592
+},
+{
+"tensor": "transformer.wte.weight",
+"layer": -1,
+"bit": 4,
+"n": 38597376,
+"kl": 12.897957801818848
+},
+{
+"tensor": "transformer.wte.weight",
+"layer": -1,
+"bit": 5,
+"n": 38597376,
+"kl": 39.79303169250488
+},
+{
+"tensor": "transformer.wte.weight",
+"layer": -1,
+"bit": 6,
+"n": 38597376,
+"kl": 100.33484649658203
+},
+{
+"tensor": "transformer.wte.weight",
+"layer": -1,
+"bit": 7,
+"n": 38597376,
+"kl": 250.46519470214844
+},
+{
+"tensor": "transformer.wpe.weight",
+"layer": -1,
+"bit": 0,
+"n": 786432,
+"kl": 1.4508408185065491e-05
+},
+{
+"tensor": "transformer.wpe.weight",
+"layer": -1,
+"bit": 1,
+"n": 786432,
+"kl": 3.938038389605936e-05
+},
+{
+"tensor": "transformer.wpe.weight",
+"layer": -1,
+"bit": 2,
+"n": 786432,
+"kl": 0.00022095158055890352
+},
+{
+"tensor": "transformer.wpe.weight",
+"layer": -1,
+"bit": 3,
+"n": 786432,
+"kl": 0.0008546081371605396
+},
+{
+"tensor": "transformer.wpe.weight",
+"layer": -1,
+"bit": 4,
+"n": 786432,
+"kl": 0.00468244100920856
+},
+{
+"tensor": "transformer.wpe.weight",
+"layer": -1,
+"bit": 5,
+"n": 786432,
+"kl": 0.030877075158059597
+},
+{
+"tensor": "transformer.wpe.weight",
+"layer": -1,
+"bit": 6,
+"n": 786432,
+"kl": 0.07325505465269089
+},
+{
+"tensor": "transformer.wpe.weight",
+"layer": -1,
+"bit": 7,
+"n": 786432,
+"kl": 2.6230145692825317
+},
+{
+"tensor": "transformer.h.0.attn.c_attn.weight",
+"layer": 0,
+"bit": 0,
+"n": 1769472,
+"kl": 2.569051048340043e-06
+},
+{
+"tensor": "transformer.h.0.attn.c_attn.weight",
+"layer": 0,
+"bit": 1,
+"n": 1769472,
+"kl": 9.491274340689415e-06
+},
+{
+"tensor": "transformer.h.0.attn.c_attn.weight",
+"layer": 0,
+"bit": 2,
+"n": 1769472,
+"kl": 3.134943381155608e-05
+},
+{
+"tensor": "transformer.h.0.attn.c_attn.weight",
+"layer": 0,
+"bit": 3,
+"n": 1769472,
+"kl": 0.00015497118147322908
+},
+{
+"tensor": "transformer.h.0.attn.c_attn.weight",
+"layer": 0,
+"bit": 4,
+"n": 1769472,
+"kl": 0.0005775823374278843
+},
+{
+"tensor": "transformer.h.0.attn.c_attn.weight",
+"layer": 0,
+"bit": 5,
+"n": 1769472,
+"kl": 0.0029333726270124316
+},
+{
+"tensor": "transformer.h.0.attn.c_attn.weight",
+"layer": 0,
+"bit": 6,
+"n": 1769472,
+"kl": 0.023584153037518263
+},
+{
+"tensor": "transformer.h.0.attn.c_attn.weight",
+"layer": 0,
+"bit": 7,
+"n": 1769472,
+"kl": 0.12103460356593132
+},
+{
+"tensor": "transformer.h.0.attn.c_proj.weight",
+"layer": 0,
+"bit": 0,
+"n": 589824,
+"kl": 2.6498532861296553e-06
+},
+{
+"tensor": "transformer.h.0.attn.c_proj.weight",
+"layer": 0,
+"bit": 1,
+"n": 589824,
+"kl": 1.1028336302842945e-05
+},
+{
+"tensor": "transformer.h.0.attn.c_proj.weight",
+"layer": 0,
+"bit": 2,
+"n": 589824,
+"kl": 3.42648163496051e-05
+},
+{
+"tensor": "transformer.h.0.attn.c_proj.weight",
+"layer": 0,
+"bit": 3,
+"n": 589824,
+"kl": 0.00022832382819615304
+},
+{
+"tensor": "transformer.h.0.attn.c_proj.weight",
+"layer": 0,
+"bit": 4,
+"n": 589824,
+"kl": 0.0005621860618703067
+},
+{
+"tensor": "transformer.h.0.attn.c_proj.weight",
+"layer": 0,
+"bit": 5,
+"n": 589824,
+"kl": 0.002158507937565446
+},
+{
+"tensor": "transformer.h.0.attn.c_proj.weight",
+"layer": 0,
+"bit": 6,
+"n": 589824,
+"kl": 0.009842521976679564
+},
+{
+"tensor": "transformer.h.0.attn.c_proj.weight",
+"layer": 0,
+"bit": 7,
+"n": 589824,
+"kl": 0.07086319103837013
+},
+{
+"tensor": "transformer.h.0.mlp.c_fc.weight",
+"layer": 0,
+"bit": 0,
+"n": 2359296,
+"kl": 4.536966343948734e-06
+},
+{
+"tensor": "transformer.h.0.mlp.c_fc.weight",
+"layer": 0,
+"bit": 1,
+"n": 2359296,
+"kl": 1.9622151739895344e-05
+},
+{
+"tensor": "transformer.h.0.mlp.c_fc.weight",
+"layer": 0,
+"bit": 2,
+"n": 2359296,
+"kl": 9.063315883395262e-05
+},
+{
+"tensor": "transformer.h.0.mlp.c_fc.weight",
+"layer": 0,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0004304827016312629
+},
+{
+"tensor": "transformer.h.0.mlp.c_fc.weight",
+"layer": 0,
+"bit": 4,
+"n": 2359296,
+"kl": 0.0012621059431694448
+},
+{
+"tensor": "transformer.h.0.mlp.c_fc.weight",
+"layer": 0,
+"bit": 5,
+"n": 2359296,
+"kl": 0.006658536847680807
+},
+{
+"tensor": "transformer.h.0.mlp.c_fc.weight",
+"layer": 0,
+"bit": 6,
+"n": 2359296,
+"kl": 0.08500570431351662
+},
+{
+"tensor": "transformer.h.0.mlp.c_fc.weight",
+"layer": 0,
+"bit": 7,
+"n": 2359296,
+"kl": 2.007779538631439
+},
+{
+"tensor": "transformer.h.0.mlp.c_proj.weight",
+"layer": 0,
+"bit": 0,
+"n": 2359296,
+"kl": 4.7245932364603505e-05
+},
+{
+"tensor": "transformer.h.0.mlp.c_proj.weight",
+"layer": 0,
+"bit": 1,
+"n": 2359296,
+"kl": 0.00012527233411674388
+},
+{
+"tensor": "transformer.h.0.mlp.c_proj.weight",
+"layer": 0,
+"bit": 2,
+"n": 2359296,
+"kl": 0.0005320674099493772
+},
+{
+"tensor": "transformer.h.0.mlp.c_proj.weight",
+"layer": 0,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0020978840766474605
+},
+{
+"tensor": "transformer.h.0.mlp.c_proj.weight",
+"layer": 0,
+"bit": 4,
+"n": 2359296,
+"kl": 0.010892742313444614
+},
+{
+"tensor": "transformer.h.0.mlp.c_proj.weight",
+"layer": 0,
+"bit": 5,
+"n": 2359296,
+"kl": 0.4460710734128952
+},
+{
+"tensor": "transformer.h.0.mlp.c_proj.weight",
+"layer": 0,
+"bit": 6,
+"n": 2359296,
+"kl": 3.255500555038452
+},
+{
+"tensor": "transformer.h.0.mlp.c_proj.weight",
+"layer": 0,
+"bit": 7,
+"n": 2359296,
+"kl": 5.380181789398193
+},
+{
+"tensor": "transformer.h.1.attn.c_attn.weight",
+"layer": 1,
+"bit": 0,
+"n": 1769472,
+"kl": 3.961542915931204e-06
+},
+{
+"tensor": "transformer.h.1.attn.c_attn.weight",
+"layer": 1,
+"bit": 1,
+"n": 1769472,
+"kl": 1.6603955828031758e-05
+},
+{
+"tensor": "transformer.h.1.attn.c_attn.weight",
+"layer": 1,
+"bit": 2,
+"n": 1769472,
+"kl": 5.526556742552202e-05
+},
+{
+"tensor": "transformer.h.1.attn.c_attn.weight",
+"layer": 1,
+"bit": 3,
+"n": 1769472,
+"kl": 0.00025127906701527536
+},
+{
+"tensor": "transformer.h.1.attn.c_attn.weight",
+"layer": 1,
+"bit": 4,
+"n": 1769472,
+"kl": 0.0012436030083335936
+},
+{
+"tensor": "transformer.h.1.attn.c_attn.weight",
+"layer": 1,
+"bit": 5,
+"n": 1769472,
+"kl": 0.00438595050945878
+},
+{
+"tensor": "transformer.h.1.attn.c_attn.weight",
+"layer": 1,
+"bit": 6,
+"n": 1769472,
+"kl": 0.019693355076014996
+},
+{
+"tensor": "transformer.h.1.attn.c_attn.weight",
+"layer": 1,
+"bit": 7,
+"n": 1769472,
+"kl": 0.07558231614530087
+},
+{
+"tensor": "transformer.h.1.attn.c_proj.weight",
+"layer": 1,
+"bit": 0,
+"n": 589824,
+"kl": 1.5413003211506293e-06
+},
+{
+"tensor": "transformer.h.1.attn.c_proj.weight",
+"layer": 1,
+"bit": 1,
+"n": 589824,
+"kl": 5.034608648202266e-06
+},
+{
+"tensor": "transformer.h.1.attn.c_proj.weight",
+"layer": 1,
+"bit": 2,
+"n": 589824,
+"kl": 2.337119985895697e-05
+},
+{
+"tensor": "transformer.h.1.attn.c_proj.weight",
+"layer": 1,
+"bit": 3,
+"n": 589824,
+"kl": 9.080168820219114e-05
+},
+{
+"tensor": "transformer.h.1.attn.c_proj.weight",
+"layer": 1,
+"bit": 4,
+"n": 589824,
+"kl": 0.0003410067147342488
+},
+{
+"tensor": "transformer.h.1.attn.c_proj.weight",
+"layer": 1,
+"bit": 5,
+"n": 589824,
+"kl": 0.0013687947648577392
+},
+{
+"tensor": "transformer.h.1.attn.c_proj.weight",
+"layer": 1,
+"bit": 6,
+"n": 589824,
+"kl": 0.0063314533326774836
+},
+{
+"tensor": "transformer.h.1.attn.c_proj.weight",
+"layer": 1,
+"bit": 7,
+"n": 589824,
+"kl": 0.026924212463200092
+},
+{
+"tensor": "transformer.h.1.mlp.c_fc.weight",
+"layer": 1,
+"bit": 0,
+"n": 2359296,
+"kl": 6.181335265864618e-06
+},
+{
+"tensor": "transformer.h.1.mlp.c_fc.weight",
+"layer": 1,
+"bit": 1,
+"n": 2359296,
+"kl": 2.6054396585095674e-05
+},
+{
+"tensor": "transformer.h.1.mlp.c_fc.weight",
+"layer": 1,
+"bit": 2,
+"n": 2359296,
+"kl": 0.0001063199779309798
+},
+{
+"tensor": "transformer.h.1.mlp.c_fc.weight",
+"layer": 1,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0003936683642677963
+},
+{
+"tensor": "transformer.h.1.mlp.c_fc.weight",
+"layer": 1,
+"bit": 4,
+"n": 2359296,
+"kl": 0.0014022242976352572
+},
+{
+"tensor": "transformer.h.1.mlp.c_fc.weight",
+"layer": 1,
+"bit": 5,
+"n": 2359296,
+"kl": 0.006218090187758207
+},
+{
+"tensor": "transformer.h.1.mlp.c_fc.weight",
+"layer": 1,
+"bit": 6,
+"n": 2359296,
+"kl": 0.03057797159999609
+},
+{
+"tensor": "transformer.h.1.mlp.c_fc.weight",
+"layer": 1,
+"bit": 7,
+"n": 2359296,
+"kl": 0.5638144016265869
+},
+{
+"tensor": "transformer.h.1.mlp.c_proj.weight",
+"layer": 1,
+"bit": 0,
+"n": 2359296,
+"kl": 3.672820639621932e-05
+},
+{
+"tensor": "transformer.h.1.mlp.c_proj.weight",
+"layer": 1,
+"bit": 1,
+"n": 2359296,
+"kl": 0.00015590221300954
+},
+{
+"tensor": "transformer.h.1.mlp.c_proj.weight",
+"layer": 1,
+"bit": 2,
+"n": 2359296,
+"kl": 0.00046048127114772797
+},
+{
+"tensor": "transformer.h.1.mlp.c_proj.weight",
+"layer": 1,
+"bit": 3,
+"n": 2359296,
+"kl": 0.001614834531210363
+},
+{
+"tensor": "transformer.h.1.mlp.c_proj.weight",
+"layer": 1,
+"bit": 4,
+"n": 2359296,
+"kl": 0.06612572446465492
+},
+{
+"tensor": "transformer.h.1.mlp.c_proj.weight",
+"layer": 1,
+"bit": 5,
+"n": 2359296,
+"kl": 1.5629301369190216
+},
+{
+"tensor": "transformer.h.1.mlp.c_proj.weight",
+"layer": 1,
+"bit": 6,
+"n": 2359296,
+"kl": 2.7442579865455627
+},
+{
+"tensor": "transformer.h.1.mlp.c_proj.weight",
+"layer": 1,
+"bit": 7,
+"n": 2359296,
+"kl": 5.4968788623809814
+},
+{
+"tensor": "transformer.h.2.attn.c_attn.weight",
+"layer": 2,
+"bit": 0,
+"n": 1769472,
+"kl": 1.110333278120379e-05
+},
+{
+"tensor": "transformer.h.2.attn.c_attn.weight",
+"layer": 2,
+"bit": 1,
+"n": 1769472,
+"kl": 5.9000336477765813e-05
+},
+{
+"tensor": "transformer.h.2.attn.c_attn.weight",
+"layer": 2,
+"bit": 2,
+"n": 1769472,
+"kl": 0.0002790284779621288
+},
+{
+"tensor": "transformer.h.2.attn.c_attn.weight",
+"layer": 2,
+"bit": 3,
+"n": 1769472,
+"kl": 0.001070306170731783
+},
+{
+"tensor": "transformer.h.2.attn.c_attn.weight",
+"layer": 2,
+"bit": 4,
+"n": 1769472,
+"kl": 0.003318513627164066
+},
+{
+"tensor": "transformer.h.2.attn.c_attn.weight",
+"layer": 2,
+"bit": 5,
+"n": 1769472,
+"kl": 0.018180929124355316
+},
+{
+"tensor": "transformer.h.2.attn.c_attn.weight",
+"layer": 2,
+"bit": 6,
+"n": 1769472,
+"kl": 0.05612459033727646
+},
+{
+"tensor": "transformer.h.2.attn.c_attn.weight",
+"layer": 2,
+"bit": 7,
+"n": 1769472,
+"kl": 0.5442366451025009
+},
+{
+"tensor": "transformer.h.2.attn.c_proj.weight",
+"layer": 2,
+"bit": 0,
+"n": 589824,
+"kl": 2.274848952765751e-06
+},
+{
+"tensor": "transformer.h.2.attn.c_proj.weight",
+"layer": 2,
+"bit": 1,
+"n": 589824,
+"kl": 8.97767131391447e-06
+},
+{
+"tensor": "transformer.h.2.attn.c_proj.weight",
+"layer": 2,
+"bit": 2,
+"n": 589824,
+"kl": 2.6764888389152475e-05
+},
+{
+"tensor": "transformer.h.2.attn.c_proj.weight",
+"layer": 2,
+"bit": 3,
+"n": 589824,
+"kl": 0.00012150107795605436
+},
+{
+"tensor": "transformer.h.2.attn.c_proj.weight",
+"layer": 2,
+"bit": 4,
+"n": 589824,
+"kl": 0.00038301806489471346
+},
+{
+"tensor": "transformer.h.2.attn.c_proj.weight",
+"layer": 2,
+"bit": 5,
+"n": 589824,
+"kl": 0.0014584967866539955
+},
+{
+"tensor": "transformer.h.2.attn.c_proj.weight",
+"layer": 2,
+"bit": 6,
+"n": 589824,
+"kl": 0.005907522281631827
+},
+{
+"tensor": "transformer.h.2.attn.c_proj.weight",
+"layer": 2,
+"bit": 7,
+"n": 589824,
+"kl": 0.03357620909810066
+},
+{
+"tensor": "transformer.h.2.mlp.c_fc.weight",
+"layer": 2,
+"bit": 0,
+"n": 2359296,
+"kl": 1.0508301329537062e-05
+},
+{
+"tensor": "transformer.h.2.mlp.c_fc.weight",
+"layer": 2,
+"bit": 1,
+"n": 2359296,
+"kl": 4.186264777672477e-05
+},
+{
+"tensor": "transformer.h.2.mlp.c_fc.weight",
+"layer": 2,
+"bit": 2,
+"n": 2359296,
+"kl": 0.00019816407439066097
+},
+{
+"tensor": "transformer.h.2.mlp.c_fc.weight",
+"layer": 2,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0006457093695644289
+},
+{
+"tensor": "transformer.h.2.mlp.c_fc.weight",
+"layer": 2,
+"bit": 4,
+"n": 2359296,
+"kl": 0.002284154645167291
+},
+{
+"tensor": "transformer.h.2.mlp.c_fc.weight",
+"layer": 2,
+"bit": 5,
+"n": 2359296,
+"kl": 0.011159270536154509
+},
+{
+"tensor": "transformer.h.2.mlp.c_fc.weight",
+"layer": 2,
+"bit": 6,
+"n": 2359296,
+"kl": 0.059033237397670746
+},
+{
+"tensor": "transformer.h.2.mlp.c_fc.weight",
+"layer": 2,
+"bit": 7,
+"n": 2359296,
+"kl": 1.5387673676013947
+},
+{
+"tensor": "transformer.h.2.mlp.c_proj.weight",
+"layer": 2,
+"bit": 0,
+"n": 2359296,
+"kl": 6.858613596705254e-05
+},
+{
+"tensor": "transformer.h.2.mlp.c_proj.weight",
+"layer": 2,
+"bit": 1,
+"n": 2359296,
+"kl": 0.0008349333656951785
+},
+{
+"tensor": "transformer.h.2.mlp.c_proj.weight",
+"layer": 2,
+"bit": 2,
+"n": 2359296,
+"kl": 0.0006859332788735628
+},
+{
+"tensor": "transformer.h.2.mlp.c_proj.weight",
+"layer": 2,
+"bit": 3,
+"n": 2359296,
+"kl": 0.012163687963038683
+},
+{
+"tensor": "transformer.h.2.mlp.c_proj.weight",
+"layer": 2,
+"bit": 4,
+"n": 2359296,
+"kl": 0.0428985757753253
+},
+{
+"tensor": "transformer.h.2.mlp.c_proj.weight",
+"layer": 2,
+"bit": 5,
+"n": 2359296,
+"kl": 0.04884642735123634
+},
+{
+"tensor": "transformer.h.2.mlp.c_proj.weight",
+"layer": 2,
+"bit": 6,
+"n": 2359296,
+"kl": 1.768772840499878
+},
+{
+"tensor": "transformer.h.2.mlp.c_proj.weight",
+"layer": 2,
+"bit": 7,
+"n": 2359296,
+"kl": 4.727197170257568
+},
+{
+"tensor": "transformer.h.3.attn.c_attn.weight",
+"layer": 3,
+"bit": 0,
+"n": 1769472,
+"kl": 1.4790758541494142e-05
+},
+{
+"tensor": "transformer.h.3.attn.c_attn.weight",
+"layer": 3,
+"bit": 1,
+"n": 1769472,
+"kl": 5.895880167372525e-05
+},
+{
+"tensor": "transformer.h.3.attn.c_attn.weight",
+"layer": 3,
+"bit": 2,
+"n": 1769472,
+"kl": 0.00018257624469697475
+},
+{
+"tensor": "transformer.h.3.attn.c_attn.weight",
+"layer": 3,
+"bit": 3,
+"n": 1769472,
+"kl": 0.0007615420618094504
+},
+{
+"tensor": "transformer.h.3.attn.c_attn.weight",
+"layer": 3,
+"bit": 4,
+"n": 1769472,
+"kl": 0.0038746485952287912
+},
+{
+"tensor": "transformer.h.3.attn.c_attn.weight",
+"layer": 3,
+"bit": 5,
+"n": 1769472,
+"kl": 0.011362453224137425
+},
+{
+"tensor": "transformer.h.3.attn.c_attn.weight",
+"layer": 3,
+"bit": 6,
+"n": 1769472,
+"kl": 0.07028601132333279
+},
+{
+"tensor": "transformer.h.3.attn.c_attn.weight",
+"layer": 3,
+"bit": 7,
+"n": 1769472,
+"kl": 0.5166975259780884
+},
+{
+"tensor": "transformer.h.3.attn.c_proj.weight",
+"layer": 3,
+"bit": 0,
+"n": 589824,
+"kl": 1.5251347349476418e-06
+},
+{
+"tensor": "transformer.h.3.attn.c_proj.weight",
+"layer": 3,
+"bit": 1,
+"n": 589824,
+"kl": 4.970624104316812e-06
+},
+{
+"tensor": "transformer.h.3.attn.c_proj.weight",
+"layer": 3,
+"bit": 2,
+"n": 589824,
+"kl": 2.702860456338385e-05
+},
+{
+"tensor": "transformer.h.3.attn.c_proj.weight",
+"layer": 3,
+"bit": 3,
+"n": 589824,
+"kl": 0.00011039325545425527
+},
+{
+"tensor": "transformer.h.3.attn.c_proj.weight",
+"layer": 3,
+"bit": 4,
+"n": 589824,
+"kl": 0.00037442172470036894
+},
+{
+"tensor": "transformer.h.3.attn.c_proj.weight",
+"layer": 3,
+"bit": 5,
+"n": 589824,
+"kl": 0.0013403649209067225
+},
+{
+"tensor": "transformer.h.3.attn.c_proj.weight",
+"layer": 3,
+"bit": 6,
+"n": 589824,
+"kl": 0.005767826456576586
+},
+{
+"tensor": "transformer.h.3.attn.c_proj.weight",
+"layer": 3,
+"bit": 7,
+"n": 589824,
+"kl": 0.024127459153532982
+},
+{
+"tensor": "transformer.h.3.mlp.c_fc.weight",
+"layer": 3,
+"bit": 0,
+"n": 2359296,
+"kl": 5.7488236961944494e-06
+},
+{
+"tensor": "transformer.h.3.mlp.c_fc.weight",
+"layer": 3,
+"bit": 1,
+"n": 2359296,
+"kl": 1.825043545977678e-05
+},
+{
+"tensor": "transformer.h.3.mlp.c_fc.weight",
+"layer": 3,
+"bit": 2,
+"n": 2359296,
+"kl": 7.653916327399202e-05
+},
+{
+"tensor": "transformer.h.3.mlp.c_fc.weight",
+"layer": 3,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0003559194883564487
+},
+{
+"tensor": "transformer.h.3.mlp.c_fc.weight",
+"layer": 3,
+"bit": 4,
+"n": 2359296,
+"kl": 0.001560122356750071
+},
+{
+"tensor": "transformer.h.3.mlp.c_fc.weight",
+"layer": 3,
+"bit": 5,
+"n": 2359296,
+"kl": 0.0058526077773422
+},
+{
+"tensor": "transformer.h.3.mlp.c_fc.weight",
+"layer": 3,
+"bit": 6,
+"n": 2359296,
+"kl": 0.0341234989464283
+},
+{
+"tensor": "transformer.h.3.mlp.c_fc.weight",
+"layer": 3,
+"bit": 7,
+"n": 2359296,
+"kl": 0.36769819259643555
+},
+{
+"tensor": "transformer.h.3.mlp.c_proj.weight",
+"layer": 3,
+"bit": 0,
+"n": 2359296,
+"kl": 7.028711479506455e-05
+},
+{
+"tensor": "transformer.h.3.mlp.c_proj.weight",
+"layer": 3,
+"bit": 1,
+"n": 2359296,
+"kl": 0.00018301804084330797
+},
+{
+"tensor": "transformer.h.3.mlp.c_proj.weight",
+"layer": 3,
+"bit": 2,
+"n": 2359296,
+"kl": 0.0017234089318662882
+},
+{
+"tensor": "transformer.h.3.mlp.c_proj.weight",
+"layer": 3,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0032387191895395517
+},
+{
+"tensor": "transformer.h.3.mlp.c_proj.weight",
+"layer": 3,
+"bit": 4,
+"n": 2359296,
+"kl": 0.049292318522930145
+},
+{
+"tensor": "transformer.h.3.mlp.c_proj.weight",
+"layer": 3,
+"bit": 5,
+"n": 2359296,
+"kl": 0.8202536702156067
+},
+{
+"tensor": "transformer.h.3.mlp.c_proj.weight",
+"layer": 3,
+"bit": 6,
+"n": 2359296,
+"kl": 0.5398087650537491
+},
+{
+"tensor": "transformer.h.3.mlp.c_proj.weight",
+"layer": 3,
+"bit": 7,
+"n": 2359296,
+"kl": 4.561749696731567
+},
+{
+"tensor": "transformer.h.4.attn.c_attn.weight",
+"layer": 4,
+"bit": 0,
+"n": 1769472,
+"kl": 8.968084785010433e-06
+},
+{
+"tensor": "transformer.h.4.attn.c_attn.weight",
+"layer": 4,
+"bit": 1,
+"n": 1769472,
+"kl": 3.29684917232953e-05
+},
+{
+"tensor": "transformer.h.4.attn.c_attn.weight",
+"layer": 4,
+"bit": 2,
+"n": 1769472,
+"kl": 0.000106857387436321
+},
+{
+"tensor": "transformer.h.4.attn.c_attn.weight",
+"layer": 4,
+"bit": 3,
+"n": 1769472,
+"kl": 0.0005000360542908311
+},
+{
+"tensor": "transformer.h.4.attn.c_attn.weight",
+"layer": 4,
+"bit": 4,
+"n": 1769472,
+"kl": 0.0024228087859228253
+},
+{
+"tensor": "transformer.h.4.attn.c_attn.weight",
+"layer": 4,
+"bit": 5,
+"n": 1769472,
+"kl": 0.010337588842958212
+},
+{
+"tensor": "transformer.h.4.attn.c_attn.weight",
+"layer": 4,
+"bit": 6,
+"n": 1769472,
+"kl": 0.038716310635209084
+},
+{
+"tensor": "transformer.h.4.attn.c_attn.weight",
+"layer": 4,
+"bit": 7,
+"n": 1769472,
+"kl": 0.27079790085554123
+},
+{
+"tensor": "transformer.h.4.attn.c_proj.weight",
+"layer": 4,
+"bit": 0,
+"n": 589824,
+"kl": 1.3003700018998643e-06
+},
+{
+"tensor": "transformer.h.4.attn.c_proj.weight",
+"layer": 4,
+"bit": 1,
+"n": 589824,
+"kl": 4.840143674300634e-06
+},
+{
+"tensor": "transformer.h.4.attn.c_proj.weight",
+"layer": 4,
+"bit": 2,
+"n": 589824,
+"kl": 1.837259787862422e-05
+},
+{
+"tensor": "transformer.h.4.attn.c_proj.weight",
+"layer": 4,
+"bit": 3,
+"n": 589824,
+"kl": 6.972771734581329e-05
+},
+{
+"tensor": "transformer.h.4.attn.c_proj.weight",
+"layer": 4,
+"bit": 4,
+"n": 589824,
+"kl": 0.0003380077250767499
+},
+{
+"tensor": "transformer.h.4.attn.c_proj.weight",
+"layer": 4,
+"bit": 5,
+"n": 589824,
+"kl": 0.001146238821092993
+},
+{
+"tensor": "transformer.h.4.attn.c_proj.weight",
+"layer": 4,
+"bit": 6,
+"n": 589824,
+"kl": 0.004670033929869533
+},
+{
+"tensor": "transformer.h.4.attn.c_proj.weight",
+"layer": 4,
+"bit": 7,
+"n": 589824,
+"kl": 0.0228916946798563
+},
+{
+"tensor": "transformer.h.4.mlp.c_fc.weight",
+"layer": 4,
+"bit": 0,
+"n": 2359296,
+"kl": 5.527592747966992e-06
+},
+{
+"tensor": "transformer.h.4.mlp.c_fc.weight",
+"layer": 4,
+"bit": 1,
+"n": 2359296,
+"kl": 2.1741509954154026e-05
+},
+{
+"tensor": "transformer.h.4.mlp.c_fc.weight",
+"layer": 4,
+"bit": 2,
+"n": 2359296,
+"kl": 7.468073090421967e-05
+},
+{
+"tensor": "transformer.h.4.mlp.c_fc.weight",
+"layer": 4,
+"bit": 3,
+"n": 2359296,
+"kl": 0.00030937734118197113
+},
+{
+"tensor": "transformer.h.4.mlp.c_fc.weight",
+"layer": 4,
+"bit": 4,
+"n": 2359296,
+"kl": 0.0013187085860408843
+},
+{
+"tensor": "transformer.h.4.mlp.c_fc.weight",
+"layer": 4,
+"bit": 5,
+"n": 2359296,
+"kl": 0.0054389245342463255
+},
+{
+"tensor": "transformer.h.4.mlp.c_fc.weight",
+"layer": 4,
+"bit": 6,
+"n": 2359296,
+"kl": 0.02686347719281912
+},
+{
+"tensor": "transformer.h.4.mlp.c_fc.weight",
+"layer": 4,
+"bit": 7,
+"n": 2359296,
+"kl": 1.0577231645584106
+},
+{
+"tensor": "transformer.h.4.mlp.c_proj.weight",
+"layer": 4,
+"bit": 0,
+"n": 2359296,
+"kl": 0.00014320013360702433
+},
+{
+"tensor": "transformer.h.4.mlp.c_proj.weight",
+"layer": 4,
+"bit": 1,
+"n": 2359296,
+"kl": 0.000275331869488582
+},
+{
+"tensor": "transformer.h.4.mlp.c_proj.weight",
+"layer": 4,
+"bit": 2,
+"n": 2359296,
+"kl": 0.0010691892239265144
+},
+{
+"tensor": "transformer.h.4.mlp.c_proj.weight",
+"layer": 4,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0031698726816102862
+},
+{
+"tensor": "transformer.h.4.mlp.c_proj.weight",
+"layer": 4,
+"bit": 4,
+"n": 2359296,
+"kl": 0.05906054936349392
+},
+{
+"tensor": "transformer.h.4.mlp.c_proj.weight",
+"layer": 4,
+"bit": 5,
+"n": 2359296,
+"kl": 0.6272614002227783
+},
+{
+"tensor": "transformer.h.4.mlp.c_proj.weight",
+"layer": 4,
+"bit": 6,
+"n": 2359296,
+"kl": 1.834632158279419
+},
+{
+"tensor": "transformer.h.4.mlp.c_proj.weight",
+"layer": 4,
+"bit": 7,
+"n": 2359296,
+"kl": 2.857515335083008
+},
+{
+"tensor": "transformer.h.5.attn.c_attn.weight",
+"layer": 5,
+"bit": 0,
+"n": 1769472,
+"kl": 1.060638442140771e-05
+},
+{
+"tensor": "transformer.h.5.attn.c_attn.weight",
+"layer": 5,
+"bit": 1,
+"n": 1769472,
+"kl": 5.099996269564144e-05
+},
+{
+"tensor": "transformer.h.5.attn.c_attn.weight",
+"layer": 5,
+"bit": 2,
+"n": 1769472,
+"kl": 0.0001687304029474035
+},
+{
+"tensor": "transformer.h.5.attn.c_attn.weight",
+"layer": 5,
+"bit": 3,
+"n": 1769472,
+"kl": 0.0006127347587607801
+},
+{
+"tensor": "transformer.h.5.attn.c_attn.weight",
+"layer": 5,
+"bit": 4,
+"n": 1769472,
+"kl": 0.0025202364195138216
+},
+{
+"tensor": "transformer.h.5.attn.c_attn.weight",
+"layer": 5,
+"bit": 5,
+"n": 1769472,
+"kl": 0.009411254897713661
+},
+{
+"tensor": "transformer.h.5.attn.c_attn.weight",
+"layer": 5,
+"bit": 6,
+"n": 1769472,
+"kl": 0.05396761745214462
+},
+{
+"tensor": "transformer.h.5.attn.c_attn.weight",
+"layer": 5,
+"bit": 7,
+"n": 1769472,
+"kl": 0.8477241396903992
+},
+{
+"tensor": "transformer.h.5.attn.c_proj.weight",
+"layer": 5,
+"bit": 0,
+"n": 589824,
+"kl": 2.0541058916023758e-06
+},
+{
+"tensor": "transformer.h.5.attn.c_proj.weight",
+"layer": 5,
+"bit": 1,
+"n": 589824,
+"kl": 8.422880455327686e-06
+},
+{
+"tensor": "transformer.h.5.attn.c_proj.weight",
+"layer": 5,
+"bit": 2,
+"n": 589824,
+"kl": 2.675453379197279e-05
+},
+{
+"tensor": "transformer.h.5.attn.c_proj.weight",
+"layer": 5,
+"bit": 3,
+"n": 589824,
+"kl": 0.0001476968900533393
+},
+{
+"tensor": "transformer.h.5.attn.c_proj.weight",
+"layer": 5,
+"bit": 4,
+"n": 589824,
+"kl": 0.0004659673722926527
+},
+{
+"tensor": "transformer.h.5.attn.c_proj.weight",
+"layer": 5,
+"bit": 5,
+"n": 589824,
+"kl": 0.0021346454741433263
+},
+{
+"tensor": "transformer.h.5.attn.c_proj.weight",
+"layer": 5,
+"bit": 6,
+"n": 589824,
+"kl": 0.006642612628638744
+},
+{
+"tensor": "transformer.h.5.attn.c_proj.weight",
+"layer": 5,
+"bit": 7,
+"n": 589824,
+"kl": 0.03313559386879206
+},
+{
+"tensor": "transformer.h.5.mlp.c_fc.weight",
+"layer": 5,
+"bit": 0,
+"n": 2359296,
+"kl": 5.6182682328653755e-06
+},
+{
+"tensor": "transformer.h.5.mlp.c_fc.weight",
+"layer": 5,
+"bit": 1,
+"n": 2359296,
+"kl": 2.0945908545400016e-05
+},
+{
+"tensor": "transformer.h.5.mlp.c_fc.weight",
+"layer": 5,
+"bit": 2,
+"n": 2359296,
+"kl": 8.370956493308768e-05
+},
+{
+"tensor": "transformer.h.5.mlp.c_fc.weight",
+"layer": 5,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0003588068066164851
+},
+{
+"tensor": "transformer.h.5.mlp.c_fc.weight",
+"layer": 5,
+"bit": 4,
+"n": 2359296,
+"kl": 0.001493810792453587
+},
+{
+"tensor": "transformer.h.5.mlp.c_fc.weight",
+"layer": 5,
+"bit": 5,
+"n": 2359296,
+"kl": 0.006973551586270332
+},
+{
+"tensor": "transformer.h.5.mlp.c_fc.weight",
+"layer": 5,
+"bit": 6,
+"n": 2359296,
+"kl": 0.036553810350596905
+},
+{
+"tensor": "transformer.h.5.mlp.c_fc.weight",
+"layer": 5,
+"bit": 7,
+"n": 2359296,
+"kl": 0.2906901389360428
+},
+{
+"tensor": "transformer.h.5.mlp.c_proj.weight",
+"layer": 5,
+"bit": 0,
+"n": 2359296,
+"kl": 4.054754572280217e-05
+},
+{
+"tensor": "transformer.h.5.mlp.c_proj.weight",
+"layer": 5,
+"bit": 1,
+"n": 2359296,
+"kl": 0.00015166976663749665
+},
+{
+"tensor": "transformer.h.5.mlp.c_proj.weight",
+"layer": 5,
+"bit": 2,
+"n": 2359296,
+"kl": 0.0006893667450640351
+},
+{
+"tensor": "transformer.h.5.mlp.c_proj.weight",
+"layer": 5,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0030655512819066644
+},
+{
+"tensor": "transformer.h.5.mlp.c_proj.weight",
+"layer": 5,
+"bit": 4,
+"n": 2359296,
+"kl": 0.011807209812104702
+},
+{
+"tensor": "transformer.h.5.mlp.c_proj.weight",
+"layer": 5,
+"bit": 5,
+"n": 2359296,
+"kl": 0.032376978546381
+},
+{
+"tensor": "transformer.h.5.mlp.c_proj.weight",
+"layer": 5,
+"bit": 6,
+"n": 2359296,
+"kl": 0.18804457783699036
+},
+{
+"tensor": "transformer.h.5.mlp.c_proj.weight",
+"layer": 5,
+"bit": 7,
+"n": 2359296,
+"kl": 1.3857327103614807
+},
+{
+"tensor": "transformer.h.6.attn.c_attn.weight",
+"layer": 6,
+"bit": 0,
+"n": 1769472,
+"kl": 1.0968610695272218e-05
+},
+{
+"tensor": "transformer.h.6.attn.c_attn.weight",
+"layer": 6,
+"bit": 1,
+"n": 1769472,
+"kl": 6.0417512941057794e-05
+},
+{
+"tensor": "transformer.h.6.attn.c_attn.weight",
+"layer": 6,
+"bit": 2,
+"n": 1769472,
+"kl": 0.00019675007206387818
+},
+{
+"tensor": "transformer.h.6.attn.c_attn.weight",
+"layer": 6,
+"bit": 3,
+"n": 1769472,
+"kl": 0.0007616911025252193
+},
+{
+"tensor": "transformer.h.6.attn.c_attn.weight",
+"layer": 6,
+"bit": 4,
+"n": 1769472,
+"kl": 0.0025934113655239344
+},
+{
+"tensor": "transformer.h.6.attn.c_attn.weight",
+"layer": 6,
+"bit": 5,
+"n": 1769472,
+"kl": 0.010550349950790405
+},
+{
+"tensor": "transformer.h.6.attn.c_attn.weight",
+"layer": 6,
+"bit": 6,
+"n": 1769472,
+"kl": 0.07981697097420692
+},
+{
+"tensor": "transformer.h.6.attn.c_attn.weight",
+"layer": 6,
+"bit": 7,
+"n": 1769472,
+"kl": 0.24994303286075592
+},
+{
+"tensor": "transformer.h.6.attn.c_proj.weight",
+"layer": 6,
+"bit": 0,
+"n": 589824,
+"kl": 1.138772745434835e-06
+},
+{
+"tensor": "transformer.h.6.attn.c_proj.weight",
+"layer": 6,
+"bit": 1,
+"n": 589824,
+"kl": 4.3427505715953885e-06
+},
+{
+"tensor": "transformer.h.6.attn.c_proj.weight",
+"layer": 6,
+"bit": 2,
+"n": 589824,
+"kl": 1.9961090401920956e-05
+},
+{
+"tensor": "transformer.h.6.attn.c_proj.weight",
+"layer": 6,
+"bit": 3,
+"n": 589824,
+"kl": 8.234544657170773e-05
+},
+{
+"tensor": "transformer.h.6.attn.c_proj.weight",
+"layer": 6,
+"bit": 4,
+"n": 589824,
+"kl": 0.00032366735104005784
+},
+{
+"tensor": "transformer.h.6.attn.c_proj.weight",
+"layer": 6,
+"bit": 5,
+"n": 589824,
+"kl": 0.0011231479002162814
+},
+{
+"tensor": "transformer.h.6.attn.c_proj.weight",
+"layer": 6,
+"bit": 6,
+"n": 589824,
+"kl": 0.004490409512072802
+},
+{
+"tensor": "transformer.h.6.attn.c_proj.weight",
+"layer": 6,
+"bit": 7,
+"n": 589824,
+"kl": 0.018453286960721016
+},
+{
+"tensor": "transformer.h.6.mlp.c_fc.weight",
+"layer": 6,
+"bit": 0,
+"n": 2359296,
+"kl": 5.011694156564772e-06
+},
+{
+"tensor": "transformer.h.6.mlp.c_fc.weight",
+"layer": 6,
+"bit": 1,
+"n": 2359296,
+"kl": 1.9637920559034683e-05
+},
+{
+"tensor": "transformer.h.6.mlp.c_fc.weight",
+"layer": 6,
+"bit": 2,
+"n": 2359296,
+"kl": 9.016866169986315e-05
+},
+{
+"tensor": "transformer.h.6.mlp.c_fc.weight",
+"layer": 6,
+"bit": 3,
+"n": 2359296,
+"kl": 0.00033557997085154057
+},
+{
+"tensor": "transformer.h.6.mlp.c_fc.weight",
+"layer": 6,
+"bit": 4,
+"n": 2359296,
+"kl": 0.0014601174043491483
+},
+{
+"tensor": "transformer.h.6.mlp.c_fc.weight",
+"layer": 6,
+"bit": 5,
+"n": 2359296,
+"kl": 0.005354562774300575
+},
+{
+"tensor": "transformer.h.6.mlp.c_fc.weight",
+"layer": 6,
+"bit": 6,
+"n": 2359296,
+"kl": 0.03133223205804825
+},
+{
+"tensor": "transformer.h.6.mlp.c_fc.weight",
+"layer": 6,
+"bit": 7,
+"n": 2359296,
+"kl": 0.23036853969097137
+},
+{
+"tensor": "transformer.h.6.mlp.c_proj.weight",
+"layer": 6,
+"bit": 0,
+"n": 2359296,
+"kl": 3.526433829392772e-05
+},
+{
+"tensor": "transformer.h.6.mlp.c_proj.weight",
+"layer": 6,
+"bit": 1,
+"n": 2359296,
+"kl": 0.00013481040514307097
+},
+{
+"tensor": "transformer.h.6.mlp.c_proj.weight",
+"layer": 6,
+"bit": 2,
+"n": 2359296,
+"kl": 0.0005122830480104312
+},
+{
+"tensor": "transformer.h.6.mlp.c_proj.weight",
+"layer": 6,
+"bit": 3,
+"n": 2359296,
+"kl": 0.002067429246380925
+},
+{
+"tensor": "transformer.h.6.mlp.c_proj.weight",
+"layer": 6,
+"bit": 4,
+"n": 2359296,
+"kl": 0.008269974030554295
+},
+{
+"tensor": "transformer.h.6.mlp.c_proj.weight",
+"layer": 6,
+"bit": 5,
+"n": 2359296,
+"kl": 0.034428149461746216
+},
+{
+"tensor": "transformer.h.6.mlp.c_proj.weight",
+"layer": 6,
+"bit": 6,
+"n": 2359296,
+"kl": 0.1800384223461151
+},
+{
+"tensor": "transformer.h.6.mlp.c_proj.weight",
+"layer": 6,
+"bit": 7,
+"n": 2359296,
+"kl": 1.072934240102768
+},
+{
+"tensor": "transformer.h.7.attn.c_attn.weight",
+"layer": 7,
+"bit": 0,
+"n": 1769472,
+"kl": 6.13815541328222e-06
+},
+{
+"tensor": "transformer.h.7.attn.c_attn.weight",
+"layer": 7,
+"bit": 1,
+"n": 1769472,
+"kl": 3.18357051583007e-05
+},
+{
+"tensor": "transformer.h.7.attn.c_attn.weight",
+"layer": 7,
+"bit": 2,
+"n": 1769472,
+"kl": 0.0001404365975758992
+},
+{
+"tensor": "transformer.h.7.attn.c_attn.weight",
+"layer": 7,
+"bit": 3,
+"n": 1769472,
+"kl": 0.0004667643806897104
+},
+{
+"tensor": "transformer.h.7.attn.c_attn.weight",
+"layer": 7,
+"bit": 4,
+"n": 1769472,
+"kl": 0.0017539214459247887
+},
+{
+"tensor": "transformer.h.7.attn.c_attn.weight",
+"layer": 7,
+"bit": 5,
+"n": 1769472,
+"kl": 0.008727295324206352
+},
+{
+"tensor": "transformer.h.7.attn.c_attn.weight",
+"layer": 7,
+"bit": 6,
+"n": 1769472,
+"kl": 0.034695008769631386
+},
+{
+"tensor": "transformer.h.7.attn.c_attn.weight",
+"layer": 7,
+"bit": 7,
+"n": 1769472,
+"kl": 0.19198451936244965
+},
+{
+"tensor": "transformer.h.7.attn.c_proj.weight",
+"layer": 7,
+"bit": 0,
+"n": 589824,
+"kl": 8.262550181825645e-07
+},
+{
+"tensor": "transformer.h.7.attn.c_proj.weight",
+"layer": 7,
+"bit": 1,
+"n": 589824,
+"kl": 3.27673478750512e-06
+},
+{
+"tensor": "transformer.h.7.attn.c_proj.weight",
+"layer": 7,
+"bit": 2,
+"n": 589824,
+"kl": 1.3414501154329628e-05
+},
+{
+"tensor": "transformer.h.7.attn.c_proj.weight",
+"layer": 7,
+"bit": 3,
+"n": 589824,
+"kl": 5.584076643572189e-05
+},
+{
+"tensor": "transformer.h.7.attn.c_proj.weight",
+"layer": 7,
+"bit": 4,
+"n": 589824,
+"kl": 0.00021516030392376706
+},
+{
+"tensor": "transformer.h.7.attn.c_proj.weight",
+"layer": 7,
+"bit": 5,
+"n": 589824,
+"kl": 0.0008599772118031979
+},
+{
+"tensor": "transformer.h.7.attn.c_proj.weight",
+"layer": 7,
+"bit": 6,
+"n": 589824,
+"kl": 0.003305646823719144
+},
+{
+"tensor": "transformer.h.7.attn.c_proj.weight",
+"layer": 7,
+"bit": 7,
+"n": 589824,
+"kl": 0.011794124264270067
+},
+{
+"tensor": "transformer.h.7.mlp.c_fc.weight",
+"layer": 7,
+"bit": 0,
+"n": 2359296,
+"kl": 4.108460643692524e-06
+},
+{
+"tensor": "transformer.h.7.mlp.c_fc.weight",
+"layer": 7,
+"bit": 1,
+"n": 2359296,
+"kl": 1.7308268070337363e-05
+},
+{
+"tensor": "transformer.h.7.mlp.c_fc.weight",
+"layer": 7,
+"bit": 2,
+"n": 2359296,
+"kl": 5.820439946546685e-05
+},
+{
+"tensor": "transformer.h.7.mlp.c_fc.weight",
+"layer": 7,
+"bit": 3,
+"n": 2359296,
+"kl": 0.00021665611711796373
+},
+{
+"tensor": "transformer.h.7.mlp.c_fc.weight",
+"layer": 7,
+"bit": 4,
+"n": 2359296,
+"kl": 0.0009727984433993697
+},
+{
+"tensor": "transformer.h.7.mlp.c_fc.weight",
+"layer": 7,
+"bit": 5,
+"n": 2359296,
+"kl": 0.0044431062415242195
+},
+{
+"tensor": "transformer.h.7.mlp.c_fc.weight",
+"layer": 7,
+"bit": 6,
+"n": 2359296,
+"kl": 0.022481529973447323
+},
+{
+"tensor": "transformer.h.7.mlp.c_fc.weight",
+"layer": 7,
+"bit": 7,
+"n": 2359296,
+"kl": 0.13209009170532227
+},
+{
+"tensor": "transformer.h.7.mlp.c_proj.weight",
+"layer": 7,
+"bit": 0,
+"n": 2359296,
+"kl": 2.807338023558259e-05
+},
+{
+"tensor": "transformer.h.7.mlp.c_proj.weight",
+"layer": 7,
+"bit": 1,
+"n": 2359296,
+"kl": 0.00010107219350175001
+},
+{
+"tensor": "transformer.h.7.mlp.c_proj.weight",
+"layer": 7,
+"bit": 2,
+"n": 2359296,
+"kl": 0.0003774997894652188
+},
+{
+"tensor": "transformer.h.7.mlp.c_proj.weight",
+"layer": 7,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0018902685260400176
+},
+{
+"tensor": "transformer.h.7.mlp.c_proj.weight",
+"layer": 7,
+"bit": 4,
+"n": 2359296,
+"kl": 0.006450779503211379
+},
+{
+"tensor": "transformer.h.7.mlp.c_proj.weight",
+"layer": 7,
+"bit": 5,
+"n": 2359296,
+"kl": 0.03064384777098894
+},
+{
+"tensor": "transformer.h.7.mlp.c_proj.weight",
+"layer": 7,
+"bit": 6,
+"n": 2359296,
+"kl": 0.17906227707862854
+},
+{
+"tensor": "transformer.h.7.mlp.c_proj.weight",
+"layer": 7,
+"bit": 7,
+"n": 2359296,
+"kl": 0.8479372262954712
+},
+{
+"tensor": "transformer.h.8.attn.c_attn.weight",
+"layer": 8,
+"bit": 0,
+"n": 1769472,
+"kl": 6.487380005637533e-06
+},
+{
+"tensor": "transformer.h.8.attn.c_attn.weight",
+"layer": 8,
+"bit": 1,
+"n": 1769472,
+"kl": 3.4023134503513575e-05
+},
+{
+"tensor": "transformer.h.8.attn.c_attn.weight",
+"layer": 8,
+"bit": 2,
+"n": 1769472,
+"kl": 0.00011574783638934605
+},
+{
+"tensor": "transformer.h.8.attn.c_attn.weight",
+"layer": 8,
+"bit": 3,
+"n": 1769472,
+"kl": 0.0004817556473426521
+},
+{
+"tensor": "transformer.h.8.attn.c_attn.weight",
+"layer": 8,
+"bit": 4,
+"n": 1769472,
+"kl": 0.001715799793601036
+},
+{
+"tensor": "transformer.h.8.attn.c_attn.weight",
+"layer": 8,
+"bit": 5,
+"n": 1769472,
+"kl": 0.00677668210119009
+},
+{
+"tensor": "transformer.h.8.attn.c_attn.weight",
+"layer": 8,
+"bit": 6,
+"n": 1769472,
+"kl": 0.03215160593390465
+},
+{
+"tensor": "transformer.h.8.attn.c_attn.weight",
+"layer": 8,
+"bit": 7,
+"n": 1769472,
+"kl": 0.15355722606182098
+},
+{
+"tensor": "transformer.h.8.attn.c_proj.weight",
+"layer": 8,
+"bit": 0,
+"n": 589824,
+"kl": 9.113826990869711e-07
+},
+{
+"tensor": "transformer.h.8.attn.c_proj.weight",
+"layer": 8,
+"bit": 1,
+"n": 589824,
+"kl": 3.4720621897577075e-06
+},
+{
+"tensor": "transformer.h.8.attn.c_proj.weight",
+"layer": 8,
+"bit": 2,
+"n": 589824,
+"kl": 1.572011024109088e-05
+},
+{
+"tensor": "transformer.h.8.attn.c_proj.weight",
+"layer": 8,
+"bit": 3,
+"n": 589824,
+"kl": 5.7112867580144666e-05
+},
+{
+"tensor": "transformer.h.8.attn.c_proj.weight",
+"layer": 8,
+"bit": 4,
+"n": 589824,
+"kl": 0.00023092578339856118
+},
+{
+"tensor": "transformer.h.8.attn.c_proj.weight",
+"layer": 8,
+"bit": 5,
+"n": 589824,
+"kl": 0.000866879359818995
+},
+{
+"tensor": "transformer.h.8.attn.c_proj.weight",
+"layer": 8,
+"bit": 6,
+"n": 589824,
+"kl": 0.004041033913381398
+},
+{
+"tensor": "transformer.h.8.attn.c_proj.weight",
+"layer": 8,
+"bit": 7,
+"n": 589824,
+"kl": 0.016024363227188587
+},
+{
+"tensor": "transformer.h.8.mlp.c_fc.weight",
+"layer": 8,
+"bit": 0,
+"n": 2359296,
+"kl": 4.003793947049417e-06
+},
+{
+"tensor": "transformer.h.8.mlp.c_fc.weight",
+"layer": 8,
+"bit": 1,
+"n": 2359296,
+"kl": 1.5359897588496096e-05
+},
+{
+"tensor": "transformer.h.8.mlp.c_fc.weight",
+"layer": 8,
+"bit": 2,
+"n": 2359296,
+"kl": 6.639280400122516e-05
+},
+{
+"tensor": "transformer.h.8.mlp.c_fc.weight",
+"layer": 8,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0002898672391893342
+},
+{
+"tensor": "transformer.h.8.mlp.c_fc.weight",
+"layer": 8,
+"bit": 4,
+"n": 2359296,
+"kl": 0.0010011570411734283
+},
+{
+"tensor": "transformer.h.8.mlp.c_fc.weight",
+"layer": 8,
+"bit": 5,
+"n": 2359296,
+"kl": 0.003911325242370367
+},
+{
+"tensor": "transformer.h.8.mlp.c_fc.weight",
+"layer": 8,
+"bit": 6,
+"n": 2359296,
+"kl": 0.013529341667890549
+},
+{
+"tensor": "transformer.h.8.mlp.c_fc.weight",
+"layer": 8,
+"bit": 7,
+"n": 2359296,
+"kl": 0.11102767661213875
+},
+{
+"tensor": "transformer.h.8.mlp.c_proj.weight",
+"layer": 8,
+"bit": 0,
+"n": 2359296,
+"kl": 2.5529152480885386e-05
+},
+{
+"tensor": "transformer.h.8.mlp.c_proj.weight",
+"layer": 8,
+"bit": 1,
+"n": 2359296,
+"kl": 0.00012582908675540239
+},
+{
+"tensor": "transformer.h.8.mlp.c_proj.weight",
+"layer": 8,
+"bit": 2,
+"n": 2359296,
+"kl": 0.00045998103450983763
+},
+{
+"tensor": "transformer.h.8.mlp.c_proj.weight",
+"layer": 8,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0019090077839791775
+},
+{
+"tensor": "transformer.h.8.mlp.c_proj.weight",
+"layer": 8,
+"bit": 4,
+"n": 2359296,
+"kl": 0.007301780860871077
+},
+{
+"tensor": "transformer.h.8.mlp.c_proj.weight",
+"layer": 8,
+"bit": 5,
+"n": 2359296,
+"kl": 0.035302842035889626
+},
+{
+"tensor": "transformer.h.8.mlp.c_proj.weight",
+"layer": 8,
+"bit": 6,
+"n": 2359296,
+"kl": 0.19735047966241837
+},
+{
+"tensor": "transformer.h.8.mlp.c_proj.weight",
+"layer": 8,
+"bit": 7,
+"n": 2359296,
+"kl": 0.7383618354797363
+},
+{
+"tensor": "transformer.h.9.attn.c_attn.weight",
+"layer": 9,
+"bit": 0,
+"n": 1769472,
+"kl": 5.497385927810683e-06
+},
+{
+"tensor": "transformer.h.9.attn.c_attn.weight",
+"layer": 9,
+"bit": 1,
+"n": 1769472,
+"kl": 1.984208483918337e-05
+},
+{
+"tensor": "transformer.h.9.attn.c_attn.weight",
+"layer": 9,
+"bit": 2,
+"n": 1769472,
+"kl": 9.269545989809558e-05
+},
+{
+"tensor": "transformer.h.9.attn.c_attn.weight",
+"layer": 9,
+"bit": 3,
+"n": 1769472,
+"kl": 0.00033940395223908126
+},
+{
+"tensor": "transformer.h.9.attn.c_attn.weight",
+"layer": 9,
+"bit": 4,
+"n": 1769472,
+"kl": 0.0014373932499438524
+},
+{
+"tensor": "transformer.h.9.attn.c_attn.weight",
+"layer": 9,
+"bit": 5,
+"n": 1769472,
+"kl": 0.0059074959717690945
+},
+{
+"tensor": "transformer.h.9.attn.c_attn.weight",
+"layer": 9,
+"bit": 6,
+"n": 1769472,
+"kl": 0.02106697577983141
+},
+{
+"tensor": "transformer.h.9.attn.c_attn.weight",
+"layer": 9,
+"bit": 7,
+"n": 1769472,
+"kl": 0.12092816084623337
+},
+{
+"tensor": "transformer.h.9.attn.c_proj.weight",
+"layer": 9,
+"bit": 0,
+"n": 589824,
+"kl": 9.308796791174245e-07
+},
+{
+"tensor": "transformer.h.9.attn.c_proj.weight",
+"layer": 9,
+"bit": 1,
+"n": 589824,
+"kl": 3.2499777944394737e-06
+},
+{
+"tensor": "transformer.h.9.attn.c_proj.weight",
+"layer": 9,
+"bit": 2,
+"n": 589824,
+"kl": 1.385102586937137e-05
+},
+{
+"tensor": "transformer.h.9.attn.c_proj.weight",
+"layer": 9,
+"bit": 3,
+"n": 589824,
+"kl": 5.712478014174849e-05
+},
+{
+"tensor": "transformer.h.9.attn.c_proj.weight",
+"layer": 9,
+"bit": 4,
+"n": 589824,
+"kl": 0.0002071563940262422
+},
+{
+"tensor": "transformer.h.9.attn.c_proj.weight",
+"layer": 9,
+"bit": 5,
+"n": 589824,
+"kl": 0.0008977839897852391
+},
+{
+"tensor": "transformer.h.9.attn.c_proj.weight",
+"layer": 9,
+"bit": 6,
+"n": 589824,
+"kl": 0.0035190489143133163
+},
+{
+"tensor": "transformer.h.9.attn.c_proj.weight",
+"layer": 9,
+"bit": 7,
+"n": 589824,
+"kl": 0.014747236855328083
+},
+{
+"tensor": "transformer.h.9.mlp.c_fc.weight",
+"layer": 9,
+"bit": 0,
+"n": 2359296,
+"kl": 3.181644387950655e-06
+},
+{
+"tensor": "transformer.h.9.mlp.c_fc.weight",
+"layer": 9,
+"bit": 1,
+"n": 2359296,
+"kl": 1.2588175195560325e-05
+},
+{
+"tensor": "transformer.h.9.mlp.c_fc.weight",
+"layer": 9,
+"bit": 2,
+"n": 2359296,
+"kl": 5.115359817864373e-05
+},
+{
+"tensor": "transformer.h.9.mlp.c_fc.weight",
+"layer": 9,
+"bit": 3,
+"n": 2359296,
+"kl": 0.00023829916608519852
+},
+{
+"tensor": "transformer.h.9.mlp.c_fc.weight",
+"layer": 9,
+"bit": 4,
+"n": 2359296,
+"kl": 0.0008844803960528225
+},
+{
+"tensor": "transformer.h.9.mlp.c_fc.weight",
+"layer": 9,
+"bit": 5,
+"n": 2359296,
+"kl": 0.003662008559331298
+},
+{
+"tensor": "transformer.h.9.mlp.c_fc.weight",
+"layer": 9,
+"bit": 6,
+"n": 2359296,
+"kl": 0.017786966636776924
+},
+{
+"tensor": "transformer.h.9.mlp.c_fc.weight",
+"layer": 9,
+"bit": 7,
+"n": 2359296,
+"kl": 0.09309054166078568
+},
+{
+"tensor": "transformer.h.9.mlp.c_proj.weight",
+"layer": 9,
+"bit": 0,
+"n": 2359296,
+"kl": 2.4209778530348558e-05
+},
+{
+"tensor": "transformer.h.9.mlp.c_proj.weight",
+"layer": 9,
+"bit": 1,
+"n": 2359296,
+"kl": 9.20296588446945e-05
+},
+{
+"tensor": "transformer.h.9.mlp.c_proj.weight",
+"layer": 9,
+"bit": 2,
+"n": 2359296,
+"kl": 0.000354803167283535
+},
+{
+"tensor": "transformer.h.9.mlp.c_proj.weight",
+"layer": 9,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0014653734397143126
+},
+{
+"tensor": "transformer.h.9.mlp.c_proj.weight",
+"layer": 9,
+"bit": 4,
+"n": 2359296,
+"kl": 0.00533548416569829
+},
+{
+"tensor": "transformer.h.9.mlp.c_proj.weight",
+"layer": 9,
+"bit": 5,
+"n": 2359296,
+"kl": 0.02752893790602684
+},
+{
+"tensor": "transformer.h.9.mlp.c_proj.weight",
+"layer": 9,
+"bit": 6,
+"n": 2359296,
+"kl": 0.10442744567990303
+},
+{
+"tensor": "transformer.h.9.mlp.c_proj.weight",
+"layer": 9,
+"bit": 7,
+"n": 2359296,
+"kl": 0.5489086210727692
+},
+{
+"tensor": "transformer.h.10.attn.c_attn.weight",
+"layer": 10,
+"bit": 0,
+"n": 1769472,
+"kl": 3.74773412659124e-06
+},
+{
+"tensor": "transformer.h.10.attn.c_attn.weight",
+"layer": 10,
+"bit": 1,
+"n": 1769472,
+"kl": 1.6396315913880244e-05
+},
+{
+"tensor": "transformer.h.10.attn.c_attn.weight",
+"layer": 10,
+"bit": 2,
+"n": 1769472,
+"kl": 6.67240601615049e-05
+},
+{
+"tensor": "transformer.h.10.attn.c_attn.weight",
+"layer": 10,
+"bit": 3,
+"n": 1769472,
+"kl": 0.0002974512317450717
+},
+{
+"tensor": "transformer.h.10.attn.c_attn.weight",
+"layer": 10,
+"bit": 4,
+"n": 1769472,
+"kl": 0.0011786780087277293
+},
+{
+"tensor": "transformer.h.10.attn.c_attn.weight",
+"layer": 10,
+"bit": 5,
+"n": 1769472,
+"kl": 0.004751624306663871
+},
+{
+"tensor": "transformer.h.10.attn.c_attn.weight",
+"layer": 10,
+"bit": 6,
+"n": 1769472,
+"kl": 0.019731217063963413
+},
+{
+"tensor": "transformer.h.10.attn.c_attn.weight",
+"layer": 10,
+"bit": 7,
+"n": 1769472,
+"kl": 0.0906824842095375
+},
+{
+"tensor": "transformer.h.10.attn.c_proj.weight",
+"layer": 10,
+"bit": 0,
+"n": 589824,
+"kl": 1.0138632546841109e-06
+},
+{
+"tensor": "transformer.h.10.attn.c_proj.weight",
+"layer": 10,
+"bit": 1,
+"n": 589824,
+"kl": 3.7566162518487545e-06
+},
+{
+"tensor": "transformer.h.10.attn.c_proj.weight",
+"layer": 10,
+"bit": 2,
+"n": 589824,
+"kl": 1.4254076631914359e-05
+},
+{
+"tensor": "transformer.h.10.attn.c_proj.weight",
+"layer": 10,
+"bit": 3,
+"n": 589824,
+"kl": 6.826776734669693e-05
+},
+{
+"tensor": "transformer.h.10.attn.c_proj.weight",
+"layer": 10,
+"bit": 4,
+"n": 589824,
+"kl": 0.00023210980725707486
+},
+{
+"tensor": "transformer.h.10.attn.c_proj.weight",
+"layer": 10,
+"bit": 5,
+"n": 589824,
+"kl": 0.0009152575803454965
+},
+{
+"tensor": "transformer.h.10.attn.c_proj.weight",
+"layer": 10,
+"bit": 6,
+"n": 589824,
+"kl": 0.0036990807857364416
+},
+{
+"tensor": "transformer.h.10.attn.c_proj.weight",
+"layer": 10,
+"bit": 7,
+"n": 589824,
+"kl": 0.015443917363882065
+},
+{
+"tensor": "transformer.h.10.mlp.c_fc.weight",
+"layer": 10,
+"bit": 0,
+"n": 2359296,
+"kl": 4.444142177817412e-06
+},
+{
+"tensor": "transformer.h.10.mlp.c_fc.weight",
+"layer": 10,
+"bit": 1,
+"n": 2359296,
+"kl": 1.734231318550883e-05
+},
+{
+"tensor": "transformer.h.10.mlp.c_fc.weight",
+"layer": 10,
+"bit": 2,
+"n": 2359296,
+"kl": 6.603644396818709e-05
+},
+{
+"tensor": "transformer.h.10.mlp.c_fc.weight",
+"layer": 10,
+"bit": 3,
+"n": 2359296,
+"kl": 0.00031709406175650656
+},
+{
+"tensor": "transformer.h.10.mlp.c_fc.weight",
+"layer": 10,
+"bit": 4,
+"n": 2359296,
+"kl": 0.001201615552417934
+},
+{
+"tensor": "transformer.h.10.mlp.c_fc.weight",
+"layer": 10,
+"bit": 5,
+"n": 2359296,
+"kl": 0.0047978865914046764
+},
+{
+"tensor": "transformer.h.10.mlp.c_fc.weight",
+"layer": 10,
+"bit": 6,
+"n": 2359296,
+"kl": 0.02358376793563366
+},
+{
+"tensor": "transformer.h.10.mlp.c_fc.weight",
+"layer": 10,
+"bit": 7,
+"n": 2359296,
+"kl": 0.19783931225538254
+},
+{
+"tensor": "transformer.h.10.mlp.c_proj.weight",
+"layer": 10,
+"bit": 0,
+"n": 2359296,
+"kl": 1.503780276834732e-05
+},
+{
+"tensor": "transformer.h.10.mlp.c_proj.weight",
+"layer": 10,
+"bit": 1,
+"n": 2359296,
+"kl": 7.0064706960693e-05
+},
+{
+"tensor": "transformer.h.10.mlp.c_proj.weight",
+"layer": 10,
+"bit": 2,
+"n": 2359296,
+"kl": 0.00028128278790973127
+},
+{
+"tensor": "transformer.h.10.mlp.c_proj.weight",
+"layer": 10,
+"bit": 3,
+"n": 2359296,
+"kl": 0.0011167619959451258
+},
+{
+"tensor": "transformer.h.10.mlp.c_proj.weight",
+"layer": 10,
+"bit": 4,
+"n": 2359296,
+"kl": 0.0037848600186407566
+},
+{
+"tensor": "transformer.h.10.mlp.c_proj.weight",
+"layer": 10,
+"bit": 5,
+"n": 2359296,
+"kl": 0.01666637510061264
+},
+{
+"tensor": "transformer.h.10.mlp.c_proj.weight",
+"layer": 10,
+"bit": 6,
+"n": 2359296,
+"kl": 0.07544932141900063
+},
+{
+"tensor": "transformer.h.10.mlp.c_proj.weight",
+"layer": 10,
+"bit": 7,
+"n": 2359296,
+"kl": 0.3957608640193939
+},
+{
+"tensor": "transformer.h.11.attn.c_attn.weight",
+"layer": 11,
+"bit": 0,
+"n": 1769472,
+"kl": 4.55996155324101e-06
+},
+{
+"tensor": "transformer.h.11.attn.c_attn.weight",
+"layer": 11,
+"bit": 1,
+"n": 1769472,
+"kl": 1.8261865989188664e-05
+},
+{
+"tensor": "transformer.h.11.attn.c_attn.weight",
+"layer": 11,
+"bit": 2,
+"n": 1769472,
+"kl": 9.05272645468358e-05
+},
+{
+"tensor": "transformer.h.11.attn.c_attn.weight",
+"layer": 11,
+"bit": 3,
+"n": 1769472,
+"kl": 0.0003230814472772181
+},
+{
+"tensor": "transformer.h.11.attn.c_attn.weight",
+"layer": 11,
+"bit": 4,
+"n": 1769472,
+"kl": 0.0012757082586176693
+},
+{
+"tensor": "transformer.h.11.attn.c_attn.weight",
+"layer": 11,
+"bit": 5,
+"n": 1769472,
+"kl": 0.005003382684662938
+},
+{
+"tensor": "transformer.h.11.attn.c_attn.weight",
+"layer": 11,
+"bit": 6,
+"n": 1769472,
+"kl": 0.021055102348327637
+},
+{
+"tensor": "transformer.h.11.attn.c_attn.weight",
+"layer": 11,
+"bit": 7,
+"n": 1769472,
+"kl": 0.07716138660907745
+},
+{
+"tensor": "transformer.h.11.attn.c_proj.weight",
+"layer": 11,
+"bit": 0,
+"n": 589824,
+"kl": 1.390882118812442e-06
+},
+{
+"tensor": "transformer.h.11.attn.c_proj.weight",
+"layer": 11,
+"bit": 1,
+"n": 589824,
+"kl": 5.476116257341346e-06
+},
+{
+"tensor": "transformer.h.11.attn.c_proj.weight",
+"layer": 11,
+"bit": 2,
+"n": 589824,
+"kl": 2.3732848603685852e-05
+},
+{
+"tensor": "transformer.h.11.attn.c_proj.weight",
+"layer": 11,
+"bit": 3,
+"n": 589824,
+"kl": 0.0001009447150863707
+},
+{
+"tensor": "transformer.h.11.attn.c_proj.weight",
+"layer": 11,
+"bit": 4,
+"n": 589824,
+"kl": 0.0003663315437734127
+},
+{
+"tensor": "transformer.h.11.attn.c_proj.weight",
+"layer": 11,
+"bit": 5,
+"n": 589824,
+"kl": 0.001553927839267999
+},
+{
+"tensor": "transformer.h.11.attn.c_proj.weight",
+"layer": 11,
+"bit": 6,
+"n": 589824,
+"kl": 0.005650708451867104
+},
+{
+"tensor": "transformer.h.11.attn.c_proj.weight",
+"layer": 11,
+"bit": 7,
+"n": 589824,
+"kl": 0.025212833657860756
+},
+{
+"tensor": "transformer.h.11.mlp.c_fc.weight",
+"layer": 11,
+"bit": 0,
+"n": 2359296,
+"kl": 6.483589686467894e-06
+},
+{
+"tensor": "transformer.h.11.mlp.c_fc.weight",
+"layer": 11,
+"bit": 1,
+"n": 2359296,
+"kl": 2.378750104981009e-05
+},
+{
+"tensor": "transformer.h.11.mlp.c_fc.weight",
+"layer": 11,
+"bit": 2,
+"n": 2359296,
+"kl": 0.00010409131209598854
+},
+{
+"tensor": "transformer.h.11.mlp.c_fc.weight",
+"layer": 11,
+"bit": 3,
+"n": 2359296,
+"kl": 0.00043425598414614797
+},
+{
+"tensor": "transformer.h.11.mlp.c_fc.weight",
+"layer": 11,
+"bit": 4,
+"n": 2359296,
+"kl": 0.0022457088343799114
+},
+{
+"tensor": "transformer.h.11.mlp.c_fc.weight",
+"layer": 11,
+"bit": 5,
+"n": 2359296,
+"kl": 0.008182808989658952
+},
+{
+"tensor": "transformer.h.11.mlp.c_fc.weight",
+"layer": 11,
+"bit": 6,
+"n": 2359296,
+"kl": 0.04123623110353947
+},
+{
+"tensor": "transformer.h.11.mlp.c_fc.weight",
+"layer": 11,
+"bit": 7,
+"n": 2359296,
+"kl": 0.19000568985939026
+},
+{
+"tensor": "transformer.h.11.mlp.c_proj.weight",
+"layer": 11,
+"bit": 0,
+"n": 2359296,
+"kl": 3.309972271381412e-05
+},
+{
+"tensor": "transformer.h.11.mlp.c_proj.weight",
+"layer": 11,
+"bit": 1,
+"n": 2359296,
+"kl": 0.00017730834588292055
+},
+{
+"tensor": "transformer.h.11.mlp.c_proj.weight",
+"layer": 11,
+"bit": 2,
+"n": 2359296,
+"kl": 0.00044942407112102956
+},
+{
+"tensor": "transformer.h.11.mlp.c_proj.weight",
+"layer": 11,
+"bit": 3,
+"n": 2359296,
+"kl": 0.002157151233404875
+},
+{
+"tensor": "transformer.h.11.mlp.c_proj.weight",
+"layer": 11,
+"bit": 4,
+"n": 2359296,
+"kl": 0.005247696070000529
+},
+{
+"tensor": "transformer.h.11.mlp.c_proj.weight",
+"layer": 11,
+"bit": 5,
+"n": 2359296,
+"kl": 0.03385042119771242
+},
+{
+"tensor": "transformer.h.11.mlp.c_proj.weight",
+"layer": 11,
+"bit": 6,
+"n": 2359296,
+"kl": 0.16632043197751045
+},
+{
+"tensor": "transformer.h.11.mlp.c_proj.weight",
+"layer": 11,
+"bit": 7,
+"n": 2359296,
+"kl": 3.767271637916565
+}
+]
+}

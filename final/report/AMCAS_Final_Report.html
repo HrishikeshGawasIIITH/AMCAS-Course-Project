@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Approximate SRAM for Quantized Transformer Inference: a post-layout 8T fault model</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm 18mm 16mm; }
+  body { font-family: Calibri, "Segoe UI", Arial, sans-serif; font-size: 10.5pt; line-height: 1.38; color: #262626; max-width: 178mm; margin: 0 auto; }
+  h1 { font-size: 20pt; color: #12352F; margin: 0 0 4pt 0; line-height: 1.2; }
+  h2 { font-size: 13.5pt; color: #12352F; margin: 16pt 0 5pt 0; border-bottom: 1px solid #BFBFBF; padding-bottom: 2pt; page-break-after: avoid; }
+  h3 { font-size: 11pt; color: #2F8F83; margin: 10pt 0 3pt 0; page-break-after: avoid; }
+  .authors { font-size: 11pt; margin: 6pt 0 2pt 0; }
+  .affil { font-size: 9.5pt; color: #595959; margin-bottom: 10pt; }
+  p { margin: 0 0 6pt 0; text-align: justify; }
+  figure { margin: 8pt 0; text-align: center; page-break-inside: avoid; }
+  figure img { max-width: 100%; max-height: 95mm; }
+  figcaption { font-size: 9pt; color: #595959; text-align: left; margin-top: 3pt; }
+  table { border-collapse: collapse; width: 100%; margin: 6pt 0; font-size: 9pt; page-break-inside: avoid; }
+  th { background: #E6EFEC; text-align: left; }
+  th, td { border: 1px solid #BFBFBF; padding: 2pt 5pt; }
+  .caption { font-size: 9pt; color: #595959; margin-top: -2pt; margin-bottom: 8pt; }
+  .eq { text-align: center; font-style: italic; margin: 6pt 0; }
+  .tbd { color: #B3361A; font-weight: bold; }
+  ol.refs { font-size: 9pt; padding-left: 20pt; }
+  ol.refs li { margin-bottom: 2pt; }
+  .abstract { font-size: 10pt; background: #F4F7F6; padding: 6pt 9pt; border-left: 3px solid #2F8F83; }
+  .ph { border: 1px dashed #BFBFBF; padding: 14pt; color: #595959; font-size: 9pt; }
+</style>
+</head>
+<body>
+
+<h1>Approximate SRAM for Quantized Transformer Inference: a post-layout 8T fault model</h1>
+<div class="authors"><b>Hrishikesh Milind Gawas</b> (2024122006), <b>Vedant Pahariya</b> (20231XXXXX)</div>
+<div class="affil">ECE2.414 Advanced Memory Circuits and Systems, IIIT Hyderabad, Monsoon 2026. Final report.</div>
+
+<h2>Abstract</h2>
+<div class="abstract">
+<p>Weight reads dominate the energy of transformer inference at batch size 1. A lower SRAM supply cuts the read energy but adds bit errors. We study this trade for INT8 and INT4 weights. We drew a read-decoupled 8T cell and a 128 × 64 array in sky130. The cell measures 13.42 µm² and passes DRC and LVS. From post-layout simulation we built a hierarchical fault model with four levels: chip, sub-array, column and cell. The model uses a Monte Carlo and importance-sampling quantile table for the cell read current. It agrees with a 128-cell post-layout column to within 0.6 % mean error in read swing. At the typical corner and 27 °C, the minimum supply is about 0.85 V with a bit error rate of 3e-4. Read energy there is 0.26 times the 1.8 V value. A GPU injector applies the faults to DistilBERT and GPT-2. A compiler pass ranks tensors and bit planes by their output sensitivity and assigns each to a high-voltage or low-voltage mode. DistilBERT keeps its clean accuracy at 0.258 times the 1.8 V weight-read energy. GPT-2 collapses at a bit error rate of 2e-6. The cause is one-way read faults in the tied embedding on a few outlier hidden dimensions. With those four dimensions and 10 % of the bits in the high mode, GPT-2 stays within 1.2 perplexity points of clean at 0.339 times the energy (INT8) and 0.224 times (INT4). Correlated faults double the spread between fault maps near the cliff, so independent injection is optimistic there. A per-chip supply trim saves 16 % against one worst-case supply.</p>
+</div>
+
+<h2>1 Introduction</h2>
+<p>At batch size 1, an accelerator reads every weight once per generated token. Horowitz reports that a 64-bit read from an 8 KB SRAM costs about 10 pJ at 45 nm, and a 32-bit integer add costs about 0.1 pJ [1]. Weight memory therefore sets the energy of one decode step.</p>
+<p>Lowering the array supply cuts the read energy with the square of the voltage. It also slows the read and adds bit errors. Quantized INT8 and INT4 weights tolerate some errors, while FP16 weights do not. This tolerance opens a design space between accuracy and energy.</p>
+<p>We use one 8T SRAM array with two operating modes. Mode H runs the array at 1.8 V with near-zero errors. Mode L runs the array at a lower supply, between 0.85 V and 1.0 V, with slower timing and some errors. A compiler flag selects the mode for each tensor or bit plane. Both modes use the same cell. A second mode, mode R, lowers the supply of idle cells to cut leakage.</p>
+<p>We make five contributions.</p>
+<ol>
+  <li>An own 8T cell and a 128 × 64 array layout in sky130.</li>
+  <li>A post-layout hierarchical fault model, validated against a post-layout column.</li>
+  <li>A GPU fault injector for FP16, INT8 and INT4 weights.</li>
+  <li>A compiler criticality pass that assigns modes per tensor and bit plane.</li>
+  <li>Accuracy-versus-energy curves for DistilBERT and GPT-2, with baselines.</li>
+</ol>
+
+<h2>2 Related work</h2>
+<p>Chang, Mohapatra and Roy protect the most significant bits of video data with 8T cells and store the other bits in 6T cells [2]. Frustaci et al. built a 28 nm SRAM that trades energy against quality at run time [3]. Both works fix the protected bits by significance. We measure the sensitivity of each tensor and bit instead.</p>
+<p>Chandramoorthy et al. use per-chip fault maps. A cell that fails at one voltage also fails at lower voltages [4]. We keep this nesting property. Stutz et al. train networks to tolerate random and profiled bit errors [5]. They do not change the memory. We keep the network fixed and change the memory policy.</p>
+<p>Failure models for SRAM cells come from Monte Carlo simulation of threshold-voltage mismatch [6, 7]. Agarwal and Nassif warn that the tails of write and read metrics are not Gaussian [8]. Our importance-sampling result confirms this for the read current. Seevinck et al. define the static noise margin that we use for hold and half-select checks [9].</p>
+<p>Verma and Chandrakasan use an 8T cell with sense-amplifier redundancy at low voltage [10]. Kim et al. build a sub-threshold SRAM with 1 k cells per bitline and show that bitline leakage limits the read [11]. We model the same leakage effect on our 128-cell column. Pang and Nikolic measure process variability in 90 nm CMOS and show systematic and random parts [12]. Our sub-array and die-to-die terms follow this split. Qin et al. cut leakage with a lower standby supply [13]. Mode R uses this idea. Yang and Murmann study SRAM voltage scaling for CNNs [14]. Salami et al. measure supply under-scaling in FPGA memories [15].</p>
+<p>Table 1 compares the main lines of work with ours.</p>
+<table>
+  <tr><th>Work</th><th>Criticality decided by</th><th>Protection unit</th><th>Cell</th><th>Fault model</th><th>Workload</th></tr>
+  <tr><td>Chang et al. TCSVT 2011 [2]</td><td>Bit significance (fixed)</td><td>MSB bit planes</td><td>Hybrid 6T / 8T</td><td>Independent, MC cell failure</td><td>Video</td></tr>
+  <tr><td>Frustaci et al. JSSC 2015 [3]</td><td>Bit significance, at run time</td><td>Bit position</td><td>28 nm test chip</td><td>Measured silicon</td><td>Image processing</td></tr>
+  <tr><td>Chandramoorthy et al. HPCA 2019 [4]</td><td>Voltage chosen per network</td><td>Whole memory</td><td>6T</td><td>Per-chip fault maps, nested</td><td>CNNs</td></tr>
+  <tr><td>Stutz et al. MLSys 2021, TPAMI 2023 [5]</td><td>No protection; robust training</td><td>Whole model</td><td>Not modeled</td><td>Random and profiled bit errors</td><td>CNNs</td></tr>
+  <tr><td><b>This work</b></td><td>KL profile per tensor and bit, compiler</td><td>Tensor × bit plane</td><td>Own 8T, post-layout</td><td>Hierarchical, correlated</td><td>DistilBERT, GPT-2</td></tr>
+</table>
+<div class="caption">Table 1. Comparison with prior work. Entries for other work list the main design choice of each paper.</div>
+
+<h2>3 8T cell and array design</h2>
+<h3>3.1 Cell</h3>
+<p>The cell has a 6T write core and a 2-transistor read stack. The gate of the read pull-down (RPD) connects to the storage node QB. The read access transistor (RAX) connects to the read wordline (RWL). The stack drives a separate read bitline (RBL). A read does not touch the storage nodes, so it cannot flip the cell.</p>
+<p>All devices are sky130 nfet_01v8 or pfet_01v8 transistors with L = 0.15 µm. Sizing A, used in the layout, has PU 0.42, PD 0.64, PG 0.42, RPD 0.84 and RAX 0.84 µm. Sizing B, which we only simulated, has PG 0.52 and PD 0.84 µm.</p>
+<p>The layout measures 3.78 × 3.55 µm, which is 13.42 µm². It passes Magic <code>drc(full)</code> and netgen LVS. We used the logic design rules of the process. The cell is therefore about 7 times the area of a foundry SRAM bitcell.</p>
+<figure><img src="../../sram8t/layout/fig/cell.png" alt="8T cell layout" style="max-height:70mm"><figcaption>Figure 1. Layout of the 8T cell, 3.78 × 3.55 µm.</figcaption></figure>
+<h3>3.2 Array</h3>
+<p>The array has 128 rows and 64 columns. Rows mirror about shared supply rails. A met2 strap column carries the supply. The array measures 241.9 × 454.4 µm, which is 0.111 mm². We did not draw the periphery or a dummy ring.</p>
+<p>The sky130 OpenRAM macros that we used in version 1 have no ECC, no spare rows or columns, and no trim bits. They also use a dual-port cell that is not read-decoupled. We therefore study ECC and polarity flags in the model only.</p>
+<figure><img src="../../sram8t/layout/fig/array_full.png" alt="Full array" style="max-height:80mm"> <img src="../../sram8t/layout/fig/array_4x4.png" alt="4 by 4 tile" style="max-height:80mm"><figcaption>Figure 2. (a) The full 128 × 64 array. (b) A 4 × 4 tile with shared rails.</figcaption></figure>
+<h3>3.3 Monte Carlo sign-off</h3>
+<p>We ran 4000 Monte Carlo samples per supply for both sizings. Each device gets a threshold shift (delvto) with sigma = slope / sqrt(W·L). No sample failed in any run. Write margin limits the minimum supply. Sizing A stays above 5 sigma down to about 0.75 V. Sizing B stays above 5 sigma at 0.7 V, but it costs area and 13 to 17 mV of half-select noise margin. We chose sizing A.</p>
+<table>
+  <tr><th>VDD (V)</th><th>A hold SNM</th><th>A half-sel. SNM</th><th>A write trip</th><th>B hold SNM</th><th>B half-sel. SNM</th><th>B write trip</th></tr>
+  <tr><td>1.8</td><td>711 / 5.9</td><td>372 / 6.7</td><td>648 / 15.4</td><td>701 / 5.5</td><td>355 / 5.9</td><td>714 / 13.3</td></tr>
+  <tr><td>1.0</td><td>423 / 5.7</td><td>237 / 7.3</td><td>203 / 14.6</td><td>427 / 5.0</td><td>224 / 6.7</td><td>240 / 13.4</td></tr>
+  <tr><td>0.9</td><td>369 / 6.9</td><td>221 / 7.5</td><td>153 / 15.5</td><td>376 / 5.9</td><td>208 / 6.9</td><td>187 / 14.1</td></tr>
+  <tr><td>0.8</td><td>312 / 7.7</td><td>206 / 7.5</td><td>103 / 14.8</td><td>320 / 6.8</td><td>192 / 6.9</td><td>134 / 13.3</td></tr>
+  <tr><td>0.7</td><td>254 / 8.5</td><td>189 / 7.0</td><td>48 / 12.9</td><td>263 / 7.8</td><td>176 / 6.7</td><td>77 / 11.5</td></tr>
+</table>
+<div class="caption">Table 2. Mean / sigma in mV from 4000 samples per supply. Read current for both sizings is 252, 24.9, 11.2, 3.48 and 0.64 µA at 1.8, 1.0, 0.9, 0.8 and 0.7 V.</div>
+<h3>3.4 Post-layout column</h3>
+<p>We extracted a 128-cell column from the layout (PEX). The read-0 time to bring RBL to VDD/2 is 0.58 ns at 1.8 V and 18.9 ns at 0.8 V. The write time is 65 ps at 1.8 V and 425 ps at 0.8 V. A neighbor storage node dips by 1.4 % to 2.8 % during a write. The bitline wire adds about 0.55 fF per cell. The total C_RBL is 140 to 152 fF.</p>
+
+<h2>4 Post-layout fault model</h2>
+<h3>4.1 Structure</h3>
+<p>The model has four levels. Each level draws its own random numbers, and cells that share a level share its draw.</p>
+<ul>
+  <li>Chip: one die-to-die shift z_G. The ss and ff corners sit at -3 and +3 sigma.</li>
+  <li>Sub-array: a systematic threshold shift with 4 mV sigma.</li>
+  <li>Column: a sense-amplifier offset o_col with 18 mV sigma, shared by the 128 cells of the column. The column also carries bitline leakage L_col from the stored data of the other 127 cells.</li>
+  <li>Cell: a read current I_cell from a quantile table, a write time, and a retention check.</li>
+</ul>
+<p>The 18 mV offset is a Pelgrom estimate from the sense-amplifier device sizes. We did not simulate it.</p>
+<h3>4.2 Read decision</h3>
+<p>A cell that stores 0 must discharge RBL by the swing that the sense amplifier needs. The cell reads 0 when</p>
+<div class="eq">(I_cell + L_col) · t_s / C_RBL &gt; 100 mV + o_col,</div>
+<p>where t_s = min(t_clk, t_replica). The clock window t_clk is 4 ns. The replica time t_replica is the time that the nominal cell needs to reach the swing. The replica tracks the supply, so the sense time stretches as the supply falls, until it reaches the 4 ns window. Below that supply, the weak cells fail.</p>
+<p>Write failure and hold failure use their own rules with the same variation terms. They do not limit the supply at 0.8 V and above.</p>
+<h3>4.3 Importance sampling</h3>
+<p>Plain Monte Carlo cannot reach error rates below 1e-4 with a few thousand samples. We used importance sampling on the cell read current. It shows that the lower tail of ln I_read is heavier than a lognormal. At 0.85 V, P(I &lt; 0.6 I_nom) is 1.6e-9 by importance sampling. A lognormal fit gives 3.8e-11, which is 40 times lower. The model therefore draws I_cell from an empirical quantile table that joins Monte Carlo and importance sampling.</p>
+<figure><img src="../../v2/figs/v2_cell_stats.png" alt="Cell statistics"><figcaption>Figure 3. Cell statistics. (a) Normal QQ plot of ln I_read: the body is Gaussian and the lower tail is heavier, as importance sampling confirms. (b) Fraction of states lost in retention against supply, per corner (4000 MC). (c) Leakage power per cell against supply (200 MC).</figcaption></figure>
+<h3>4.4 Validation</h3>
+<p>We compared the model with the 128-cell PEX column. We used 60 points at 4 supplies, with mismatch on all 128 cells. The mean error of the read swing is -0.6 %. The largest error is 7.7 %. The read-1 droop from leakage in the 127 other cells is below 1 mV in the PEX column. The model gives below 0.01 mV, so both values are small.</p>
+<figure><img src="../../v2/figs/v2_validation.png" alt="Model validation" style="max-height:90mm"><figcaption>Figure 4. Read swing from the model against the PEX column.</figcaption></figure>
+<h3>4.5 Bit error rate and energy</h3>
+<p>Figure 5 and Table 3 give the bit error rate against supply for three corners. At the typical corner and 27 °C, the minimum supply is about 0.85 V with a bit error rate of 3.1e-4. A slow-corner chip needs about 0.1 V more. Read energy per bit at 0.85 V is 0.258 times the 1.8 V value.</p>
+<figure><img src="../../v2/figs/v2_fault_model.png" alt="BER against VDD"><figcaption>Figure 5. Bit error rate and relative read energy against supply, per corner.</figcaption></figure>
+<table>
+  <tr><th>V_L (V)</th><th>t_s (ns)</th><th>E/bit rel.</th><th>BER tt 27 °C</th><th>BER ss 27 °C</th><th>BER ff 27 °C</th><th>BER tt 85 °C</th></tr>
+  <tr><td>0.75</td><td>4.00</td><td>0.161</td><td>5.0e-01</td><td>7.8e-01</td><td>5.3e-02</td><td>4.6e-01</td></tr>
+  <tr><td>0.80</td><td>4.00</td><td>0.201</td><td>3.3e-01</td><td>5.0e-01</td><td>9.7e-06</td><td>2.4e-02</td></tr>
+  <tr><td>0.85</td><td>4.00</td><td>0.258</td><td>3.1e-04</td><td>4.8e-01</td><td>1.9e-06</td><td>2.3e-06</td></tr>
+  <tr><td>0.90</td><td>2.68</td><td>0.295</td><td>2.3e-06</td><td>7.2e-02</td><td>5.4e-07</td><td>7.8e-07</td></tr>
+  <tr><td>0.95</td><td>1.73</td><td>0.323</td><td>7.2e-07</td><td>2.8e-06</td><td>2.1e-07</td><td>2.9e-07</td></tr>
+  <tr><td>1.00</td><td>1.19</td><td>0.352</td><td>2.7e-07</td><td>9.6e-07</td><td>9.9e-08</td><td>1.5e-07</td></tr>
+  <tr><td>1.20</td><td>0.44</td><td>0.484</td><td>3.5e-08</td><td>6.1e-08</td><td>2.4e-08</td><td>3.1e-08</td></tr>
+  <tr><td>1.80</td><td>0.11</td><td>1.000</td><td>1.1e-08</td><td>1.4e-08</td><td>9.3e-09</td><td>1.1e-08</td></tr>
+</table>
+<div class="caption">Table 3. Bit error rate and relative read energy per bit. Energy is relative to 1.8 V. Periphery energy scales from the OpenRAM .lib values.</div>
+
+<h2>5 Fault-injection framework and compiler</h2>
+<h3>5.1 Injector</h3>
+<p>The injector runs on the GPU. It quantizes each weight tensor to INT8 or INT4 codes, draws a fault map from the model, flips the stored bits, and runs the network. DistilBERT (<code>bhadresh-savani/distilbert-base-uncased-emotion</code>, emotion dataset) reports accuracy. GPT-2 reports WikiText-2 perplexity. INT4 uses groups of 128 along the input dimension and keeps the embeddings at INT8, because the tied wte matrix breaks at INT4. Scales, zero points, LayerNorm and biases stay in Mode H.</p>
+<p>The fault maps nest in the supply. A cell that fails at one supply also fails at every lower supply. Fixed seeds guarantee this property.</p>
+<h3>5.2 Criticality profile</h3>
+<p>For each tensor and bit plane, we flip the bits at a fixed rate and measure the KL divergence of the output distribution from the clean output. The result is the sensitivity profile.</p>
+<h3>5.3 Compiler pass</h3>
+<p>The pass ranks every (tensor, bit plane) slice by its KL cost per stored bit. It keeps the top slices in Mode H until a robust budget B of the stored bits is used, with B from 5 % to 30 %. All other slices go to Mode L at the chosen supply. Each pair of B and supply is one point of the Pareto front. The pass emits a per-tensor, per-bit-plane flag. Baselines are uniform scaling (all planes in Mode L), the top one or two bit planes in Mode H, a per-layer boost with the same budget, SEC-DED, and the polarity flag. For GPT-2 we add one option: the elements of the tied embedding on the four hidden dimensions with the largest mean activation stay in Mode H (Section 6.4).</p>
+
+<h2>6 Results</h2>
+<h3>6.1 Premise test</h3>
+<p>We first test which data tolerate bit flips. We flip bits uniformly in DistilBERT with three fault maps. INT8 weights hold their accuracy up to a bit error rate of 1e-3. FP16 weights fail at 1e-7 because of exponent flips. FP16 activations fail at 1e-6 to 1e-5. LayerNorm parameters and biases fail at 1e-5. FP16 parameters therefore stay in Mode H.</p>
+<table>
+  <tr><th>Accuracy (%)</th><th>1e-7</th><th>1e-6</th><th>1e-5</th><th>1e-4</th><th>1e-3</th><th>1e-2</th></tr>
+  <tr><td>INT8 weights</td><td>92.3</td><td>92.2</td><td>92.2</td><td>92.4</td><td>92.6</td><td>33.0</td></tr>
+  <tr><td>FP16 weights</td><td>20.7</td><td>25.5</td><td>15.0</td><td>12.3</td><td>24.3</td><td>17.3</td></tr>
+  <tr><td>FP16 activations</td><td>92.0</td><td>88.7</td><td>64.7</td><td>20.8</td><td>18.1</td><td>18.0</td></tr>
+  <tr><td>FP16 LayerNorm + bias</td><td>92.3</td><td>92.3</td><td>76.3</td><td>24.9</td><td>25.2</td><td>18.7</td></tr>
+</table>
+<div class="caption">Table 4. DistilBERT accuracy under uniform bit flips at the given bit error rate.</div>
+<figure><img src="../../v2/figs/v2_premise.png" alt="Premise test" style="max-height:80mm"><figcaption>Figure 6. Premise test: accuracy against bit error rate for four targets.</figcaption></figure>
+
+<h3>6.2 Sensitivity profile</h3>
+<p>KL rises with bit significance in both models. For DistilBERT the KL rises by a mean factor of 4.8 per bit step from bit 2 to bit 7. For GPT-2 the factor is 2.9. The DistilBERT KL sums to 9.1e-6 for bit 0 and 0.51 for bit 7. In GPT-2, the MSBs of the tied wte matrix dominate the profile.</p>
+<figure><img src="../../v2/figs/v2_distilbert_profile.png" alt="DistilBERT profile"><figcaption>Figure 7. (a) DistilBERT sensitivity profile, KL per tensor and bit.</figcaption></figure>
+<figure><img src="../../v2/figs/v2_gpt2_profile.png" alt="GPT-2 profile"><figcaption>Figure 7. (b) GPT-2 sensitivity profile, KL per tensor and bit.</figcaption></figure>
+
+<h3>6.3 Correlated versus independent faults</h3>
+<p>We compare two injections at the same mean bit error rate. The first uses our correlated model. The second flips each bit independently. At 0.85 V and above, both models keep DistilBERT at clean accuracy. At 0.84 V the bit error rate is 4.5e-3. There the correlated model gives 84.9 ± 4.0 % (mean and 95 % CI over 10 maps) and the independent model gives 88.3 ± 1.9 %. The worst map falls to 72.8 % against 81.0 %. So independent injection is optimistic at the cliff, and the column and sub-array correlation roughly doubles the spread between maps. INT4 shows the same trend with a smaller gap (91.2 % against 91.6 %). GPT-2 collapses under both models at every supply from 0.9 V down (perplexity at the e^20 cap in most maps). A single flip is enough there, so the fault structure does not change the outcome (Section 6.4).</p>
+<figure><img src="../../v2/figs/v2_distilbert_corr_vs_iid.png" alt="DistilBERT correlated vs iid" onerror="this.outerHTML='<div class=ph>v2_distilbert_corr_vs_iid.png (not yet generated)</div>'"><figcaption>Figure 8. DistilBERT accuracy against supply, correlated against independent faults at the same bit error rate. Bars: 95 % CI over 10 maps.</figcaption></figure>
+
+<h3>6.4 Accuracy against energy</h3>
+<p>Figure 9 shows the Pareto fronts of the compiler and the baselines. <b>DistilBERT.</b> At the typical corner, uniform scaling to 0.85 V keeps 92.8 % at 0.258 times the energy, so no protection is needed there. One step lower, at 0.84 V, uniform scaling loses 7.2 points. The compiler with B = 10 % keeps 92.4 % at 0.321 times the energy. The per-layer boost with the same budget gives 89.3 %, and the top bit plane in Mode H gives 92.1 % at 0.341. SEC-DED gives 92.0 % at 0.277. For INT4 the compiler with B = 5 % keeps 92.3 % at 0.192, against 91.9 % for uniform scaling at 0.167. <b>GPT-2.</b> All the bit-plane policies of Figure 9 collapse up to B = 20 %. The greedy compiler needs B = 30 % to reach 32.5 at 0.485 times the energy (0.86 V). We traced the cause by restoring one tensor at a time in a failing map. Restoring the embedding alone brings perplexity back from the cap to 32.1. Read faults on this array only turn a stored 0 into a 1. In the offset-binary code every fault therefore raises a weight. The embedding is tied to the output head, and the final hidden state has a few outlier dimensions (dimension 496 has a mean of +192). One high-bit flip of +0.59 on that dimension raised the logit of one token by 113 at every position. Undoing only the five largest such flips restored perplexity to 32.1. We therefore keep the embedding elements of the four largest-mean dimensions in Mode H, found on calibration text. This costs 0.2 % of the stored bits. With it, B = 10 % gives 33.2 at 0.339 times the energy (INT8, 0.86 V) and 34.8 at 0.333 (0.85 V). INT4 gives 36.5 at 0.224, against a clean 35.3. That is 30 % less energy than greedy alone at the same quality. Clean scores are 92.2 % (FP16), 92.3 % (INT8) and 92.9 % (INT4) for DistilBERT. For GPT-2 the clean perplexities are 31.0, 32.1 and 35.3.</p>
+<figure><img src="../../v2/figs/v2_distilbert_pareto.png" alt="DistilBERT Pareto" onerror="this.outerHTML='<div class=ph>v2_distilbert_pareto.png (not yet generated)</div>'"><figcaption>Figure 9. (a) DistilBERT: accuracy against relative read energy.</figcaption></figure>
+<figure><img src="../../v2/figs/v2_gpt2_pareto.png" alt="GPT-2 Pareto" onerror="this.outerHTML='<div class=ph>v2_gpt2_pareto.png (not yet generated)</div>'"><figcaption>Figure 9. (b) GPT-2: perplexity against relative read energy (median over maps). Policies whose every point exceeds four times the clean perplexity are off scale: uniform scaling, MSB in Mode H, per-layer boost, SEC-DED and the polarity flag.</figcaption></figure>
+
+<h3>6.5 Chip population</h3>
+<p>Each chip draws its own die-to-die shift. Slow chips need a higher supply to reach the same error rate. We simulated 30 chips, each with its own z_G, at 1.0, 0.95 and 0.9 V. At 1.0 and 0.95 V every chip stays within one point of clean accuracy. At 0.9 V, 29 of 30 do. The slowest chip (z_G = −2.3) drops to 80.4 % with uniform scaling. The compiler with B = 10 % keeps all 30 chips at 92.2 % or higher. From the model, the supply that reaches a bit error rate of 3.2e-4 is 0.85 V at z_G = 0, 0.89 V at the 10th percentile and 0.935 V at −3σ. Only 47 % of chips reach it at 0.85 V. A per-chip trim averages 0.862 V over the population. Against one supply set for the −3σ chip, it saves 16 % of the weight-read energy.</p>
+<figure><img src="../../v2/figs/v2_d2d.png" alt="Die-to-die population" onerror="this.outerHTML='<div class=ph>v2_d2d.png (not yet generated)</div>'"><figcaption>Figure 10. Accuracy across a population of simulated chips.</figcaption></figure>
+
+<h3>6.6 ECC and polarity flag</h3>
+<p>SEC-DED (72,64) corrects one error and detects two in each 64-bit word. Correlated faults can put several errors in one word. A polarity flag stores a sub-array inverted when most of its bits are 0, since only stored 0s fail. SEC-DED lowers the bit error rate from 3.2e-4 to 1.7e-5 at 0.85 V, a factor of 19. At 0.84 V it lowers it only from 4.5e-3 to 1.7e-3, because many rows then hold two or more errors. At 0.84 V it lifts DistilBERT from 85.1 % to 92.0 %. GPT-2 still collapses, because the harmful flips are single flips that ECC corrects only when they are alone in their row. The cost is 8 check cells per 64 data cells: 12.5 % more cells and read energy, plus an encoder and decoder that we did not model. The polarity flag lowers the bit error rate by only about 4 %, because the bit planes hold close to half zeros. It also makes the errors go both ways. At 0.84 V DistilBERT then falls to 63.1 %, below uniform scaling, so the flag gives no Vmin gain for this data.</p>
+
+<h3>6.7 Retention mode R</h3>
+<p>Mode R lowers the supply of idle cells to 0.4 V and raises it to 1.8 V for access. No state was lost in 4000 Monte Carlo runs at any corner. Leakage power per cell falls from 53.0 pW to 2.57 pW at 27 °C, a factor of 20.6. At 85 °C it falls from 1031 pW to 70.5 pW, a factor of 14.6. One bit read at 1.8 V costs 161 fJ. This equals 3.0 ms of cell leakage at 27 °C and 0.16 ms at 85 °C. Mode R therefore pays off for tensors that stay idle for more than a few milliseconds.</p>
+
+<h2>7 Limitations</h2>
+<ul>
+  <li>The sense-amplifier offset of 18 mV is a Pelgrom estimate. We did not simulate it.</li>
+  <li>Periphery energy scales from the OpenRAM .lib values. We did not lay out the periphery.</li>
+  <li>The cell uses logic design rules, so its area is about 7 times a foundry bitcell.</li>
+  <li>We simulated the tt, ss and ff corners at 27 °C and the tt corner at 85 °C only.</li>
+  <li>We fault weights only. The KV cache and activations stay error-free.</li>
+  <li>ECC and the polarity flag exist in the model, not in a macro.</li>
+  <li>The energy model counts weight reads and leaves out the rest of the accelerator.</li>
+  <li>GPT-2 points use 2 to 4 fault maps, and perplexity is capped at e^20. The outlier-dimension fix is tested on GPT-2 only.</li>
+</ul>
+
+<h2>8 Conclusion</h2>
+<p>We drew an 8T cell and a 128 × 64 array that pass DRC and LVS. A post-layout fault model, validated against an extracted column, gives a minimum supply near 0.85 V at the typical corner. Read energy there is 0.26 times the 1.8 V value. INT8 and INT4 weights tolerate the resulting errors, and FP16 parameters do not. At the typical corner DistilBERT keeps clean accuracy at 0.258 times the energy with no protection. GPT-2 needs the compiler and four protected outlier dimensions of its tied embedding, and then reaches 0.339 times the energy for INT8 and 0.224 for INT4. One-way faults matter: a fault that only raises weights can push one token's logit up at every position. Correlated faults double the spread between maps near the cliff, so independent injection is optimistic there. Slow chips need up to 0.935 V, and a per-chip trim saves 16 %. SEC-DED helps until rows hold several errors. The polarity flag does not help this data.</p>
+
+<h2>References</h2>
+<ol class="refs">
+  <li>M. Horowitz, "Computing's energy problem (and what we can do about it)," Proc. IEEE ISSCC, 2014.</li>
+  <li>M. Chang, P. Mohapatra and K. Roy, "A priority-based 6T/8T hybrid SRAM architecture for aggressive voltage scaling in video applications," IEEE TCSVT, 2011.</li>
+  <li>F. Frustaci et al., "SRAM for error-tolerant applications with dynamic energy-quality management in 28 nm CMOS," IEEE JSSC, 2015.</li>
+  <li>N. Chandramoorthy et al., "Resilient low voltage accelerators for high energy efficiency," Proc. IEEE HPCA, 2019.</li>
+  <li>D. Stutz et al., "Bit error robustness for energy-efficient DNN accelerators," MLSys 2021; "Random and adversarial bit error robustness: energy-efficient and secure DNN accelerators," IEEE TPAMI, 2023.</li>
+  <li>S. Mukhopadhyay, H. Mahmoodi and K. Roy, "Modeling of failure probability and statistical design of SRAM array for yield enhancement in nanoscaled CMOS," IEEE TCAD, 2005.</li>
+  <li>G. Chen, D. Sylvester, D. Blaauw and T. Mudge, "Yield-driven near-threshold SRAM design," IEEE TVLSI, 2010.</li>
+  <li>K. Agarwal and S. Nassif, "The impact of random device variation on SRAM cell stability in sub-90-nm CMOS technologies," IEEE TVLSI, 2007.</li>
+  <li>E. Seevinck, F. List and J. Lohstroh, "Static-noise margin analysis of MOS SRAM cells," IEEE JSSC, 1987.</li>
+  <li>N. Verma and A. Chandrakasan, "A 256 kb 65 nm 8T subthreshold SRAM employing sense-amplifier redundancy," IEEE JSSC, 2008.</li>
+  <li>T.-H. Kim, J. Liu, J. Keane and C. Kim, "A 0.2 V, 480 kb subthreshold SRAM with 1 k cells per bitline," IEEE JSSC, 2008.</li>
+  <li>L. T. Pang and B. Nikolic, "Measurements and analysis of process variability in 90 nm CMOS," IEEE JSSC, 2009.</li>
+  <li>H. Qin, Y. Cao, D. Markovic, A. Vladimirescu and J. Rabaey, "SRAM leakage suppression by minimizing standby supply voltage," Proc. ISQED, 2004.</li>
+  <li>S. Yang and B. Murmann, "SRAM voltage scaling for energy-efficient convolutional neural networks," Proc. ISQED, 2017.</li>
+  <li>A. Salami, O. Unsal and A. Cristal, "Comprehensive evaluation of supply voltage underscaling in FPGA on-chip memories," Proc. IEEE/ACM MICRO, 2018.</li>
+  <li>SkyWater Technology and Google, "SKY130 open-source PDK," github.com/google/skywater-pdk.</li>
+</ol>
+</body>
+</html>
